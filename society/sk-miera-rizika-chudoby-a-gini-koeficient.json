@@ -1,0 +1,172 @@
+{
+  "id": "sk-miera-rizika-chudoby-a-gini-koeficient",
+  "name": "Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025)",
+  "title": "Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025)",
+  "description": "Miera rizika chudoby (podiel osôb pod 60 % mediánu ekvivalentného disponibilného príjmu), Giniho koeficient a podiel príjmov kvintilov S80/S20 na Slovensku podľa rokov (EU-SILC, Eurostat).",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en",
+  "updated": "2026-11",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "at_risk_of_poverty_rate_pct",
+      "label": "At Risk Of Poverty Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "gini_coefficient",
+      "label": "Gini Coefficient",
+      "type": "number"
+    },
+    {
+      "key": "income_quintile_share_ratio_s80_s20",
+      "label": "Income Quintile Share Ratio S80 S20",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "at_risk_of_poverty_rate_pct": 13.3,
+      "gini_coefficient": 26.2,
+      "income_quintile_share_ratio_s80_s20": 3.92
+    },
+    {
+      "year": 2006,
+      "at_risk_of_poverty_rate_pct": 11.6,
+      "gini_coefficient": 28.1,
+      "income_quintile_share_ratio_s80_s20": 4.06
+    },
+    {
+      "year": 2007,
+      "at_risk_of_poverty_rate_pct": 10.6,
+      "gini_coefficient": 24.5,
+      "income_quintile_share_ratio_s80_s20": 3.48
+    },
+    {
+      "year": 2008,
+      "at_risk_of_poverty_rate_pct": 10.9,
+      "gini_coefficient": 23.7,
+      "income_quintile_share_ratio_s80_s20": 3.36
+    },
+    {
+      "year": 2009,
+      "at_risk_of_poverty_rate_pct": 11,
+      "gini_coefficient": 24.8,
+      "income_quintile_share_ratio_s80_s20": 3.56
+    },
+    {
+      "year": 2010,
+      "at_risk_of_poverty_rate_pct": 12,
+      "gini_coefficient": 25.9,
+      "income_quintile_share_ratio_s80_s20": 3.8
+    },
+    {
+      "year": 2011,
+      "at_risk_of_poverty_rate_pct": 13,
+      "gini_coefficient": 25.7,
+      "income_quintile_share_ratio_s80_s20": 3.81
+    },
+    {
+      "year": 2012,
+      "at_risk_of_poverty_rate_pct": 13.2,
+      "gini_coefficient": 25.3,
+      "income_quintile_share_ratio_s80_s20": 3.73
+    },
+    {
+      "year": 2013,
+      "at_risk_of_poverty_rate_pct": 12.8,
+      "gini_coefficient": 24.2,
+      "income_quintile_share_ratio_s80_s20": 3.58
+    },
+    {
+      "year": 2014,
+      "at_risk_of_poverty_rate_pct": 12.6,
+      "gini_coefficient": 26.1,
+      "income_quintile_share_ratio_s80_s20": 3.93
+    },
+    {
+      "year": 2015,
+      "at_risk_of_poverty_rate_pct": 12.3,
+      "gini_coefficient": 23.7,
+      "income_quintile_share_ratio_s80_s20": 3.54
+    },
+    {
+      "year": 2016,
+      "at_risk_of_poverty_rate_pct": 12.7,
+      "gini_coefficient": 24.3,
+      "income_quintile_share_ratio_s80_s20": 3.63
+    },
+    {
+      "year": 2017,
+      "at_risk_of_poverty_rate_pct": 12.4,
+      "gini_coefficient": 23.2,
+      "income_quintile_share_ratio_s80_s20": 3.49
+    },
+    {
+      "year": 2018,
+      "at_risk_of_poverty_rate_pct": 12.2,
+      "gini_coefficient": 20.9,
+      "income_quintile_share_ratio_s80_s20": 3.03
+    },
+    {
+      "year": 2019,
+      "at_risk_of_poverty_rate_pct": 11.9,
+      "gini_coefficient": 22.8,
+      "income_quintile_share_ratio_s80_s20": 3.34
+    },
+    {
+      "year": 2020,
+      "at_risk_of_poverty_rate_pct": 11.4,
+      "gini_coefficient": 20.9,
+      "income_quintile_share_ratio_s80_s20": 3.03
+    },
+    {
+      "year": 2021,
+      "at_risk_of_poverty_rate_pct": 12.3,
+      "gini_coefficient": 21.8,
+      "income_quintile_share_ratio_s80_s20": 3.2
+    },
+    {
+      "year": 2022,
+      "at_risk_of_poverty_rate_pct": 13.7,
+      "gini_coefficient": 21.2,
+      "income_quintile_share_ratio_s80_s20": 3.12
+    },
+    {
+      "year": 2023,
+      "at_risk_of_poverty_rate_pct": 14.3,
+      "gini_coefficient": 21.6,
+      "income_quintile_share_ratio_s80_s20": 3.63
+    },
+    {
+      "year": 2024,
+      "at_risk_of_poverty_rate_pct": 14.5,
+      "gini_coefficient": 21.7,
+      "income_quintile_share_ratio_s80_s20": 3.28
+    },
+    {
+      "year": 2025,
+      "at_risk_of_poverty_rate_pct": 12.2,
+      "gini_coefficient": 23,
+      "income_quintile_share_ratio_s80_s20": 3.27
+    }
+  ],
+  "meta": {
+    "title": "Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025) - Free Download",
+    "description": "Miera rizika chudoby (podiel osôb pod 60 % mediánu ekvivalentného disponibilného príjmu), Giniho koeficient a podiel príjmov kvintilov S80/S20 na Slovensku podľa rokov (EU-SILC, Eurostat). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025) | ListBase",
+    "seo_description": "Download Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en"
+    ]
+  }
+}

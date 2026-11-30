@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-11-30T02:21:49.256Z",
-  "total_datasets": 528,
-  "total_records": 288066,
+  "generated": "2026-11-30T02:22:00.330Z",
+  "total_datasets": 529,
+  "total_records": 288087,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "sports",
@@ -13606,6 +13606,31 @@
         "xlsx": {
           "name": "sk-vtaky-slovenska-spolocenska-hodnota_SK.xlsx",
           "size": 19210
+        }
+      }
+    },
+    {
+      "id": "sk-miera-rizika-chudoby-a-gini-koeficient",
+      "name": "Miera rizika chudoby a príjmová nerovnosť na Slovensku (2005 – 2025)",
+      "category": "society",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "at_risk_of_poverty_rate_pct",
+        "gini_coefficient",
+        "income_quintile_share_ratio_s80_s20"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 5411,
+      "files": {
+        "csv": {
+          "name": "sk-miera-rizika-chudoby-a-gini-koeficient_SK.csv",
+          "size": 674
+        },
+        "xlsx": {
+          "name": "sk-miera-rizika-chudoby-a-gini-koeficient_SK.xlsx",
+          "size": 7285
         }
       }
     },
