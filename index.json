@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-11-30T02:22:00.330Z",
-  "total_datasets": 529,
-  "total_records": 288087,
+  "generated": "2026-11-30T02:22:11.656Z",
+  "total_datasets": 530,
+  "total_records": 288112,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "society",
@@ -13606,6 +13606,33 @@
         "xlsx": {
           "name": "sk-vtaky-slovenska-spolocenska-hodnota_SK.xlsx",
           "size": 19210
+        }
+      }
+    },
+    {
+      "id": "sk-vydavky-na-vyskum-a-vyvoj",
+      "name": "Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024)",
+      "category": "science",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "gerd_pct_gdp",
+        "gerd_mln_eur",
+        "business_sector_mln_eur",
+        "government_sector_mln_eur",
+        "higher_education_sector_mln_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 7901,
+      "files": {
+        "csv": {
+          "name": "sk-vydavky-na-vyskum-a-vyvoj_SK.csv",
+          "size": 1441
+        },
+        "xlsx": {
+          "name": "sk-vydavky-na-vyskum-a-vyvoj_SK.xlsx",
+          "size": 7879
         }
       }
     },

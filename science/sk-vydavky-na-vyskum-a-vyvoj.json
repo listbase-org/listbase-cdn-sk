@@ -1,0 +1,256 @@
+{
+  "id": "sk-vydavky-na-vyskum-a-vyvoj",
+  "name": "Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024)",
+  "title": "Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024)",
+  "description": "Hrubé domáce výdavky na výskum a vývoj (GERD) na Slovensku v % HDP a v mil. eur, s rozdelením na podnikateľský, vládny a vysokoškolský sektor, podľa rokov (Eurostat).",
+  "category": "science",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "updated": "2026-11",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "gerd_pct_gdp",
+      "label": "Gerd Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "gerd_mln_eur",
+      "label": "Gerd Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "business_sector_mln_eur",
+      "label": "Business Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "government_sector_mln_eur",
+      "label": "Government Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "higher_education_sector_mln_eur",
+      "label": "Higher Education Sector Mln Eur",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "gerd_pct_gdp": 0.64,
+      "gerd_mln_eur": 142.857,
+      "business_sector_mln_eur": 94.01,
+      "government_sector_mln_eur": 35.257,
+      "higher_education_sector_mln_eur": 13.591
+    },
+    {
+      "year": 2001,
+      "gerd_pct_gdp": 0.63,
+      "gerd_mln_eur": 149.353,
+      "business_sector_mln_eur": 100.554,
+      "government_sector_mln_eur": 35.381,
+      "higher_education_sector_mln_eur": 13.418
+    },
+    {
+      "year": 2002,
+      "gerd_pct_gdp": 0.56,
+      "gerd_mln_eur": 148.335,
+      "business_sector_mln_eur": 95.423,
+      "government_sector_mln_eur": 39.397,
+      "higher_education_sector_mln_eur": 13.491
+    },
+    {
+      "year": 2003,
+      "gerd_pct_gdp": 0.57,
+      "gerd_mln_eur": 169.105,
+      "business_sector_mln_eur": 93.35,
+      "government_sector_mln_eur": 53.46,
+      "higher_education_sector_mln_eur": 22.247
+    },
+    {
+      "year": 2004,
+      "gerd_pct_gdp": 0.5,
+      "gerd_mln_eur": 174.029,
+      "business_sector_mln_eur": 85.603,
+      "government_sector_mln_eur": 53.071,
+      "higher_education_sector_mln_eur": 35.006
+    },
+    {
+      "year": 2005,
+      "gerd_pct_gdp": 0.5,
+      "gerd_mln_eur": 194.383,
+      "business_sector_mln_eur": 96.894,
+      "government_sector_mln_eur": 57.644,
+      "higher_education_sector_mln_eur": 39.69
+    },
+    {
+      "year": 2006,
+      "gerd_pct_gdp": 0.47,
+      "gerd_mln_eur": 216.555,
+      "business_sector_mln_eur": 93.248,
+      "government_sector_mln_eur": 70.951,
+      "higher_education_sector_mln_eur": 52.2
+    },
+    {
+      "year": 2007,
+      "gerd_pct_gdp": 0.45,
+      "gerd_mln_eur": 252.095,
+      "business_sector_mln_eur": 99.71,
+      "government_sector_mln_eur": 89.131,
+      "higher_education_sector_mln_eur": 63.008
+    },
+    {
+      "year": 2008,
+      "gerd_pct_gdp": 0.46,
+      "gerd_mln_eur": 304.96,
+      "business_sector_mln_eur": 130.778,
+      "government_sector_mln_eur": 100.031,
+      "higher_education_sector_mln_eur": 73.972
+    },
+    {
+      "year": 2009,
+      "gerd_pct_gdp": 0.47,
+      "gerd_mln_eur": 302.994,
+      "business_sector_mln_eur": 124.376,
+      "government_sector_mln_eur": 102.699,
+      "higher_education_sector_mln_eur": 75.775
+    },
+    {
+      "year": 2010,
+      "gerd_pct_gdp": 0.61,
+      "gerd_mln_eur": 416.369,
+      "business_sector_mln_eur": 175.245,
+      "government_sector_mln_eur": 124.752,
+      "higher_education_sector_mln_eur": 115.081
+    },
+    {
+      "year": 2011,
+      "gerd_pct_gdp": 0.65,
+      "gerd_mln_eur": 468.439,
+      "business_sector_mln_eur": 174.145,
+      "government_sector_mln_eur": 129.575,
+      "higher_education_sector_mln_eur": 163.712
+    },
+    {
+      "year": 2012,
+      "gerd_pct_gdp": 0.79,
+      "gerd_mln_eur": 585.225,
+      "business_sector_mln_eur": 241.979,
+      "government_sector_mln_eur": 143.515,
+      "higher_education_sector_mln_eur": 199.132
+    },
+    {
+      "year": 2013,
+      "gerd_pct_gdp": 0.82,
+      "gerd_mln_eur": 610.876,
+      "business_sector_mln_eur": 282.609,
+      "government_sector_mln_eur": 125.126,
+      "higher_education_sector_mln_eur": 202.219
+    },
+    {
+      "year": 2014,
+      "gerd_pct_gdp": 0.87,
+      "gerd_mln_eur": 669.632,
+      "business_sector_mln_eur": 246.678,
+      "government_sector_mln_eur": 189.768,
+      "higher_education_sector_mln_eur": 230.458
+    },
+    {
+      "year": 2015,
+      "gerd_pct_gdp": 1.15,
+      "gerd_mln_eur": 927.272,
+      "business_sector_mln_eur": 259.189,
+      "government_sector_mln_eur": 258.341,
+      "higher_education_sector_mln_eur": 406.069
+    },
+    {
+      "year": 2016,
+      "gerd_pct_gdp": 0.79,
+      "gerd_mln_eur": 640.835,
+      "business_sector_mln_eur": 322.72,
+      "government_sector_mln_eur": 137.394,
+      "higher_education_sector_mln_eur": 177.605
+    },
+    {
+      "year": 2017,
+      "gerd_pct_gdp": 0.88,
+      "gerd_mln_eur": 748.955,
+      "business_sector_mln_eur": 405.321,
+      "government_sector_mln_eur": 155.827,
+      "higher_education_sector_mln_eur": 184.761
+    },
+    {
+      "year": 2018,
+      "gerd_pct_gdp": 0.83,
+      "gerd_mln_eur": 750.947,
+      "business_sector_mln_eur": 406.077,
+      "government_sector_mln_eur": 159.386,
+      "higher_education_sector_mln_eur": 182.299
+    },
+    {
+      "year": 2019,
+      "gerd_pct_gdp": 0.82,
+      "gerd_mln_eur": 776.59,
+      "business_sector_mln_eur": 425.823,
+      "government_sector_mln_eur": 154.939,
+      "higher_education_sector_mln_eur": 195.597
+    },
+    {
+      "year": 2020,
+      "gerd_pct_gdp": 0.89,
+      "gerd_mln_eur": 838.927,
+      "business_sector_mln_eur": 453.666,
+      "government_sector_mln_eur": 165.414,
+      "higher_education_sector_mln_eur": 219.637
+    },
+    {
+      "year": 2021,
+      "gerd_pct_gdp": 0.9,
+      "gerd_mln_eur": 918.346,
+      "business_sector_mln_eur": 514.656,
+      "government_sector_mln_eur": 169.854,
+      "higher_education_sector_mln_eur": 233.421
+    },
+    {
+      "year": 2022,
+      "gerd_pct_gdp": 0.98,
+      "gerd_mln_eur": 1074.996,
+      "business_sector_mln_eur": 615.047,
+      "government_sector_mln_eur": 184.533,
+      "higher_education_sector_mln_eur": 274.994
+    },
+    {
+      "year": 2023,
+      "gerd_pct_gdp": 1.04,
+      "gerd_mln_eur": 1279.922,
+      "business_sector_mln_eur": 713.729,
+      "government_sector_mln_eur": 228.045,
+      "higher_education_sector_mln_eur": 336.98
+    },
+    {
+      "year": 2024,
+      "gerd_pct_gdp": 0.98,
+      "gerd_mln_eur": 1278.787,
+      "business_sector_mln_eur": 767.835,
+      "government_sector_mln_eur": 213.034,
+      "higher_education_sector_mln_eur": 296.065
+    }
+  ],
+  "meta": {
+    "title": "Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024) - Free Download",
+    "description": "Hrubé domáce výdavky na výskum a vývoj (GERD) na Slovensku v % HDP a v mil. eur, s rozdelením na podnikateľský, vládny a vysokoškolský sektor, podľa rokov (Eurostat). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024) | ListBase",
+    "seo_description": "Download Výdavky na výskum a vývoj na Slovensku podľa sektorov (2000 – 2024) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en"
+    ]
+  }
+}
