@@ -1,0 +1,240 @@
+{
+  "id": "sk-bitky-osmansko-habsburskych-vojen",
+  "name": "Bitky osmansko-habsburských vojen v Uhorsku (1526–1717)",
+  "title": "Bitky osmansko-habsburských vojen v Uhorsku (1526–1717)",
+  "description": "Významné bitky a obliehania osmansko-habsburských vojen na území Uhorska vrátane dnešného Slovenska (Plášťovce, Nové Zámky, Levice, Veľké Vozokany) s dátumom, konfliktom a výsledkom.",
+  "category": "history",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_bitiek_osmansko-habsburských_vojen",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_bitiek_osmansko-habsburských_vojen",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "battle",
+      "label": "Battle",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "conflict",
+      "label": "Conflict",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "battle": "Bitka pri Moháči (1526)",
+      "date": "29. august 1526",
+      "year": 1526,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Viedne (1529)",
+      "date": "22. september až 15. október 1529",
+      "year": 1529,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Kőszegu",
+      "date": "5. až 30. august 1532",
+      "year": 1532,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Habsbursko-uhorské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Osijeku",
+      "date": "9. október 1537",
+      "year": 1537,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Budína (1541)",
+      "date": "29. august 1541",
+      "year": 1541,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Ostrihomu (1543)",
+      "date": "10. august 1543",
+      "year": 1543,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Stoličného Belehradu (1543)",
+      "date": "22. august až 3. september 1543",
+      "year": 1543,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Temešváru (1552)",
+      "date": "24. jún 1552",
+      "year": 1552,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Plášťovciach",
+      "date": "9. až 10. august 1552",
+      "year": 1552,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Solnoku (1552)",
+      "date": "24. august 1552",
+      "year": 1552,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Jágru (1552)",
+      "date": "29. september až 17. október 1552",
+      "year": 1552,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Sečanoch",
+      "date": "4. až 5. apríl 1562",
+      "year": 1562,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Szigetváru",
+      "date": "5. august až 7. september 1566",
+      "year": 1566,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Szikszó",
+      "date": "3. október 1588",
+      "year": 1588,
+      "conflict": "Habsbursko-osmanské vojny v Uhorsku v rokoch 1526 - 1568",
+      "result": "Uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pod hradom Sisak",
+      "date": "22. jún 1593",
+      "year": 1593,
+      "conflict": "Dlhá turecká vojna/Pätnásťročná vojna",
+      "result": "Habsbursko-uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Mezőkeresztesi",
+      "date": "26. až 28. október 1596",
+      "year": 1596,
+      "conflict": "Dlhá turecká vojna/Pätnásťročná vojna",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Veľkých Vozokanoch",
+      "date": "25. august 1652",
+      "year": 1652,
+      "conflict": "",
+      "result": "Uhorské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Nových Zámkov (1663)",
+      "date": "16. august až 25. september 1663",
+      "year": 1663,
+      "conflict": "Rakúsko-turecká vojna v rokoch 1663 až 1664",
+      "result": "Osmanské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Leviciach",
+      "date": "19. júl 1664",
+      "year": 1664,
+      "conflict": "Rakúsko-turecká vojna v rokoch 1663 až 1664",
+      "result": "Habsbursko-uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Svätom Gottharde (1664)",
+      "date": "1.august 1664",
+      "year": 1664,
+      "conflict": "Rakúsko-turecká vojna v rokoch 1663 až 1664",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Viedni (1683)",
+      "date": "14. júl až 12. september 1683",
+      "year": 1683,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Nových Zámkov (1685)",
+      "date": "7. júl až 19. august",
+      "year": 1685,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Budína (1686)",
+      "date": "13. jún až 2. september 1686",
+      "year": 1686,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsbursko-uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Moháči (1687)",
+      "date": "12. august 1687",
+      "year": 1687,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsbursko-uhorské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Slankamene",
+      "date": "19. august 1691",
+      "year": 1691,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Bitka pri Zente",
+      "date": "11. september 1697",
+      "year": 1697,
+      "conflict": "Veľká turecká vojna",
+      "result": "Habsburské víťazstvo"
+    },
+    {
+      "battle": "Obliehanie Belehradu (1717)",
+      "date": "19. jún až 18. august 1717",
+      "year": 1717,
+      "conflict": "Rakúsko-turecká vojna v rokoch 1716 až 1718",
+      "result": "Habsburské víťazstvo"
+    }
+  ],
+  "meta": {
+    "title": "Bitky osmansko-habsburských vojen v Uhorsku (1526–1717) - Free Download",
+    "description": "Významné bitky a obliehania osmansko-habsburských vojen na území Uhorska vrátane dnešného Slovenska (Plášťovce, Nové Zámky, Levice, Veľké Vozokany) s dátumom, konfliktom a výsledkom. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bitky osmansko-habsburských vojen v Uhorsku (1526–1717) | ListBase",
+    "seo_description": "Download Bitky osmansko-habsburských vojen v Uhorsku (1526–1717) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_bitiek_osmansko-habsburských_vojen"
+    ]
+  }
+}

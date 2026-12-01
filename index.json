@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-11-30T02:22:11.656Z",
-  "total_datasets": 530,
-  "total_records": 288112,
+  "generated": "2026-12-01T02:17:39.143Z",
+  "total_datasets": 531,
+  "total_records": 288139,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "language",
@@ -5234,6 +5234,32 @@
         "xlsx": {
           "name": "sk-archeologicke-lokality_SK.xlsx",
           "size": 25365
+        }
+      }
+    },
+    {
+      "id": "sk-bitky-osmansko-habsburskych-vojen",
+      "name": "Bitky osmansko-habsburských vojen v Uhorsku (1526–1717)",
+      "category": "history",
+      "record_count": 27,
+      "columns": [
+        "battle",
+        "date",
+        "year",
+        "conflict",
+        "result"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_bitiek_osmansko-habsburských_vojen",
+      "updated": "2026-12",
+      "size": 8079,
+      "files": {
+        "csv": {
+          "name": "sk-bitky-osmansko-habsburskych-vojen_SK.csv",
+          "size": 3633
+        },
+        "xlsx": {
+          "name": "sk-bitky-osmansko-habsburskych-vojen_SK.xlsx",
+          "size": 8098
         }
       }
     },
