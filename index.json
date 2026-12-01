@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-01T02:17:39.143Z",
-  "total_datasets": 531,
-  "total_records": 288139,
+  "generated": "2026-12-01T02:17:51.025Z",
+  "total_datasets": 532,
+  "total_records": 288184,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "politics",
@@ -5960,6 +5960,35 @@
         "xlsx": {
           "name": "sk-operni-speaci_SK.xlsx",
           "size": 12305
+        }
+      }
+    },
+    {
+      "id": "sk-slavik-anketa-vitazi-1998-2012",
+      "name": "Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012)",
+      "category": "music",
+      "record_count": 45,
+      "columns": [
+        "year",
+        "category",
+        "gold",
+        "gold_votes",
+        "silver",
+        "silver_votes",
+        "bronze",
+        "bronze_votes"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Slávik_(anketa)",
+      "updated": "2026-12",
+      "size": 13156,
+      "files": {
+        "csv": {
+          "name": "sk-slavik-anketa-vitazi-1998-2012_SK.csv",
+          "size": 4107
+        },
+        "xlsx": {
+          "name": "sk-slavik-anketa-vitazi-1998-2012_SK.xlsx",
+          "size": 8999
         }
       }
     },

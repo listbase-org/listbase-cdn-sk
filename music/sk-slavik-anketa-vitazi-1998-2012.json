@@ -1,0 +1,516 @@
+{
+  "id": "sk-slavik-anketa-vitazi-1998-2012",
+  "name": "Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012)",
+  "title": "Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012)",
+  "description": "Víťazi slovenskej hudobnej ankety Slávik v kategóriách spevák, speváčka a skupina roka v rokoch 1998–2012 – zlatý, strieborný a bronzový slávik s počtom hlasov.",
+  "category": "music",
+  "source": "https://sk.wikipedia.org/wiki/Slávik_(anketa)",
+  "source_url": "https://sk.wikipedia.org/wiki/Slávik_(anketa)",
+  "updated": "2026-12",
+  "record_count": 45,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "type": "string"
+    },
+    {
+      "key": "gold_votes",
+      "label": "Gold Votes",
+      "type": "number"
+    },
+    {
+      "key": "silver",
+      "label": "Silver",
+      "type": "string"
+    },
+    {
+      "key": "silver_votes",
+      "label": "Silver Votes",
+      "type": "number"
+    },
+    {
+      "key": "bronze",
+      "label": "Bronze",
+      "type": "string"
+    },
+    {
+      "key": "bronze_votes",
+      "label": "Bronze Votes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1998,
+      "category": "Spevák roka",
+      "gold": "Pavol Habera",
+      "gold_votes": 22270,
+      "silver": "Robo Kazík",
+      "silver_votes": 9729,
+      "bronze": "Miro Žbirka",
+      "bronze_votes": 9216
+    },
+    {
+      "year": 1999,
+      "category": "Spevák roka",
+      "gold": "Pavol Habera",
+      "gold_votes": 43700,
+      "silver": "Richard Müller",
+      "silver_votes": 21799,
+      "bronze": "Robo Kazík",
+      "bronze_votes": 12897
+    },
+    {
+      "year": 2000,
+      "category": "Spevák roka",
+      "gold": "Jožo Ráž",
+      "gold_votes": 31612,
+      "silver": "Pavol Habera",
+      "silver_votes": 21903,
+      "bronze": "Richard Müller",
+      "bronze_votes": 7495
+    },
+    {
+      "year": 2001,
+      "category": "Spevák roka",
+      "gold": "Jožo Ráž",
+      "gold_votes": 22120,
+      "silver": "Pavol Habera",
+      "silver_votes": 12416,
+      "bronze": "Richard Müller",
+      "bronze_votes": 11584
+    },
+    {
+      "year": 2002,
+      "category": "Spevák roka",
+      "gold": "Miro Žbirka",
+      "gold_votes": 16604,
+      "silver": "Jožo Ráž",
+      "silver_votes": 15676,
+      "bronze": "Pavol Habera",
+      "bronze_votes": 12069
+    },
+    {
+      "year": 2003,
+      "category": "Spevák roka",
+      "gold": "Richard Müller",
+      "gold_votes": 17506,
+      "silver": "Miro Žbirka",
+      "silver_votes": 16828,
+      "bronze": "Jožo Ráž",
+      "bronze_votes": 15871
+    },
+    {
+      "year": 2004,
+      "category": "Spevák roka",
+      "gold": "Miro Žbirka",
+      "gold_votes": 7824,
+      "silver": "Jožo Ráž",
+      "silver_votes": 5321,
+      "bronze": "Richard Müller",
+      "bronze_votes": 4481
+    },
+    {
+      "year": 2005,
+      "category": "Spevák roka",
+      "gold": "Miro Žbrika",
+      "gold_votes": 11436,
+      "silver": "Richard Müller",
+      "silver_votes": 4555,
+      "bronze": "Pavol Habera",
+      "bronze_votes": 3844
+    },
+    {
+      "year": 2006,
+      "category": "Spevák roka",
+      "gold": "Peter Cmorik",
+      "gold_votes": 9470,
+      "silver": "Miro Žbirka",
+      "silver_votes": 6627,
+      "bronze": "Pavol Habera",
+      "bronze_votes": 3801
+    },
+    {
+      "year": 2007,
+      "category": "Spevák roka",
+      "gold": "Peter Cmorik",
+      "gold_votes": 9421,
+      "silver": "Miro Žbirka",
+      "silver_votes": 7574,
+      "bronze": "Mário „Kuly“ Kollár",
+      "bronze_votes": 6682
+    },
+    {
+      "year": 2008,
+      "category": "Spevák roka",
+      "gold": "Peter Cmorik",
+      "gold_votes": 13017,
+      "silver": "Mário „Kuly“ Kollár",
+      "silver_votes": 10958,
+      "bronze": "Miro Žbirka",
+      "bronze_votes": 9116
+    },
+    {
+      "year": 2009,
+      "category": "Spevák roka",
+      "gold": "Peter Cmorik",
+      "gold_votes": 15803,
+      "silver": "Miro Žbirka",
+      "silver_votes": 11886,
+      "bronze": "Richard Müller",
+      "bronze_votes": 6325
+    },
+    {
+      "year": 2010,
+      "category": "Spevák roka",
+      "gold": "Richard Müller",
+      "gold_votes": 13898,
+      "silver": "Peter Cmorik",
+      "silver_votes": 12508,
+      "bronze": "Miro Žbirka",
+      "bronze_votes": 6889
+    },
+    {
+      "year": 2011,
+      "category": "Spevák roka",
+      "gold": "Richard Müller",
+      "gold_votes": 10553,
+      "silver": "Peter Cmorik",
+      "silver_votes": 9690,
+      "bronze": "Miro Žbirka",
+      "bronze_votes": 9455
+    },
+    {
+      "year": 2012,
+      "category": "Spevák roka",
+      "gold": "Peter Cmorik",
+      "gold_votes": 5616,
+      "silver": "Miro Žbirka",
+      "silver_votes": 5023,
+      "bronze": "Richard Müller",
+      "bronze_votes": 4911
+    },
+    {
+      "year": 1998,
+      "category": "Speváčka roka",
+      "gold": "Barbara Haščáková",
+      "gold_votes": 19476,
+      "silver": "Marika Gombitová",
+      "silver_votes": 17017,
+      "bronze": "Marcela Laiferová",
+      "bronze_votes": 8321
+    },
+    {
+      "year": 1999,
+      "category": "Speváčka roka",
+      "gold": "Jana Kirschner",
+      "gold_votes": 35127,
+      "silver": "Barbara Haščáková",
+      "silver_votes": 30122,
+      "bronze": "Marika Gombitová",
+      "bronze_votes": 16194
+    },
+    {
+      "year": 2000,
+      "category": "Speváčka roka",
+      "gold": "Jana Kirschner",
+      "gold_votes": 47356,
+      "silver": "Marika Gombitová",
+      "silver_votes": 10207,
+      "bronze": "Barbara Haščáková",
+      "bronze_votes": 7838
+    },
+    {
+      "year": 2001,
+      "category": "Speváčka roka",
+      "gold": "Jana Kirschner",
+      "gold_votes": 34030,
+      "silver": "Marika Gombitová",
+      "silver_votes": 16450,
+      "bronze": "Katarína Hasprová",
+      "bronze_votes": 5970
+    },
+    {
+      "year": 2002,
+      "category": "Speváčka roka",
+      "gold": "Jana Kirschner",
+      "gold_votes": 26632,
+      "silver": "Marika Gombitová",
+      "silver_votes": 13773,
+      "bronze": "Jadranka",
+      "bronze_votes": 10593
+    },
+    {
+      "year": 2003,
+      "category": "Speváčka roka",
+      "gold": "Misha",
+      "gold_votes": 21120,
+      "silver": "Jana Kirschner",
+      "silver_votes": 16975,
+      "bronze": "Jadranka",
+      "bronze_votes": 9950
+    },
+    {
+      "year": 2004,
+      "category": "Speváčka roka",
+      "gold": "Misha",
+      "gold_votes": 6861,
+      "silver": "Jana Kirschner",
+      "silver_votes": 6064,
+      "bronze": "Jadranka",
+      "bronze_votes": 3571
+    },
+    {
+      "year": 2005,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 7392,
+      "silver": "Marika Gombitová",
+      "silver_votes": 4610,
+      "bronze": "Jana Kirschner",
+      "bronze_votes": 3825
+    },
+    {
+      "year": 2006,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 12417,
+      "silver": "Katarína Knechtová",
+      "silver_votes": 8442,
+      "bronze": "Marika Gombitová",
+      "bronze_votes": 3247
+    },
+    {
+      "year": 2007,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 14131,
+      "silver": "Katarína Knechtová",
+      "silver_votes": 6567,
+      "bronze": "Zdenka Predná",
+      "bronze_votes": 6281
+    },
+    {
+      "year": 2008,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 17108,
+      "silver": "Katarína Knechtová",
+      "silver_votes": 13023,
+      "bronze": "Zdenka Predná",
+      "bronze_votes": 6378
+    },
+    {
+      "year": 2009,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 16697,
+      "silver": "Jana Kirschner",
+      "silver_votes": 14139,
+      "bronze": "Katarína Knechtová",
+      "bronze_votes": 13139
+    },
+    {
+      "year": 2010,
+      "category": "Speváčka roka",
+      "gold": "Zuzana Smatanová",
+      "gold_votes": 14514,
+      "silver": "Tina",
+      "silver_votes": 12345,
+      "bronze": "Jana Kirschner",
+      "bronze_votes": 7957
+    },
+    {
+      "year": 2011,
+      "category": "Speváčka roka",
+      "gold": "Tina",
+      "gold_votes": 12040,
+      "silver": "Zuzana Smatanová",
+      "silver_votes": 11032,
+      "bronze": "Katarína Knechtová",
+      "bronze_votes": 9517
+    },
+    {
+      "year": 2012,
+      "category": "Speváčka roka",
+      "gold": "Tina",
+      "gold_votes": 6526,
+      "silver": "Celeste Buckingham",
+      "silver_votes": 6444,
+      "bronze": "Zuzana Smatanová",
+      "bronze_votes": 5383
+    },
+    {
+      "year": 1998,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 20772,
+      "silver": "Senzus",
+      "silver_votes": 19142,
+      "bronze": "Noga & Skrúcaný",
+      "bronze_votes": 10807
+    },
+    {
+      "year": 1999,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 50631,
+      "silver": "IMT Smile",
+      "silver_votes": 27346,
+      "bronze": "Senzus",
+      "bronze_votes": 20555
+    },
+    {
+      "year": 2000,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 34396,
+      "silver": "IMT Smile",
+      "silver_votes": 18092,
+      "bronze": "Senzus",
+      "bronze_votes": 11743
+    },
+    {
+      "year": 2001,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 32584,
+      "silver": "No Name",
+      "silver_votes": 13448,
+      "bronze": "Iné Kafe",
+      "bronze_votes": 7872
+    },
+    {
+      "year": 2002,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 27962,
+      "silver": "No Name",
+      "silver_votes": 18345,
+      "bronze": "Senzus",
+      "bronze_votes": 10423
+    },
+    {
+      "year": 2003,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 29811,
+      "silver": "No Name",
+      "silver_votes": 14835,
+      "bronze": "Horkýže Slíže",
+      "bronze_votes": 8020
+    },
+    {
+      "year": 2004,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 10001,
+      "silver": "No Name",
+      "silver_votes": 6411,
+      "bronze": "Desmod",
+      "bronze_votes": 3526
+    },
+    {
+      "year": 2005,
+      "category": "Skupina roka",
+      "gold": "Elán",
+      "gold_votes": 7916,
+      "silver": "No Name",
+      "silver_votes": 5914,
+      "bronze": "Desmod",
+      "bronze_votes": 4291
+    },
+    {
+      "year": 2006,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 11485,
+      "silver": "Peha",
+      "silver_votes": 5440,
+      "bronze": "Elán",
+      "bronze_votes": 5303
+    },
+    {
+      "year": 2007,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 16079,
+      "silver": "Elán",
+      "silver_votes": 6322,
+      "bronze": "Peha",
+      "bronze_votes": 3436
+    },
+    {
+      "year": 2008,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 25043,
+      "silver": "Elán",
+      "silver_votes": 8846,
+      "bronze": "No Name",
+      "bronze_votes": 6856
+    },
+    {
+      "year": 2009,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 24974,
+      "silver": "Elán",
+      "silver_votes": 8340,
+      "bronze": "Gladiator",
+      "bronze_votes": 7861
+    },
+    {
+      "year": 2010,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 14460,
+      "silver": "Elán",
+      "silver_votes": 9179,
+      "bronze": "IMT Smile",
+      "bronze_votes": 7904
+    },
+    {
+      "year": 2011,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 16299,
+      "silver": "IMT Smile",
+      "silver_votes": 10357,
+      "bronze": "Elán",
+      "bronze_votes": 9054
+    },
+    {
+      "year": 2012,
+      "category": "Skupina roka",
+      "gold": "Desmod",
+      "gold_votes": 8176,
+      "silver": "IMT Smile",
+      "silver_votes": 4732,
+      "bronze": "Elán",
+      "bronze_votes": 4070
+    }
+  ],
+  "meta": {
+    "title": "Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012) - Free Download",
+    "description": "Víťazi slovenskej hudobnej ankety Slávik v kategóriách spevák, speváčka a skupina roka v rokoch 1998–2012 – zlatý, strieborný a bronzový slávik s počtom hlasov. Contains 45 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012) | ListBase",
+    "seo_description": "Download Anketa Slávik – zlatý, strieborný a bronzový slávik (1998–2012) — 45 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 45 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Slávik_(anketa)"
+    ]
+  }
+}
