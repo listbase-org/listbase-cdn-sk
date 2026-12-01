@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-01T02:17:51.025Z",
-  "total_datasets": 532,
-  "total_records": 288184,
+  "generated": "2026-12-01T02:18:01.589Z",
+  "total_datasets": 533,
+  "total_records": 288205,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "geography",
@@ -3146,6 +3146,31 @@
         "xlsx": {
           "name": "sk-vinoteky_SK.xlsx",
           "size": 14707
+        }
+      }
+    },
+    {
+      "id": "sk-vyroba-masa-podla-druhov",
+      "name": "Výroba mäsa na Slovensku podľa druhov (2005–2025)",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "beef_veal_thousand_t",
+        "pigmeat_thousand_t",
+        "poultry_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 4898,
+      "files": {
+        "csv": {
+          "name": "sk-vyroba-masa-podla-druhov_SK.csv",
+          "size": 657
+        },
+        "xlsx": {
+          "name": "sk-vyroba-masa-podla-druhov_SK.xlsx",
+          "size": 7284
         }
       }
     },

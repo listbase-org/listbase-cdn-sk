@@ -1,0 +1,172 @@
+{
+  "id": "sk-vyroba-masa-podla-druhov",
+  "name": "Výroba mäsa na Slovensku podľa druhov (2005–2025)",
+  "title": "Výroba mäsa na Slovensku podľa druhov (2005–2025)",
+  "description": "Mäso vyrobené na bitúnkoch na Slovensku (tis. ton, jatočná hmotnosť) – hovädzie a teľacie, bravčové a hydinové, podľa rokov. Údaje o hydine za roky 2009–2017 Eurostat nezverejňuje. Zdroj: Eurostat (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "beef_veal_thousand_t",
+      "label": "Beef Veal Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pigmeat_thousand_t",
+      "label": "Pigmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "beef_veal_thousand_t": 26.38,
+      "pigmeat_thousand_t": 139.94,
+      "poultry_thousand_t": 92.2
+    },
+    {
+      "year": 2006,
+      "beef_veal_thousand_t": 21.41,
+      "pigmeat_thousand_t": 122.26,
+      "poultry_thousand_t": 94.23
+    },
+    {
+      "year": 2007,
+      "beef_veal_thousand_t": 22.99,
+      "pigmeat_thousand_t": 113.82,
+      "poultry_thousand_t": 84.31
+    },
+    {
+      "year": 2008,
+      "beef_veal_thousand_t": 19.86,
+      "pigmeat_thousand_t": 102.41,
+      "poultry_thousand_t": 77.66
+    },
+    {
+      "year": 2009,
+      "beef_veal_thousand_t": 15.79,
+      "pigmeat_thousand_t": 70.15,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2010,
+      "beef_veal_thousand_t": 13.61,
+      "pigmeat_thousand_t": 68.6,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2011,
+      "beef_veal_thousand_t": 11.28,
+      "pigmeat_thousand_t": 56.91,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2012,
+      "beef_veal_thousand_t": 9.76,
+      "pigmeat_thousand_t": 54.16,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2013,
+      "beef_veal_thousand_t": 9.53,
+      "pigmeat_thousand_t": 52.4,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2014,
+      "beef_veal_thousand_t": 8.83,
+      "pigmeat_thousand_t": 33.77,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2015,
+      "beef_veal_thousand_t": 8.4,
+      "pigmeat_thousand_t": 45.24,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2016,
+      "beef_veal_thousand_t": 8.29,
+      "pigmeat_thousand_t": 48.34,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2017,
+      "beef_veal_thousand_t": 7.79,
+      "pigmeat_thousand_t": 49.47,
+      "poultry_thousand_t": ""
+    },
+    {
+      "year": 2018,
+      "beef_veal_thousand_t": 8.11,
+      "pigmeat_thousand_t": 57.41,
+      "poultry_thousand_t": 74.53
+    },
+    {
+      "year": 2019,
+      "beef_veal_thousand_t": 8.27,
+      "pigmeat_thousand_t": 62.8,
+      "poultry_thousand_t": 71.5
+    },
+    {
+      "year": 2020,
+      "beef_veal_thousand_t": 7.93,
+      "pigmeat_thousand_t": 61.01,
+      "poultry_thousand_t": 73
+    },
+    {
+      "year": 2021,
+      "beef_veal_thousand_t": 9.02,
+      "pigmeat_thousand_t": 60.7,
+      "poultry_thousand_t": 77.32
+    },
+    {
+      "year": 2022,
+      "beef_veal_thousand_t": 7.78,
+      "pigmeat_thousand_t": 51.86,
+      "poultry_thousand_t": 77.37
+    },
+    {
+      "year": 2023,
+      "beef_veal_thousand_t": 7.22,
+      "pigmeat_thousand_t": 46.86,
+      "poultry_thousand_t": 77.36
+    },
+    {
+      "year": 2024,
+      "beef_veal_thousand_t": 7,
+      "pigmeat_thousand_t": 38.36,
+      "poultry_thousand_t": 80.22
+    },
+    {
+      "year": 2025,
+      "beef_veal_thousand_t": 6.29,
+      "pigmeat_thousand_t": 40.84,
+      "poultry_thousand_t": 87.11
+    }
+  ],
+  "meta": {
+    "title": "Výroba mäsa na Slovensku podľa druhov (2005–2025) - Free Download",
+    "description": "Mäso vyrobené na bitúnkoch na Slovensku (tis. ton, jatočná hmotnosť) – hovädzie a teľacie, bravčové a hydinové, podľa rokov. Údaje o hydine za roky 2009–2017 Eurostat nezverejňuje. Zdroj: Eurostat (apro_mt_pann). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výroba mäsa na Slovensku podľa druhov (2005–2025) | ListBase",
+    "seo_description": "Download Výroba mäsa na Slovensku podľa druhov (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en"
+    ]
+  }
+}
