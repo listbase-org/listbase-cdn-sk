@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-01T02:18:01.589Z",
-  "total_datasets": 533,
-  "total_records": 288205,
+  "generated": "2026-12-02T02:25:56.713Z",
+  "total_datasets": 534,
+  "total_records": 288236,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -2826,6 +2826,32 @@
         "xlsx": {
           "name": "sk-banky-bic_SK.xlsx",
           "size": 15512
+        }
+      }
+    },
+    {
+      "id": "sk-deficit-a-dlh-verejnej-spravy",
+      "name": "Deficit a dlh verejnej správy Slovenska (1995 – 2025)",
+      "category": "finance",
+      "record_count": 31,
+      "columns": [
+        "year",
+        "deficit_surplus_pct_gdp",
+        "deficit_surplus_mln_eur",
+        "gov_debt_pct_gdp",
+        "gov_debt_mln_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 7542,
+      "files": {
+        "csv": {
+          "name": "sk-deficit-a-dlh-verejnej-spravy_SK.csv",
+          "size": 1341
+        },
+        "xlsx": {
+          "name": "sk-deficit-a-dlh-verejnej-spravy_SK.xlsx",
+          "size": 7764
         }
       }
     },

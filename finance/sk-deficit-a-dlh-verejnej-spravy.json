@@ -1,0 +1,268 @@
+{
+  "id": "sk-deficit-a-dlh-verejnej-spravy",
+  "name": "Deficit a dlh verejnej správy Slovenska (1995 – 2025)",
+  "title": "Deficit a dlh verejnej správy Slovenska (1995 – 2025)",
+  "description": "Saldo (deficit/prebytok) a hrubý dlh verejnej správy Slovenskej republiky v % HDP a v miliónoch eur podľa rokov (Eurostat, metodika EDP).",
+  "category": "finance",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "deficit_surplus_pct_gdp",
+      "label": "Deficit Surplus Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "deficit_surplus_mln_eur",
+      "label": "Deficit Surplus Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "gov_debt_pct_gdp",
+      "label": "Gov Debt Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "gov_debt_mln_eur",
+      "label": "Gov Debt Mln Eur",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "deficit_surplus_pct_gdp": -3.4,
+      "deficit_surplus_mln_eur": -532.2,
+      "gov_debt_pct_gdp": 21.3,
+      "gov_debt_mln_eur": 3309
+    },
+    {
+      "year": 1996,
+      "deficit_surplus_pct_gdp": -9.7,
+      "deficit_surplus_mln_eur": -1673.9,
+      "gov_debt_pct_gdp": 30.3,
+      "gov_debt_mln_eur": 5089.8
+    },
+    {
+      "year": 1997,
+      "deficit_surplus_pct_gdp": -6.2,
+      "deficit_surplus_mln_eur": -1211.3,
+      "gov_debt_pct_gdp": 32.8,
+      "gov_debt_mln_eur": 6323.8
+    },
+    {
+      "year": 1998,
+      "deficit_surplus_pct_gdp": -5.4,
+      "deficit_surplus_mln_eur": -1096,
+      "gov_debt_pct_gdp": 33.9,
+      "gov_debt_mln_eur": 6324.5
+    },
+    {
+      "year": 1999,
+      "deficit_surplus_pct_gdp": -7.3,
+      "deficit_surplus_mln_eur": -1416.8,
+      "gov_debt_pct_gdp": 47.1,
+      "gov_debt_mln_eur": 9580.6
+    },
+    {
+      "year": 2000,
+      "deficit_surplus_pct_gdp": -12.7,
+      "deficit_surplus_mln_eur": -2838.6,
+      "gov_debt_pct_gdp": 50.6,
+      "gov_debt_mln_eur": 10975.3
+    },
+    {
+      "year": 2001,
+      "deficit_surplus_pct_gdp": -7.7,
+      "deficit_surplus_mln_eur": -1848.2,
+      "gov_debt_pct_gdp": 51.4,
+      "gov_debt_mln_eur": 12406.1
+    },
+    {
+      "year": 2002,
+      "deficit_surplus_pct_gdp": -8.4,
+      "deficit_surplus_mln_eur": -2196.9,
+      "gov_debt_pct_gdp": 45.6,
+      "gov_debt_mln_eur": 12350.2
+    },
+    {
+      "year": 2003,
+      "deficit_surplus_pct_gdp": -2.3,
+      "deficit_surplus_mln_eur": -682.7,
+      "gov_debt_pct_gdp": 43.6,
+      "gov_debt_mln_eur": 13159.8
+    },
+    {
+      "year": 2004,
+      "deficit_surplus_pct_gdp": -2.4,
+      "deficit_surplus_mln_eur": -816.9,
+      "gov_debt_pct_gdp": 42,
+      "gov_debt_mln_eur": 15020
+    },
+    {
+      "year": 2005,
+      "deficit_surplus_pct_gdp": -2.9,
+      "deficit_surplus_mln_eur": -1121.1,
+      "gov_debt_pct_gdp": 35,
+      "gov_debt_mln_eur": 13988.4
+    },
+    {
+      "year": 2006,
+      "deficit_surplus_pct_gdp": -3.6,
+      "deficit_surplus_mln_eur": -1627.7,
+      "gov_debt_pct_gdp": 31.5,
+      "gov_debt_mln_eur": 15544.4
+    },
+    {
+      "year": 2007,
+      "deficit_surplus_pct_gdp": -2.3,
+      "deficit_surplus_mln_eur": -1272.6,
+      "gov_debt_pct_gdp": 30.4,
+      "gov_debt_mln_eur": 17214.4
+    },
+    {
+      "year": 2008,
+      "deficit_surplus_pct_gdp": -2.5,
+      "deficit_surplus_mln_eur": -1678.6,
+      "gov_debt_pct_gdp": 28.6,
+      "gov_debt_mln_eur": 19629.8
+    },
+    {
+      "year": 2009,
+      "deficit_surplus_pct_gdp": -8.2,
+      "deficit_surplus_mln_eur": -5242.6,
+      "gov_debt_pct_gdp": 36.4,
+      "gov_debt_mln_eur": 23320.7
+    },
+    {
+      "year": 2010,
+      "deficit_surplus_pct_gdp": -7.4,
+      "deficit_surplus_mln_eur": -5116.3,
+      "gov_debt_pct_gdp": 40.7,
+      "gov_debt_mln_eur": 27939.9
+    },
+    {
+      "year": 2011,
+      "deficit_surplus_pct_gdp": -4.4,
+      "deficit_surplus_mln_eur": -3119.9,
+      "gov_debt_pct_gdp": 43.3,
+      "gov_debt_mln_eur": 30994.2
+    },
+    {
+      "year": 2012,
+      "deficit_surplus_pct_gdp": -4.4,
+      "deficit_surplus_mln_eur": -3219.1,
+      "gov_debt_pct_gdp": 51.7,
+      "gov_debt_mln_eur": 38108
+    },
+    {
+      "year": 2013,
+      "deficit_surplus_pct_gdp": -2.9,
+      "deficit_surplus_mln_eur": -2135.7,
+      "gov_debt_pct_gdp": 54.6,
+      "gov_debt_mln_eur": 40762.9
+    },
+    {
+      "year": 2014,
+      "deficit_surplus_pct_gdp": -3.2,
+      "deficit_surplus_mln_eur": -2484.5,
+      "gov_debt_pct_gdp": 53.4,
+      "gov_debt_mln_eur": 40878.2
+    },
+    {
+      "year": 2015,
+      "deficit_surplus_pct_gdp": -2.8,
+      "deficit_surplus_mln_eur": -2236.1,
+      "gov_debt_pct_gdp": 51.6,
+      "gov_debt_mln_eur": 41473.6
+    },
+    {
+      "year": 2016,
+      "deficit_surplus_pct_gdp": -2.6,
+      "deficit_surplus_mln_eur": -2116.9,
+      "gov_debt_pct_gdp": 52.1,
+      "gov_debt_mln_eur": 42553.9
+    },
+    {
+      "year": 2017,
+      "deficit_surplus_pct_gdp": -1,
+      "deficit_surplus_mln_eur": -836.6,
+      "gov_debt_pct_gdp": 51.4,
+      "gov_debt_mln_eur": 43653.9
+    },
+    {
+      "year": 2018,
+      "deficit_surplus_pct_gdp": -1,
+      "deficit_surplus_mln_eur": -908.2,
+      "gov_debt_pct_gdp": 49.4,
+      "gov_debt_mln_eur": 44479.2
+    },
+    {
+      "year": 2019,
+      "deficit_surplus_pct_gdp": -1.2,
+      "deficit_surplus_mln_eur": -1139.3,
+      "gov_debt_pct_gdp": 48.1,
+      "gov_debt_mln_eur": 45391.9
+    },
+    {
+      "year": 2020,
+      "deficit_surplus_pct_gdp": -5.3,
+      "deficit_surplus_mln_eur": -4995.1,
+      "gov_debt_pct_gdp": 58.3,
+      "gov_debt_mln_eur": 55090.9
+    },
+    {
+      "year": 2021,
+      "deficit_surplus_pct_gdp": -5.1,
+      "deficit_surplus_mln_eur": -5186,
+      "gov_debt_pct_gdp": 60.2,
+      "gov_debt_mln_eur": 61355.9
+    },
+    {
+      "year": 2022,
+      "deficit_surplus_pct_gdp": -1.6,
+      "deficit_surplus_mln_eur": -1721.8,
+      "gov_debt_pct_gdp": 57.7,
+      "gov_debt_mln_eur": 63508.4
+    },
+    {
+      "year": 2023,
+      "deficit_surplus_pct_gdp": -5.3,
+      "deficit_surplus_mln_eur": -6573.4,
+      "gov_debt_pct_gdp": 55.5,
+      "gov_debt_mln_eur": 68881.9
+    },
+    {
+      "year": 2024,
+      "deficit_surplus_pct_gdp": -5.4,
+      "deficit_surplus_mln_eur": -7162.1,
+      "gov_debt_pct_gdp": 58.9,
+      "gov_debt_mln_eur": 77728.2
+    },
+    {
+      "year": 2025,
+      "deficit_surplus_pct_gdp": -4.4,
+      "deficit_surplus_mln_eur": -6145.9,
+      "gov_debt_pct_gdp": 60.5,
+      "gov_debt_mln_eur": 83957
+    }
+  ],
+  "meta": {
+    "title": "Deficit a dlh verejnej správy Slovenska (1995 – 2025) - Free Download",
+    "description": "Saldo (deficit/prebytok) a hrubý dlh verejnej správy Slovenskej republiky v % HDP a v miliónoch eur podľa rokov (Eurostat, metodika EDP). Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deficit a dlh verejnej správy Slovenska (1995 – 2025) | ListBase",
+    "seo_description": "Download Deficit a dlh verejnej správy Slovenska (1995 – 2025) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en"
+    ]
+  }
+}
