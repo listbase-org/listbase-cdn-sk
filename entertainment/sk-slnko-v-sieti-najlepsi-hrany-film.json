@@ -1,0 +1,373 @@
+{
+  "id": "sk-slnko-v-sieti-najlepsi-hrany-film",
+  "name": "Slnko v sieti za najlepší hraný film — víťazi a nominácie",
+  "title": "Slnko v sieti za najlepší hraný film — víťazi a nominácie",
+  "description": "Laureáti a nominované filmy národnej filmovej ceny Slnko v sieti v kategórii Najlepší hraný film podľa ročníkov, s menom režiséra.",
+  "category": "entertainment",
+  "source": "https://sk.wikipedia.org/wiki/Slnko_v_sieti_za_Najlepší_hraný_film",
+  "source_url": "https://sk.wikipedia.org/wiki/Slnko_v_sieti_za_Najlepší_hraný_film",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "number"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": 1,
+      "year": 2006,
+      "film": "Slnečný štát",
+      "director": "Martin Šulík",
+      "result": "víťaz"
+    },
+    {
+      "edition": 1,
+      "year": 2006,
+      "film": "Príbehy obyčajného šialenstva",
+      "director": "Petr Zelenka",
+      "result": "nominácia"
+    },
+    {
+      "edition": 1,
+      "year": 2006,
+      "film": "Šialení",
+      "director": "Jan Švankmajer",
+      "result": "nominácia"
+    },
+    {
+      "edition": 2,
+      "year": 2008,
+      "film": "Muzika",
+      "director": "Juraj Nvota",
+      "result": "víťaz"
+    },
+    {
+      "edition": 2,
+      "year": 2008,
+      "film": "Obsluhoval som anglického kráľa",
+      "director": "Jiří Menzel",
+      "result": "nominácia"
+    },
+    {
+      "edition": 2,
+      "year": 2008,
+      "film": "Tajnosti",
+      "director": "Alice Nellis",
+      "result": "nominácia"
+    },
+    {
+      "edition": 3,
+      "year": 2010,
+      "film": "Pokoj v duši",
+      "director": "Vladimír Balko",
+      "result": "víťaz"
+    },
+    {
+      "edition": 3,
+      "year": 2010,
+      "film": "Líštičky",
+      "director": "Mira Fornay",
+      "result": "nominácia"
+    },
+    {
+      "edition": 3,
+      "year": 2010,
+      "film": "Nedodržaný sľub",
+      "director": "Jiří Chlumský",
+      "result": "nominácia"
+    },
+    {
+      "edition": 4,
+      "year": 2012,
+      "film": "Dom",
+      "director": "Zuzana Liová",
+      "result": "víťaz"
+    },
+    {
+      "edition": 4,
+      "year": 2012,
+      "film": "Cigán",
+      "director": "Martin Šulík",
+      "result": "nominácia"
+    },
+    {
+      "edition": 4,
+      "year": 2012,
+      "film": "Marhuľový ostrov",
+      "director": "Peter Bebjak",
+      "result": "nominácia"
+    },
+    {
+      "edition": 5,
+      "year": 2014,
+      "film": "Môj pes Killer",
+      "director": "Mira Fornay",
+      "result": "víťaz"
+    },
+    {
+      "edition": 5,
+      "year": 2014,
+      "film": "Kandidát",
+      "director": "Jonáš Karásek",
+      "result": "nominácia"
+    },
+    {
+      "edition": 5,
+      "year": 2014,
+      "film": "Zázrak",
+      "director": "Juraj Lehotský",
+      "result": "nominácia"
+    },
+    {
+      "edition": 6,
+      "year": 2016,
+      "film": "Eva Nová",
+      "director": "Marko Škop",
+      "result": "víťaz"
+    },
+    {
+      "edition": 6,
+      "year": 2016,
+      "film": "Deti",
+      "director": "Jaroslav Vojtek",
+      "result": "nominácia"
+    },
+    {
+      "edition": 6,
+      "year": 2016,
+      "film": "Koza",
+      "director": "Ivan Ostrochovský",
+      "result": "nominácia"
+    },
+    {
+      "edition": 7,
+      "year": 2017,
+      "film": "Učiteľka",
+      "director": "Jan Hřebejk",
+      "result": "víťaz"
+    },
+    {
+      "edition": 7,
+      "year": 2017,
+      "film": "Ja, Olga Hepnarová",
+      "director": "Tomáš Weinreb • Petr Kazda",
+      "result": "nominácia"
+    },
+    {
+      "edition": 7,
+      "year": 2017,
+      "film": "Masaryk",
+      "director": "Julius Ševčík",
+      "result": "nominácia"
+    },
+    {
+      "edition": 8,
+      "year": 2018,
+      "film": "Čiara",
+      "director": "Peter Bebjak",
+      "result": "víťaz"
+    },
+    {
+      "edition": 8,
+      "year": 2018,
+      "film": "Piata loď",
+      "director": "Iveta Grófová",
+      "result": "nominácia"
+    },
+    {
+      "edition": 8,
+      "year": 2018,
+      "film": "Špina",
+      "director": "Tereza Nvotová",
+      "result": "nominácia"
+    },
+    {
+      "edition": 9,
+      "year": 2019,
+      "film": "Tlmočník",
+      "director": "Martin Šulík",
+      "result": "víťaz"
+    },
+    {
+      "edition": 9,
+      "year": 2019,
+      "film": "Hmyz",
+      "director": "Jan Švankmajer",
+      "result": "nominácia"
+    },
+    {
+      "edition": 9,
+      "year": 2019,
+      "film": "Jan Palach",
+      "director": "Robert Sedláček",
+      "result": "nominácia"
+    },
+    {
+      "edition": 9,
+      "year": 2019,
+      "film": "Toman",
+      "director": "Ondřej Trojan",
+      "result": "nominácia"
+    },
+    {
+      "edition": 10,
+      "year": 2020,
+      "film": "Nech je svetlo",
+      "director": "Marko Škop",
+      "result": "víťaz"
+    },
+    {
+      "edition": 10,
+      "year": 2020,
+      "film": "Amnestie",
+      "director": "Jonáš Karásek",
+      "result": "nominácia"
+    },
+    {
+      "edition": 10,
+      "year": 2020,
+      "film": "Punk je hned!",
+      "director": "Juraj Šlauka",
+      "result": "nominácia"
+    },
+    {
+      "edition": 11,
+      "year": 2022,
+      "film": "Cenzorka",
+      "director": "Peter Kerekes",
+      "result": "víťaz"
+    },
+    {
+      "edition": 11,
+      "year": 2022,
+      "film": "Muž so zajačímí ušami",
+      "director": "Martin Šulík",
+      "result": "nominácia"
+    },
+    {
+      "edition": 11,
+      "year": 2022,
+      "film": "Služobníci",
+      "director": "Ivan Ostrochovský",
+      "result": "nominácia"
+    },
+    {
+      "edition": 12,
+      "year": 2023,
+      "film": "Obeť",
+      "director": "Michal Blaško",
+      "result": "víťaz"
+    },
+    {
+      "edition": 12,
+      "year": 2023,
+      "film": "Čierne na bielom koni",
+      "director": "Rastislav Boroš",
+      "result": "nominácia"
+    },
+    {
+      "edition": 12,
+      "year": 2023,
+      "film": "Piargy",
+      "director": "Ivo Trajkov",
+      "result": "nominácia"
+    },
+    {
+      "edition": 13,
+      "year": 2024,
+      "film": "Invalid",
+      "director": "Jonáš Karásek",
+      "result": "víťaz"
+    },
+    {
+      "edition": 13,
+      "year": 2024,
+      "film": "Slúžka",
+      "director": "Mariana Čengel Solčanská",
+      "result": "nominácia"
+    },
+    {
+      "edition": 13,
+      "year": 2024,
+      "film": "Svetloplachosť",
+      "director": "Ivan Ostrochovský • Pavol Pekarčík",
+      "result": "nominácia"
+    },
+    {
+      "edition": 14,
+      "year": 2025,
+      "film": "Vlny",
+      "director": "Jiří Mádl",
+      "result": "víťaz"
+    },
+    {
+      "edition": 14,
+      "year": 2025,
+      "film": "Ema a smrtihlav",
+      "director": "Iveta Grófová",
+      "result": "nominácia"
+    },
+    {
+      "edition": 14,
+      "year": 2025,
+      "film": "Spiaci účet",
+      "director": "Miloslav Luther",
+      "result": "nominácia"
+    },
+    {
+      "edition": 15,
+      "year": 2026,
+      "film": "Otec",
+      "director": "Tereza Nvotová",
+      "result": "víťaz"
+    },
+    {
+      "edition": 15,
+      "year": 2026,
+      "film": "Nepela",
+      "director": "Gregor Valentovič",
+      "result": "nominácia"
+    },
+    {
+      "edition": 15,
+      "year": 2026,
+      "film": "Potopa",
+      "director": "Martin Gonda",
+      "result": "nominácia"
+    }
+  ],
+  "meta": {
+    "title": "Slnko v sieti za najlepší hraný film — víťazi a nominácie - Free Download",
+    "description": "Laureáti a nominované filmy národnej filmovej ceny Slnko v sieti v kategórii Najlepší hraný film podľa ročníkov, s menom režiséra. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slnko v sieti za najlepší hraný film — víťazi a nominácie | ListBase",
+    "seo_description": "Download Slnko v sieti za najlepší hraný film — víťazi a nominácie — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Slnko_v_sieti_za_Najlepší_hraný_film"
+    ]
+  }
+}
