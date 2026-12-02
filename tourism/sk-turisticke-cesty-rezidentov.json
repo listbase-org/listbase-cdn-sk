@@ -1,0 +1,206 @@
+{
+  "id": "sk-turisticke-cesty-rezidentov",
+  "name": "Turistické cesty obyvateľov Slovenska (2012 – 2025)",
+  "title": "Turistické cesty obyvateľov Slovenska (2012 – 2025)",
+  "description": "Počet turistických ciest (aspoň s jedným prenocovaním) rezidentov Slovenska podľa rokov: domáce a zahraničné, súkromné a služobné, krátke (1 – 3 noci) a dlhé (4 a viac nocí) (Eurostat).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "trips_total",
+      "label": "Trips Total",
+      "type": "number"
+    },
+    {
+      "key": "domestic_trips",
+      "label": "Domestic Trips",
+      "type": "number"
+    },
+    {
+      "key": "outbound_trips",
+      "label": "Outbound Trips",
+      "type": "number"
+    },
+    {
+      "key": "personal_trips",
+      "label": "Personal Trips",
+      "type": "number"
+    },
+    {
+      "key": "business_trips",
+      "label": "Business Trips",
+      "type": "number"
+    },
+    {
+      "key": "short_trips_1_3_nights",
+      "label": "Short Trips 1 3 Nights",
+      "type": "number"
+    },
+    {
+      "key": "long_trips_4_plus_nights",
+      "label": "Long Trips 4 Plus Nights",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "trips_total": 7166228,
+      "domestic_trips": 4477078,
+      "outbound_trips": 2689150,
+      "personal_trips": 5969134,
+      "business_trips": 1197094,
+      "short_trips_1_3_nights": 3255258,
+      "long_trips_4_plus_nights": 3910970
+    },
+    {
+      "year": 2013,
+      "trips_total": 6894459,
+      "domestic_trips": 4765491,
+      "outbound_trips": 2128968,
+      "personal_trips": 5733000,
+      "business_trips": 1161459,
+      "short_trips_1_3_nights": 3856133,
+      "long_trips_4_plus_nights": 3038326
+    },
+    {
+      "year": 2014,
+      "trips_total": 7338373,
+      "domestic_trips": 4931973,
+      "outbound_trips": 2406400,
+      "personal_trips": 5983576,
+      "business_trips": 1354797,
+      "short_trips_1_3_nights": 4605784,
+      "long_trips_4_plus_nights": 2732589
+    },
+    {
+      "year": 2015,
+      "trips_total": 8371958,
+      "domestic_trips": 5594954,
+      "outbound_trips": 2777004,
+      "personal_trips": 6984050,
+      "business_trips": 1387908,
+      "short_trips_1_3_nights": 4926617,
+      "long_trips_4_plus_nights": 3445341
+    },
+    {
+      "year": 2016,
+      "trips_total": 9822863,
+      "domestic_trips": 6727776,
+      "outbound_trips": 3095087,
+      "personal_trips": 8315679,
+      "business_trips": 1507185,
+      "short_trips_1_3_nights": 6118345,
+      "long_trips_4_plus_nights": 3704518
+    },
+    {
+      "year": 2017,
+      "trips_total": 10969834,
+      "domestic_trips": 7100131,
+      "outbound_trips": 3869703,
+      "personal_trips": 9321385,
+      "business_trips": 1648449,
+      "short_trips_1_3_nights": 7023976,
+      "long_trips_4_plus_nights": 3945859
+    },
+    {
+      "year": 2018,
+      "trips_total": 12423438,
+      "domestic_trips": 7761392,
+      "outbound_trips": 4662046,
+      "personal_trips": 10740338,
+      "business_trips": 1683100,
+      "short_trips_1_3_nights": 7497252,
+      "long_trips_4_plus_nights": 4926186
+    },
+    {
+      "year": 2019,
+      "trips_total": 13904259,
+      "domestic_trips": 8689935,
+      "outbound_trips": 5214323,
+      "personal_trips": 12053384,
+      "business_trips": 1850875,
+      "short_trips_1_3_nights": 8227050,
+      "long_trips_4_plus_nights": 5677208
+    },
+    {
+      "year": 2020,
+      "trips_total": 5461791,
+      "domestic_trips": 4417848,
+      "outbound_trips": 1043943,
+      "personal_trips": 4994776,
+      "business_trips": 467015,
+      "short_trips_1_3_nights": 3789899,
+      "long_trips_4_plus_nights": 1671892
+    },
+    {
+      "year": 2021,
+      "trips_total": 6312139,
+      "domestic_trips": 4749846,
+      "outbound_trips": 1562293,
+      "personal_trips": 5926636,
+      "business_trips": 385503,
+      "short_trips_1_3_nights": 3928089,
+      "long_trips_4_plus_nights": 2384051
+    },
+    {
+      "year": 2022,
+      "trips_total": 10444613,
+      "domestic_trips": 7142078,
+      "outbound_trips": 3302534,
+      "personal_trips": 9760240,
+      "business_trips": 684372,
+      "short_trips_1_3_nights": 6605445,
+      "long_trips_4_plus_nights": 3839167
+    },
+    {
+      "year": 2023,
+      "trips_total": 11857540,
+      "domestic_trips": 7486857,
+      "outbound_trips": 4370683,
+      "personal_trips": 10996056,
+      "business_trips": 861484,
+      "short_trips_1_3_nights": 7226342,
+      "long_trips_4_plus_nights": 4631198
+    },
+    {
+      "year": 2024,
+      "trips_total": 12168878,
+      "domestic_trips": 7304870,
+      "outbound_trips": 4864008,
+      "personal_trips": 11236353,
+      "business_trips": 932525,
+      "short_trips_1_3_nights": 7314437,
+      "long_trips_4_plus_nights": 4854441
+    },
+    {
+      "year": 2025,
+      "trips_total": 12208941,
+      "domestic_trips": 7342695,
+      "outbound_trips": 4866246,
+      "personal_trips": 11473823,
+      "business_trips": 735118,
+      "short_trips_1_3_nights": 7372177,
+      "long_trips_4_plus_nights": 4836765
+    }
+  ],
+  "meta": {
+    "title": "Turistické cesty obyvateľov Slovenska (2012 – 2025) - Free Download",
+    "description": "Počet turistických ciest (aspoň s jedným prenocovaním) rezidentov Slovenska podľa rokov: domáce a zahraničné, súkromné a služobné, krátke (1 – 3 noci) a dlhé (4 a viac nocí) (Eurostat). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Turistické cesty obyvateľov Slovenska (2012 – 2025) | ListBase",
+    "seo_description": "Download Turistické cesty obyvateľov Slovenska (2012 – 2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en"
+    ]
+  }
+}

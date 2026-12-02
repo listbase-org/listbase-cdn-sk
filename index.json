@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-02T02:26:07.914Z",
-  "total_datasets": 535,
-  "total_records": 288282,
+  "generated": "2026-12-02T02:26:19.656Z",
+  "total_datasets": 536,
+  "total_records": 288296,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -15078,6 +15078,35 @@
         "xlsx": {
           "name": "sk-rozhladne_SK.xlsx",
           "size": 20508
+        }
+      }
+    },
+    {
+      "id": "sk-turisticke-cesty-rezidentov",
+      "name": "Turistické cesty obyvateľov Slovenska (2012 – 2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "year",
+        "trips_total",
+        "domestic_trips",
+        "outbound_trips",
+        "personal_trips",
+        "business_trips",
+        "short_trips_1_3_nights",
+        "long_trips_4_plus_nights"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 6292,
+      "files": {
+        "csv": {
+          "name": "sk-turisticke-cesty-rezidentov_SK.csv",
+          "size": 1227
+        },
+        "xlsx": {
+          "name": "sk-turisticke-cesty-rezidentov_SK.xlsx",
+          "size": 7702
         }
       }
     },
