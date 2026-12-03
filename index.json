@@ -1,12 +1,12 @@
 {
   "lang": "sk",
-  "generated": "2026-12-02T02:26:19.656Z",
-  "total_datasets": 536,
-  "total_records": 288296,
+  "generated": "2026-12-03T02:23:29.916Z",
+  "total_datasets": 537,
+  "total_records": 288309,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -102,6 +102,32 @@
     }
   ],
   "datasets": [
+    {
+      "id": "sk-ekologicke-polnohospodarstvo-vymera-podla-rokov",
+      "name": "Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "organic_area_total_ha",
+        "fully_converted_ha",
+        "under_conversion_ha",
+        "share_of_utilised_agricultural_area_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+      "updated": "2026-12",
+      "size": 4800,
+      "files": {
+        "csv": {
+          "name": "sk-ekologicke-polnohospodarstvo-vymera-podla-rokov_SK.csv",
+          "size": 640
+        },
+        "xlsx": {
+          "name": "sk-ekologicke-polnohospodarstvo-vymera-podla-rokov_SK.xlsx",
+          "size": 7243
+        }
+      }
+    },
     {
       "id": "sk-hruba-polnohospodarska-produkcia-2002",
       "name": "Hrubá poľnohospodárska produkcia Slovenska (2002)",

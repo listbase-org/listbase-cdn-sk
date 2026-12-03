@@ -1,0 +1,142 @@
+{
+  "id": "sk-ekologicke-polnohospodarstvo-vymera-podla-rokov",
+  "name": "Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov",
+  "title": "Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov",
+  "description": "Výmera poľnohospodárskej pôdy obhospodarovanej ekologicky na Slovensku (2012–2024): spolu, plne konvertovaná a v prechodnom období (ha) a podiel na využívanej poľnohospodárskej pôde. Údaje Eurostatu.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "organic_area_total_ha",
+      "label": "Organic Area Total Ha",
+      "type": "number"
+    },
+    {
+      "key": "fully_converted_ha",
+      "label": "Fully Converted Ha",
+      "type": "number"
+    },
+    {
+      "key": "under_conversion_ha",
+      "label": "Under Conversion Ha",
+      "type": "number"
+    },
+    {
+      "key": "share_of_utilised_agricultural_area_pct",
+      "label": "Share Of Utilised Agricultural Area Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "organic_area_total_ha": 164360,
+      "fully_converted_ha": 162199,
+      "under_conversion_ha": 2161,
+      "share_of_utilised_agricultural_area_pct": 8.53
+    },
+    {
+      "year": 2013,
+      "organic_area_total_ha": 157848,
+      "fully_converted_ha": 156336,
+      "under_conversion_ha": 1513,
+      "share_of_utilised_agricultural_area_pct": 8.18
+    },
+    {
+      "year": 2014,
+      "organic_area_total_ha": 180307,
+      "fully_converted_ha": 150861,
+      "under_conversion_ha": 29446,
+      "share_of_utilised_agricultural_area_pct": 9.37
+    },
+    {
+      "year": 2015,
+      "organic_area_total_ha": 181882,
+      "fully_converted_ha": 139234,
+      "under_conversion_ha": 42648,
+      "share_of_utilised_agricultural_area_pct": 9.47
+    },
+    {
+      "year": 2016,
+      "organic_area_total_ha": 187024,
+      "fully_converted_ha": 140531,
+      "under_conversion_ha": 46493,
+      "share_of_utilised_agricultural_area_pct": 9.75
+    },
+    {
+      "year": 2017,
+      "organic_area_total_ha": 189148,
+      "fully_converted_ha": 176580,
+      "under_conversion_ha": 12568,
+      "share_of_utilised_agricultural_area_pct": 9.9
+    },
+    {
+      "year": 2018,
+      "organic_area_total_ha": 188986,
+      "fully_converted_ha": 175099,
+      "under_conversion_ha": 13887,
+      "share_of_utilised_agricultural_area_pct": 9.85
+    },
+    {
+      "year": 2019,
+      "organic_area_total_ha": 197565,
+      "fully_converted_ha": 177921,
+      "under_conversion_ha": 19644,
+      "share_of_utilised_agricultural_area_pct": 10.31
+    },
+    {
+      "year": 2020,
+      "organic_area_total_ha": 222896,
+      "fully_converted_ha": 181742,
+      "under_conversion_ha": 41154,
+      "share_of_utilised_agricultural_area_pct": 11.67
+    },
+    {
+      "year": 2021,
+      "organic_area_total_ha": 249723,
+      "fully_converted_ha": 181475,
+      "under_conversion_ha": 68248,
+      "share_of_utilised_agricultural_area_pct": 13.45
+    },
+    {
+      "year": 2022,
+      "organic_area_total_ha": 253156,
+      "fully_converted_ha": 199675,
+      "under_conversion_ha": 53481,
+      "share_of_utilised_agricultural_area_pct": 13.69
+    },
+    {
+      "year": 2023,
+      "organic_area_total_ha": 261060,
+      "fully_converted_ha": 228537,
+      "under_conversion_ha": 32522,
+      "share_of_utilised_agricultural_area_pct": 14.3
+    },
+    {
+      "year": 2024,
+      "organic_area_total_ha": 269080,
+      "fully_converted_ha": 235176,
+      "under_conversion_ha": 33904,
+      "share_of_utilised_agricultural_area_pct": 14.79
+    }
+  ],
+  "meta": {
+    "title": "Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov - Free Download",
+    "description": "Výmera poľnohospodárskej pôdy obhospodarovanej ekologicky na Slovensku (2012–2024): spolu, plne konvertovaná a v prechodnom období (ha) a podiel na využívanej poľnohospodárskej pôde. Údaje Eurostatu. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov | ListBase",
+    "seo_description": "Download Ekologické poľnohospodárstvo na Slovensku – výmera podľa rokov — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table"
+    ]
+  }
+}
