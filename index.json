@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-03T02:23:29.916Z",
-  "total_datasets": 537,
-  "total_records": 288309,
+  "generated": "2026-12-03T02:23:40.929Z",
+  "total_datasets": 538,
+  "total_records": 288329,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -13791,6 +13791,35 @@
         "xlsx": {
           "name": "sk-vydavky-na-vyskum-a-vyvoj_SK.xlsx",
           "size": 7879
+        }
+      }
+    },
+    {
+      "id": "sk-vyskumni-pracovnici-podla-sektorov",
+      "name": "Výskumníci na Slovensku podľa sektorov",
+      "category": "science",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "researchers_total_hc",
+        "business_sector_hc",
+        "government_sector_hc",
+        "higher_education_hc",
+        "private_nonprofit_hc",
+        "women_researchers_hc",
+        "researchers_total_fte"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+      "updated": "2026-12",
+      "size": 8047,
+      "files": {
+        "csv": {
+          "name": "sk-vyskumni-pracovnici-podla-sektorov_SK.csv",
+          "size": 1366
+        },
+        "xlsx": {
+          "name": "sk-vyskumni-pracovnici-podla-sektorov_SK.xlsx",
+          "size": 7834
         }
       }
     },

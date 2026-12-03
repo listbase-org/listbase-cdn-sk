@@ -1,0 +1,266 @@
+{
+  "id": "sk-vyskumni-pracovnici-podla-sektorov",
+  "name": "Výskumníci na Slovensku podľa sektorov",
+  "title": "Výskumníci na Slovensku podľa sektorov",
+  "description": "Počet výskumníkov na Slovensku podľa rokov (2005–2024): spolu (fyzické osoby a prepočítaný počet), podľa sektorov výkonu a počet žien výskumníčok. Údaje Eurostatu (ŠÚ SR).",
+  "category": "science",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "researchers_total_hc",
+      "label": "Researchers Total Hc",
+      "type": "number"
+    },
+    {
+      "key": "business_sector_hc",
+      "label": "Business Sector Hc",
+      "type": "number"
+    },
+    {
+      "key": "government_sector_hc",
+      "label": "Government Sector Hc",
+      "type": "number"
+    },
+    {
+      "key": "higher_education_hc",
+      "label": "Higher Education Hc",
+      "type": "number"
+    },
+    {
+      "key": "private_nonprofit_hc",
+      "label": "Private Nonprofit Hc",
+      "type": "number"
+    },
+    {
+      "key": "women_researchers_hc",
+      "label": "Women Researchers Hc",
+      "type": "number"
+    },
+    {
+      "key": "researchers_total_fte",
+      "label": "Researchers Total Fte",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "researchers_total_hc": 17526,
+      "business_sector_hc": 2414,
+      "government_sector_hc": 2845,
+      "higher_education_hc": 12249,
+      "private_nonprofit_hc": 18,
+      "women_researchers_hc": 7268,
+      "researchers_total_fte": 10920.6
+    },
+    {
+      "year": 2006,
+      "researchers_total_hc": 18816,
+      "business_sector_hc": 2482,
+      "government_sector_hc": 2939,
+      "higher_education_hc": 13379,
+      "private_nonprofit_hc": 16,
+      "women_researchers_hc": 7856,
+      "researchers_total_fte": 11775.9
+    },
+    {
+      "year": 2007,
+      "researchers_total_hc": 19375,
+      "business_sector_hc": 2144,
+      "government_sector_hc": 3299,
+      "higher_education_hc": 13918,
+      "private_nonprofit_hc": 14,
+      "women_researchers_hc": 8188,
+      "researchers_total_fte": 12354.2
+    },
+    {
+      "year": 2008,
+      "researchers_total_hc": 19814,
+      "business_sector_hc": 2142,
+      "government_sector_hc": 3274,
+      "higher_education_hc": 14383,
+      "private_nonprofit_hc": 15,
+      "women_researchers_hc": 8383,
+      "researchers_total_fte": 12587.3
+    },
+    {
+      "year": 2009,
+      "researchers_total_hc": 21832,
+      "business_sector_hc": 2058,
+      "government_sector_hc": 3275,
+      "higher_education_hc": 16485,
+      "private_nonprofit_hc": 14,
+      "women_researchers_hc": 9272,
+      "researchers_total_fte": 13290
+    },
+    {
+      "year": 2010,
+      "researchers_total_hc": 24049,
+      "business_sector_hc": 2542,
+      "government_sector_hc": 3484,
+      "higher_education_hc": 17826,
+      "private_nonprofit_hc": 197,
+      "women_researchers_hc": 10192,
+      "researchers_total_fte": 15182.8
+    },
+    {
+      "year": 2011,
+      "researchers_total_hc": 24711,
+      "business_sector_hc": 2709,
+      "government_sector_hc": 3519,
+      "higher_education_hc": 18363,
+      "private_nonprofit_hc": 120,
+      "women_researchers_hc": 10530,
+      "researchers_total_fte": 15325.9
+    },
+    {
+      "year": 2012,
+      "researchers_total_hc": 25069,
+      "business_sector_hc": 3280,
+      "government_sector_hc": 3683,
+      "higher_education_hc": 18011,
+      "private_nonprofit_hc": 95,
+      "women_researchers_hc": 10595,
+      "researchers_total_fte": 15270.9
+    },
+    {
+      "year": 2013,
+      "researchers_total_hc": 24441,
+      "business_sector_hc": 3141,
+      "government_sector_hc": 3324,
+      "higher_education_hc": 17917,
+      "private_nonprofit_hc": 59,
+      "women_researchers_hc": 10437,
+      "researchers_total_fte": 14727.4
+    },
+    {
+      "year": 2014,
+      "researchers_total_hc": 25080,
+      "business_sector_hc": 3382,
+      "government_sector_hc": 3975,
+      "higher_education_hc": 17668,
+      "private_nonprofit_hc": 55,
+      "women_researchers_hc": 10657,
+      "researchers_total_fte": 14742.2
+    },
+    {
+      "year": 2015,
+      "researchers_total_hc": 24396,
+      "business_sector_hc": 3801,
+      "government_sector_hc": 3957,
+      "higher_education_hc": 16565,
+      "private_nonprofit_hc": 73,
+      "women_researchers_hc": 10293,
+      "researchers_total_fte": 14405.5
+    },
+    {
+      "year": 2016,
+      "researchers_total_hc": 26720,
+      "business_sector_hc": 4252,
+      "government_sector_hc": 4422,
+      "higher_education_hc": 17862,
+      "private_nonprofit_hc": 184,
+      "women_researchers_hc": 11068,
+      "researchers_total_fte": 14148.7
+    },
+    {
+      "year": 2017,
+      "researchers_total_hc": 26861,
+      "business_sector_hc": 4488,
+      "government_sector_hc": 4408,
+      "higher_education_hc": 17790,
+      "private_nonprofit_hc": 175,
+      "women_researchers_hc": 11259,
+      "researchers_total_fte": 15225.6
+    },
+    {
+      "year": 2018,
+      "researchers_total_hc": 28755,
+      "business_sector_hc": 5301,
+      "government_sector_hc": 4628,
+      "higher_education_hc": 18676,
+      "private_nonprofit_hc": 150,
+      "women_researchers_hc": 11843,
+      "researchers_total_fte": 16337.2
+    },
+    {
+      "year": 2019,
+      "researchers_total_hc": 28851,
+      "business_sector_hc": 5775,
+      "government_sector_hc": 4706,
+      "higher_education_hc": 18340,
+      "private_nonprofit_hc": 30,
+      "women_researchers_hc": 11837,
+      "researchers_total_fte": 16976.9
+    },
+    {
+      "year": 2020,
+      "researchers_total_hc": 28696,
+      "business_sector_hc": 5912,
+      "government_sector_hc": 4900,
+      "higher_education_hc": 17856,
+      "private_nonprofit_hc": 28,
+      "women_researchers_hc": 11808,
+      "researchers_total_fte": 17276.4
+    },
+    {
+      "year": 2021,
+      "researchers_total_hc": 30040,
+      "business_sector_hc": 6963,
+      "government_sector_hc": 5034,
+      "higher_education_hc": 18012,
+      "private_nonprofit_hc": 31,
+      "women_researchers_hc": 12239,
+      "researchers_total_fte": 17518.8
+    },
+    {
+      "year": 2022,
+      "researchers_total_hc": 30916,
+      "business_sector_hc": 8013,
+      "government_sector_hc": 4941,
+      "higher_education_hc": 17920,
+      "private_nonprofit_hc": 42,
+      "women_researchers_hc": 12358,
+      "researchers_total_fte": 18393.5
+    },
+    {
+      "year": 2023,
+      "researchers_total_hc": 32274,
+      "business_sector_hc": 9233,
+      "government_sector_hc": 5035,
+      "higher_education_hc": 17942,
+      "private_nonprofit_hc": 64,
+      "women_researchers_hc": 12742,
+      "researchers_total_fte": 19344.4
+    },
+    {
+      "year": 2024,
+      "researchers_total_hc": 33000,
+      "business_sector_hc": 9799,
+      "government_sector_hc": 5145,
+      "higher_education_hc": 18002,
+      "private_nonprofit_hc": 54,
+      "women_researchers_hc": 13141,
+      "researchers_total_fte": 20230.8
+    }
+  ],
+  "meta": {
+    "title": "Výskumníci na Slovensku podľa sektorov - Free Download",
+    "description": "Počet výskumníkov na Slovensku podľa rokov (2005–2024): spolu (fyzické osoby a prepočítaný počet), podľa sektorov výkonu a počet žien výskumníčok. Údaje Eurostatu (ŠÚ SR). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výskumníci na Slovensku podľa sektorov | ListBase",
+    "seo_description": "Download Výskumníci na Slovensku podľa sektorov — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table"
+    ]
+  }
+}
