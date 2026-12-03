@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-03T02:23:40.929Z",
-  "total_datasets": 538,
-  "total_records": 288329,
+  "generated": "2026-12-03T02:23:53.179Z",
+  "total_datasets": 539,
+  "total_records": 288345,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -14682,6 +14682,37 @@
         "xlsx": {
           "name": "sk-vysielace-zakladna-a-doplnkova-siet_SK.xlsx",
           "size": 7756
+        }
+      }
+    },
+    {
+      "id": "sk-vyuzivanie-umelej-inteligencie-v-podnikoch",
+      "name": "Využívanie umelej inteligencie v podnikoch na Slovensku",
+      "category": "tech",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "enterprise_size",
+        "any_ai_pct",
+        "text_mining_pct",
+        "speech_recognition_pct",
+        "text_generation_pct",
+        "image_recognition_pct",
+        "machine_learning_pct",
+        "process_automation_pct",
+        "autonomous_robots_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+      "updated": "2026-12",
+      "size": 8472,
+      "files": {
+        "csv": {
+          "name": "sk-vyuzivanie-umelej-inteligencie-v-podnikoch_SK.csv",
+          "size": 1712
+        },
+        "xlsx": {
+          "name": "sk-vyuzivanie-umelej-inteligencie-v-podnikoch_SK.xlsx",
+          "size": 7844
         }
       }
     },
