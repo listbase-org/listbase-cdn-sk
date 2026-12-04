@@ -1,0 +1,326 @@
+{
+  "id": "sk-prichody-a-prenocovania-v-ubytovacich-zariadeniach-podla-rokov",
+  "name": "Príchody a prenocovania v ubytovacích zariadeniach na Slovensku podľa rokov",
+  "title": "Príchody a prenocovania v ubytovacích zariadeniach na Slovensku podľa rokov",
+  "description": "Ročný počet príchodov hostí a prenocovaní v hoteloch, chatách, kempoch a iných ubytovacích zariadeniach na Slovensku — spolu, domáci a zahraniční hostia, a priemerná dĺžka pobytu (Eurostat).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_total",
+      "label": "Arrivals Total",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_residents",
+      "label": "Arrivals Residents",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_non_residents",
+      "label": "Arrivals Non Residents",
+      "type": "number"
+    },
+    {
+      "key": "nights_total",
+      "label": "Nights Total",
+      "type": "number"
+    },
+    {
+      "key": "nights_residents",
+      "label": "Nights Residents",
+      "type": "number"
+    },
+    {
+      "key": "nights_non_residents",
+      "label": "Nights Non Residents",
+      "type": "number"
+    },
+    {
+      "key": "average_stay_nights",
+      "label": "Average Stay Nights",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "arrivals_total": 2780030,
+      "arrivals_residents": 1734416,
+      "arrivals_non_residents": 1045614,
+      "nights_total": 10464075,
+      "nights_residents": 6760209,
+      "nights_non_residents": 3703866,
+      "average_stay_nights": 3.76
+    },
+    {
+      "year": 2001,
+      "arrivals_total": 3148253,
+      "arrivals_residents": 1935850,
+      "arrivals_non_residents": 1212403,
+      "nights_total": 11267729,
+      "nights_residents": 6920607,
+      "nights_non_residents": 4347122,
+      "average_stay_nights": 3.58
+    },
+    {
+      "year": 2002,
+      "arrivals_total": 3422895,
+      "arrivals_residents": 2038225,
+      "arrivals_non_residents": 1384670,
+      "nights_total": 12215224,
+      "nights_residents": 7229590,
+      "nights_non_residents": 4985634,
+      "average_stay_nights": 3.57
+    },
+    {
+      "year": 2003,
+      "arrivals_total": 3344369,
+      "arrivals_residents": 1975467,
+      "arrivals_non_residents": 1368902,
+      "nights_total": 11938658,
+      "nights_residents": 7054666,
+      "nights_non_residents": 4883992,
+      "average_stay_nights": 3.57
+    },
+    {
+      "year": 2004,
+      "arrivals_total": 3215713,
+      "arrivals_residents": 1831889,
+      "arrivals_non_residents": 1383824,
+      "nights_total": 10631959,
+      "nights_residents": 6035209,
+      "nights_non_residents": 4596750,
+      "average_stay_nights": 3.31
+    },
+    {
+      "year": 2005,
+      "arrivals_total": 3398278,
+      "arrivals_residents": 1900626,
+      "arrivals_non_residents": 1497652,
+      "nights_total": 10621296,
+      "nights_residents": 5820203,
+      "nights_non_residents": 4801093,
+      "average_stay_nights": 3.13
+    },
+    {
+      "year": 2006,
+      "arrivals_total": 3549965,
+      "arrivals_residents": 1956050,
+      "arrivals_non_residents": 1593915,
+      "nights_total": 11011440,
+      "nights_residents": 5953293,
+      "nights_non_residents": 5058147,
+      "average_stay_nights": 3.1
+    },
+    {
+      "year": 2007,
+      "arrivals_total": 3739323,
+      "arrivals_residents": 2074270,
+      "arrivals_non_residents": 1665053,
+      "nights_total": 11422643,
+      "nights_residents": 6307475,
+      "nights_non_residents": 5115168,
+      "average_stay_nights": 3.05
+    },
+    {
+      "year": 2008,
+      "arrivals_total": 4027036,
+      "arrivals_residents": 2287331,
+      "arrivals_non_residents": 1739705,
+      "nights_total": 12259115,
+      "nights_residents": 7114284,
+      "nights_non_residents": 5144831,
+      "average_stay_nights": 3.04
+    },
+    {
+      "year": 2009,
+      "arrivals_total": 3341188,
+      "arrivals_residents": 2058218,
+      "arrivals_non_residents": 1282970,
+      "nights_total": 10252657,
+      "nights_residents": 6545330,
+      "nights_non_residents": 3707327,
+      "average_stay_nights": 3.07
+    },
+    {
+      "year": 2010,
+      "arrivals_total": 3355128,
+      "arrivals_residents": 2042109,
+      "arrivals_non_residents": 1313019,
+      "nights_total": 10240479,
+      "nights_residents": 6490913,
+      "nights_non_residents": 3749566,
+      "average_stay_nights": 3.05
+    },
+    {
+      "year": 2011,
+      "arrivals_total": 3536676,
+      "arrivals_residents": 2088974,
+      "arrivals_non_residents": 1447702,
+      "nights_total": 10415637,
+      "nights_residents": 6425337,
+      "nights_non_residents": 3990300,
+      "average_stay_nights": 2.95
+    },
+    {
+      "year": 2012,
+      "arrivals_total": 3730362,
+      "arrivals_residents": 2219663,
+      "arrivals_non_residents": 1510699,
+      "nights_total": 10770328,
+      "nights_residents": 6730918,
+      "nights_non_residents": 4039410,
+      "average_stay_nights": 2.89
+    },
+    {
+      "year": 2013,
+      "arrivals_total": 4003100,
+      "arrivals_residents": 2350314,
+      "arrivals_non_residents": 1652786,
+      "nights_total": 11345641,
+      "nights_residents": 7068043,
+      "nights_non_residents": 4277598,
+      "average_stay_nights": 2.83
+    },
+    {
+      "year": 2014,
+      "arrivals_total": 3689636,
+      "arrivals_residents": 2229662,
+      "arrivals_non_residents": 1459974,
+      "nights_total": 10781015,
+      "nights_residents": 6928868,
+      "nights_non_residents": 3852147,
+      "average_stay_nights": 2.92
+    },
+    {
+      "year": 2015,
+      "arrivals_total": 4274035,
+      "arrivals_residents": 2573289,
+      "arrivals_non_residents": 1700746,
+      "nights_total": 12176275,
+      "nights_residents": 7791475,
+      "nights_non_residents": 4384800,
+      "average_stay_nights": 2.85
+    },
+    {
+      "year": 2016,
+      "arrivals_total": 4944310,
+      "arrivals_residents": 2948498,
+      "arrivals_non_residents": 1995812,
+      "nights_total": 13894782,
+      "nights_residents": 8856568,
+      "nights_non_residents": 5038214,
+      "average_stay_nights": 2.81
+    },
+    {
+      "year": 2017,
+      "arrivals_total": 5287773,
+      "arrivals_residents": 3158266,
+      "arrivals_non_residents": 2129507,
+      "nights_total": 14667937,
+      "nights_residents": 9350992,
+      "nights_non_residents": 5316945,
+      "average_stay_nights": 2.77
+    },
+    {
+      "year": 2018,
+      "arrivals_total": 5487207,
+      "arrivals_residents": 3273224,
+      "arrivals_non_residents": 2213983,
+      "nights_total": 15188140,
+      "nights_residents": 9629258,
+      "nights_non_residents": 5558882,
+      "average_stay_nights": 2.77
+    },
+    {
+      "year": 2019,
+      "arrivals_total": 6267801,
+      "arrivals_residents": 3858686,
+      "arrivals_non_residents": 2409115,
+      "nights_total": 17225333,
+      "nights_residents": 11177659,
+      "nights_non_residents": 6047674,
+      "average_stay_nights": 2.75
+    },
+    {
+      "year": 2020,
+      "arrivals_total": 3095812,
+      "arrivals_residents": 2271926,
+      "arrivals_non_residents": 823886,
+      "nights_total": 9437786,
+      "nights_residents": 7194393,
+      "nights_non_residents": 2243393,
+      "average_stay_nights": 3.05
+    },
+    {
+      "year": 2021,
+      "arrivals_total": 2639819,
+      "arrivals_residents": 2077005,
+      "arrivals_non_residents": 562814,
+      "nights_total": 7915947,
+      "nights_residents": 6491559,
+      "nights_non_residents": 1424388,
+      "average_stay_nights": 3
+    },
+    {
+      "year": 2022,
+      "arrivals_total": 4701247,
+      "arrivals_residents": 3145423,
+      "arrivals_non_residents": 1555824,
+      "nights_total": 12348809,
+      "nights_residents": 8697709,
+      "nights_non_residents": 3651100,
+      "average_stay_nights": 2.63
+    },
+    {
+      "year": 2023,
+      "arrivals_total": 5549292,
+      "arrivals_residents": 3527332,
+      "arrivals_non_residents": 2021960,
+      "nights_total": 14359854,
+      "nights_residents": 9639648,
+      "nights_non_residents": 4720206,
+      "average_stay_nights": 2.59
+    },
+    {
+      "year": 2024,
+      "arrivals_total": 5731011,
+      "arrivals_residents": 3630850,
+      "arrivals_non_residents": 2100161,
+      "nights_total": 14666864,
+      "nights_residents": 9769022,
+      "nights_non_residents": 4897842,
+      "average_stay_nights": 2.56
+    },
+    {
+      "year": 2025,
+      "arrivals_total": 6128708,
+      "arrivals_residents": 3790075,
+      "arrivals_non_residents": 2338633,
+      "nights_total": 15579729,
+      "nights_residents": 10172700,
+      "nights_non_residents": 5407029,
+      "average_stay_nights": 2.54
+    }
+  ],
+  "meta": {
+    "title": "Príchody a prenocovania v ubytovacích zariadeniach na Slovensku podľa rokov - Free Download",
+    "description": "Ročný počet príchodov hostí a prenocovaní v hoteloch, chatách, kempoch a iných ubytovacích zariadeniach na Slovensku — spolu, domáci a zahraniční hostia, a priemerná dĺžka pobytu (Eurostat). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Príchody a prenocovania v ubytovacích zariadeniach na Slovensku podľa rokov | ListBase",
+    "seo_description": "Download Príchody a prenocovania v ubytovacích zariadeniach na Slovensku podľa rokov — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table"
+    ]
+  }
+}
