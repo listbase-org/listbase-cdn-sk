@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-03T02:23:53.179Z",
-  "total_datasets": 539,
-  "total_records": 288345,
+  "generated": "2026-12-04T02:24:34.578Z",
+  "total_datasets": 540,
+  "total_records": 288380,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2462,6 +2462,37 @@
         "xlsx": {
           "name": "sk-elektrarne_SK.xlsx",
           "size": 27916
+        }
+      }
+    },
+    {
+      "id": "sk-emisie-sklenikovych-plynov-podla-sektorov",
+      "name": "Emisie skleníkových plynov na Slovensku podľa sektorov (1990 – 2024)",
+      "category": "environment",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "total_excl_lulucf_mt_co2e",
+        "energy_industries_mt_co2e",
+        "manufacturing_construction_mt_co2e",
+        "transport_mt_co2e",
+        "residential_commercial_other_mt_co2e",
+        "industrial_processes_mt_co2e",
+        "agriculture_mt_co2e",
+        "waste_mt_co2e",
+        "lulucf_net_mt_co2e"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "updated": "2026-12",
+      "size": 16760,
+      "files": {
+        "csv": {
+          "name": "sk-emisie-sklenikovych-plynov-podla-sektorov_SK.csv",
+          "size": 2772
+        },
+        "xlsx": {
+          "name": "sk-emisie-sklenikovych-plynov-podla-sektorov_SK.xlsx",
+          "size": 8976
         }
       }
     },
