@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-04T02:24:46.060Z",
-  "total_datasets": 541,
-  "total_records": 288406,
+  "generated": "2026-12-04T02:24:58.970Z",
+  "total_datasets": 542,
+  "total_records": 288418,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -5745,6 +5745,40 @@
         "xlsx": {
           "name": "sk-systemy-pisma_SK.xlsx",
           "size": 8720
+        }
+      }
+    },
+    {
+      "id": "sk-ziaci-uciaci-sa-cudzie-jazyky",
+      "name": "Žiaci učiaci sa cudzie jazyky na Slovensku (2013 – 2024)",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "english_lower_secondary_pct",
+        "english_upper_secondary_pct",
+        "german_lower_secondary_pct",
+        "german_upper_secondary_pct",
+        "french_lower_secondary_pct",
+        "french_upper_secondary_pct",
+        "spanish_lower_secondary_pct",
+        "spanish_upper_secondary_pct",
+        "italian_lower_secondary_pct",
+        "italian_upper_secondary_pct",
+        "russian_lower_secondary_pct",
+        "russian_upper_secondary_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table",
+      "updated": "2026-12",
+      "size": 9639,
+      "files": {
+        "csv": {
+          "name": "sk-ziaci-uciaci-sa-cudzie-jazyky_SK.csv",
+          "size": 1358
+        },
+        "xlsx": {
+          "name": "sk-ziaci-uciaci-sa-cudzie-jazyky_SK.xlsx",
+          "size": 7615
         }
       }
     },
