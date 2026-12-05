@@ -1,0 +1,357 @@
+{
+  "id": "sk-vekova-struktura-a-indexy-zavislosti",
+  "name": "Veková štruktúra obyvateľstva Slovenska a indexy závislosti",
+  "title": "Veková štruktúra obyvateľstva Slovenska a indexy závislosti",
+  "description": "Počet obyvateľov k 1. januáru, mediánový vek, podiel detí (0 – 14 rokov), seniorov (65+ a 80+) a indexy závislosti mladých, starých a celkový na Slovensku podľa rokov, podľa Eurostatu.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "population_1_january",
+      "label": "Population 1 January",
+      "type": "number"
+    },
+    {
+      "key": "median_age",
+      "label": "Median Age",
+      "type": "number"
+    },
+    {
+      "key": "share_0_14_pct",
+      "label": "Share 0 14 Pct",
+      "type": "number"
+    },
+    {
+      "key": "share_65_plus_pct",
+      "label": "Share 65 Plus Pct",
+      "type": "number"
+    },
+    {
+      "key": "share_80_plus_pct",
+      "label": "Share 80 Plus Pct",
+      "type": "number"
+    },
+    {
+      "key": "young_age_dependency_ratio",
+      "label": "Young Age Dependency Ratio",
+      "type": "number"
+    },
+    {
+      "key": "old_age_dependency_ratio",
+      "label": "Old Age Dependency Ratio",
+      "type": "number"
+    },
+    {
+      "key": "total_dependency_ratio",
+      "label": "Total Dependency Ratio",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "population_1_january": 5398657,
+      "median_age": 33.9,
+      "share_0_14_pct": 19.8,
+      "share_65_plus_pct": 11.4,
+      "share_80_plus_pct": 1.8,
+      "young_age_dependency_ratio": 28.8,
+      "old_age_dependency_ratio": 16.6,
+      "total_dependency_ratio": 45.4
+    },
+    {
+      "year": 2001,
+      "population_1_january": 5378783,
+      "median_age": 34.3,
+      "share_0_14_pct": 19.2,
+      "share_65_plus_pct": 11.4,
+      "share_80_plus_pct": 1.9,
+      "young_age_dependency_ratio": 27.7,
+      "old_age_dependency_ratio": 16.5,
+      "total_dependency_ratio": 44.2
+    },
+    {
+      "year": 2002,
+      "population_1_january": 5378951,
+      "median_age": 34.4,
+      "share_0_14_pct": 18.7,
+      "share_65_plus_pct": 11.4,
+      "share_80_plus_pct": 2,
+      "young_age_dependency_ratio": 26.8,
+      "old_age_dependency_ratio": 16.3,
+      "total_dependency_ratio": 43.1
+    },
+    {
+      "year": 2003,
+      "population_1_january": 5374873,
+      "median_age": 34.7,
+      "share_0_14_pct": 18.1,
+      "share_65_plus_pct": 11.5,
+      "share_80_plus_pct": 2.1,
+      "young_age_dependency_ratio": 25.8,
+      "old_age_dependency_ratio": 16.3,
+      "total_dependency_ratio": 42.1
+    },
+    {
+      "year": 2004,
+      "population_1_january": 5371875,
+      "median_age": 35,
+      "share_0_14_pct": 17.6,
+      "share_65_plus_pct": 11.6,
+      "share_80_plus_pct": 2.3,
+      "young_age_dependency_ratio": 24.8,
+      "old_age_dependency_ratio": 16.3,
+      "total_dependency_ratio": 41.1
+    },
+    {
+      "year": 2005,
+      "population_1_january": 5372685,
+      "median_age": 35.4,
+      "share_0_14_pct": 17.1,
+      "share_65_plus_pct": 11.7,
+      "share_80_plus_pct": 2.4,
+      "young_age_dependency_ratio": 24,
+      "old_age_dependency_ratio": 16.4,
+      "total_dependency_ratio": 40.4
+    },
+    {
+      "year": 2006,
+      "population_1_january": 5372928,
+      "median_age": 35.7,
+      "share_0_14_pct": 16.7,
+      "share_65_plus_pct": 11.8,
+      "share_80_plus_pct": 2.4,
+      "young_age_dependency_ratio": 23.3,
+      "old_age_dependency_ratio": 16.5,
+      "total_dependency_ratio": 39.8
+    },
+    {
+      "year": 2007,
+      "population_1_january": 5373180,
+      "median_age": 36,
+      "share_0_14_pct": 16.2,
+      "share_65_plus_pct": 12,
+      "share_80_plus_pct": 2.5,
+      "young_age_dependency_ratio": 22.6,
+      "old_age_dependency_ratio": 16.7,
+      "total_dependency_ratio": 39.3
+    },
+    {
+      "year": 2008,
+      "population_1_january": 5376064,
+      "median_age": 36.3,
+      "share_0_14_pct": 15.9,
+      "share_65_plus_pct": 12.1,
+      "share_80_plus_pct": 2.6,
+      "young_age_dependency_ratio": 22.1,
+      "old_age_dependency_ratio": 16.8,
+      "total_dependency_ratio": 38.9
+    },
+    {
+      "year": 2009,
+      "population_1_january": 5382401,
+      "median_age": 36.6,
+      "share_0_14_pct": 15.6,
+      "share_65_plus_pct": 12.2,
+      "share_80_plus_pct": 2.7,
+      "young_age_dependency_ratio": 21.6,
+      "old_age_dependency_ratio": 17,
+      "total_dependency_ratio": 38.6
+    },
+    {
+      "year": 2010,
+      "population_1_january": 5390410,
+      "median_age": 37,
+      "share_0_14_pct": 15.5,
+      "share_65_plus_pct": 12.4,
+      "share_80_plus_pct": 2.8,
+      "young_age_dependency_ratio": 21.5,
+      "old_age_dependency_ratio": 17.3,
+      "total_dependency_ratio": 38.8
+    },
+    {
+      "year": 2011,
+      "population_1_january": 5392446,
+      "median_age": 37.4,
+      "share_0_14_pct": 15.4,
+      "share_65_plus_pct": 12.6,
+      "share_80_plus_pct": 2.8,
+      "young_age_dependency_ratio": 21.4,
+      "old_age_dependency_ratio": 17.5,
+      "total_dependency_ratio": 38.9
+    },
+    {
+      "year": 2012,
+      "population_1_january": 5404322,
+      "median_age": 37.7,
+      "share_0_14_pct": 15.4,
+      "share_65_plus_pct": 12.8,
+      "share_80_plus_pct": 2.9,
+      "young_age_dependency_ratio": 21.5,
+      "old_age_dependency_ratio": 17.8,
+      "total_dependency_ratio": 39.2
+    },
+    {
+      "year": 2013,
+      "population_1_january": 5410836,
+      "median_age": 38.2,
+      "share_0_14_pct": 15.4,
+      "share_65_plus_pct": 13.1,
+      "share_80_plus_pct": 3,
+      "young_age_dependency_ratio": 21.5,
+      "old_age_dependency_ratio": 18.4,
+      "total_dependency_ratio": 39.8
+    },
+    {
+      "year": 2014,
+      "population_1_january": 5415949,
+      "median_age": 38.6,
+      "share_0_14_pct": 15.3,
+      "share_65_plus_pct": 13.5,
+      "share_80_plus_pct": 3,
+      "young_age_dependency_ratio": 21.5,
+      "old_age_dependency_ratio": 19,
+      "total_dependency_ratio": 40.6
+    },
+    {
+      "year": 2015,
+      "population_1_january": 5421349,
+      "median_age": 39,
+      "share_0_14_pct": 15.3,
+      "share_65_plus_pct": 14,
+      "share_80_plus_pct": 3.1,
+      "young_age_dependency_ratio": 21.7,
+      "old_age_dependency_ratio": 19.7,
+      "total_dependency_ratio": 41.4
+    },
+    {
+      "year": 2016,
+      "population_1_january": 5426252,
+      "median_age": 39.4,
+      "share_0_14_pct": 15.3,
+      "share_65_plus_pct": 14.4,
+      "share_80_plus_pct": 3.2,
+      "young_age_dependency_ratio": 21.8,
+      "old_age_dependency_ratio": 20.6,
+      "total_dependency_ratio": 42.4
+    },
+    {
+      "year": 2017,
+      "population_1_january": 5435343,
+      "median_age": 39.8,
+      "share_0_14_pct": 15.5,
+      "share_65_plus_pct": 15,
+      "share_80_plus_pct": 3.2,
+      "young_age_dependency_ratio": 22.2,
+      "old_age_dependency_ratio": 21.5,
+      "total_dependency_ratio": 43.8
+    },
+    {
+      "year": 2018,
+      "population_1_january": 5443120,
+      "median_age": 40.2,
+      "share_0_14_pct": 15.6,
+      "share_65_plus_pct": 15.5,
+      "share_80_plus_pct": 3.2,
+      "young_age_dependency_ratio": 22.7,
+      "old_age_dependency_ratio": 22.5,
+      "total_dependency_ratio": 45.2
+    },
+    {
+      "year": 2019,
+      "population_1_january": 5450421,
+      "median_age": 40.6,
+      "share_0_14_pct": 15.7,
+      "share_65_plus_pct": 16,
+      "share_80_plus_pct": 3.3,
+      "young_age_dependency_ratio": 23.1,
+      "old_age_dependency_ratio": 23.5,
+      "total_dependency_ratio": 46.6
+    },
+    {
+      "year": 2020,
+      "population_1_january": 5457873,
+      "median_age": 41,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 16.6,
+      "share_80_plus_pct": 3.4,
+      "young_age_dependency_ratio": 23.4,
+      "old_age_dependency_ratio": 24.5,
+      "total_dependency_ratio": 48
+    },
+    {
+      "year": 2021,
+      "population_1_january": 5459781,
+      "median_age": 41.4,
+      "share_0_14_pct": 15.9,
+      "share_65_plus_pct": 17.1,
+      "share_80_plus_pct": 3.5,
+      "young_age_dependency_ratio": 23.7,
+      "old_age_dependency_ratio": 25.5,
+      "total_dependency_ratio": 49.2
+    },
+    {
+      "year": 2022,
+      "population_1_january": 5434712,
+      "median_age": 41.8,
+      "share_0_14_pct": 16.1,
+      "share_65_plus_pct": 17.4,
+      "share_80_plus_pct": 3.4,
+      "young_age_dependency_ratio": 24.1,
+      "old_age_dependency_ratio": 26.1,
+      "total_dependency_ratio": 50.3
+    },
+    {
+      "year": 2023,
+      "population_1_january": 5428792,
+      "median_age": 42.2,
+      "share_0_14_pct": 16.1,
+      "share_65_plus_pct": 17.9,
+      "share_80_plus_pct": 3.4,
+      "young_age_dependency_ratio": 24.4,
+      "old_age_dependency_ratio": 27,
+      "total_dependency_ratio": 51.4
+    },
+    {
+      "year": 2024,
+      "population_1_january": 5424687,
+      "median_age": 42.6,
+      "share_0_14_pct": 16,
+      "share_65_plus_pct": 18.4,
+      "share_80_plus_pct": 3.6,
+      "young_age_dependency_ratio": 24.4,
+      "old_age_dependency_ratio": 27.9,
+      "total_dependency_ratio": 52.3
+    },
+    {
+      "year": 2025,
+      "population_1_january": 5419451,
+      "median_age": 43,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 18.8,
+      "share_80_plus_pct": 3.7,
+      "young_age_dependency_ratio": 24.2,
+      "old_age_dependency_ratio": 28.7,
+      "total_dependency_ratio": 52.9
+    }
+  ],
+  "meta": {
+    "title": "Veková štruktúra obyvateľstva Slovenska a indexy závislosti - Free Download",
+    "description": "Počet obyvateľov k 1. januáru, mediánový vek, podiel detí (0 – 14 rokov), seniorov (65+ a 80+) a indexy závislosti mladých, starých a celkový na Slovensku podľa rokov, podľa Eurostatu. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Veková štruktúra obyvateľstva Slovenska a indexy závislosti | ListBase",
+    "seo_description": "Download Veková štruktúra obyvateľstva Slovenska a indexy závislosti — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table"
+    ]
+  }
+}

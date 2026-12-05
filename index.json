@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-05T02:25:39.356Z",
-  "total_datasets": 544,
-  "total_records": 288478,
+  "generated": "2026-12-05T02:25:51.866Z",
+  "total_datasets": 545,
+  "total_records": 288504,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -14171,6 +14171,36 @@
         "xlsx": {
           "name": "sk-signatari-charty-77_SK.xlsx",
           "size": 8644
+        }
+      }
+    },
+    {
+      "id": "sk-vekova-struktura-a-indexy-zavislosti",
+      "name": "Veková štruktúra obyvateľstva Slovenska a indexy závislosti",
+      "category": "society",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "population_1_january",
+        "median_age",
+        "share_0_14_pct",
+        "share_65_plus_pct",
+        "share_80_plus_pct",
+        "young_age_dependency_ratio",
+        "old_age_dependency_ratio",
+        "total_dependency_ratio"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+      "updated": "2026-12",
+      "size": 10628,
+      "files": {
+        "csv": {
+          "name": "sk-vekova-struktura-a-indexy-zavislosti_SK.csv",
+          "size": 1835
+        },
+        "xlsx": {
+          "name": "sk-vekova-struktura-a-indexy-zavislosti_SK.xlsx",
+          "size": 8156
         }
       }
     },
