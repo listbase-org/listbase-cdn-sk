@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-05T02:25:28.087Z",
-  "total_datasets": 543,
-  "total_records": 288443,
+  "generated": "2026-12-05T02:25:39.356Z",
+  "total_datasets": 544,
+  "total_records": 288478,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -5322,6 +5322,34 @@
         "xlsx": {
           "name": "sk-nemocnice-bratislava-kosice-lozka_SK.xlsx",
           "size": 8453
+        }
+      }
+    },
+    {
+      "id": "sk-stredna-dlzka-zivota-podla-pohlavia-casovy-rad",
+      "name": "Stredná dĺžka života pri narodení a vo veku 65 rokov na Slovensku podľa pohlavia",
+      "category": "health",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "life_expectancy_at_birth_total",
+        "life_expectancy_at_birth_men",
+        "life_expectancy_at_birth_women",
+        "life_expectancy_at_65_total",
+        "life_expectancy_at_65_men",
+        "life_expectancy_at_65_women"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table",
+      "updated": "2026-12",
+      "size": 12758,
+      "files": {
+        "csv": {
+          "name": "sk-stredna-dlzka-zivota-podla-pohlavia-casovy-rad_SK.csv",
+          "size": 1865
+        },
+        "xlsx": {
+          "name": "sk-stredna-dlzka-zivota-podla-pohlavia-casovy-rad_SK.xlsx",
+          "size": 8074
         }
       }
     },
