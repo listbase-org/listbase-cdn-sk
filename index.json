@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-04T02:24:58.970Z",
-  "total_datasets": 542,
-  "total_records": 288418,
+  "generated": "2026-12-05T02:25:28.087Z",
+  "total_datasets": 543,
+  "total_records": 288443,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2554,6 +2554,34 @@
         "xlsx": {
           "name": "sk-jadrove-elektrarne_SK.xlsx",
           "size": 7566
+        }
+      }
+    },
+    {
+      "id": "sk-komunalny-odpad-na-obyvatela-podla-rokov",
+      "name": "Komunálny odpad na obyvateľa na Slovensku podľa rokov",
+      "category": "environment",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "generated_kg_per_capita",
+        "treated_kg_per_capita",
+        "material_recycling_kg_per_capita",
+        "composting_digestion_kg_per_capita",
+        "energy_recovery_incineration_kg_per_capita",
+        "landfill_other_disposal_kg_per_capita"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+      "updated": "2026-12",
+      "size": 10164,
+      "files": {
+        "csv": {
+          "name": "sk-komunalny-odpad-na-obyvatela-podla-rokov_SK.csv",
+          "size": 1206
+        },
+        "xlsx": {
+          "name": "sk-komunalny-odpad-na-obyvatela-podla-rokov_SK.xlsx",
+          "size": 7729
         }
       }
     },
