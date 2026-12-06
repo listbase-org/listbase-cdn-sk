@@ -1,0 +1,637 @@
+{
+  "id": "sk-panovnici-uhorska",
+  "name": "Panovníci Uhorska (895 – 1918)",
+  "title": "Panovníci Uhorska (895 – 1918)",
+  "description": "Zoznam panovníkov Uhorska od Arpáda po Karola IV. podľa dynastií — poradie, meno, korunovácia (dátum a miesto), obdobie vlády a poznámky, podľa slovenskej Wikipédie.",
+  "category": "history",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_panovníkov_Uhorska",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_panovníkov_Uhorska",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "dynasty",
+      "label": "Dynasty",
+      "type": "string"
+    },
+    {
+      "key": "coronation",
+      "label": "Coronation",
+      "type": "string"
+    },
+    {
+      "key": "reign",
+      "label": "Reign",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "name": "Arpád",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "895 – 907",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "name": "Tarhoš",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "907 – po 922",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "name": "Zoltán",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "po 922 – 947",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "name": "Fajs",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "947 – 955",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "name": "Takšoň",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "955 – 972",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "name": "Gejza",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "972 – 997",
+      "notes": ""
+    },
+    {
+      "order": 7,
+      "name": "Vajk (Štefan I. Svätý)",
+      "title": "veľkoknieža",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "997 – 1000",
+      "notes": ""
+    },
+    {
+      "order": 1,
+      "name": "Štefan I. Svätý",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "25. december 1000 Stoličný Belehrad alebo Ostrihom",
+      "reign": "1000 / 1001 – 1038",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "name": "Peter Orseolo",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1038 Stoličný Belehrad",
+      "reign": "1038 – 1041",
+      "notes": "nedynastický vládca"
+    },
+    {
+      "order": 3,
+      "name": "Samuel Aba",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "22. apríl 1044 Csanád alebo Stoličný Belehrad",
+      "reign": "1041 – 1044",
+      "notes": "nedynastický vládca"
+    },
+    {
+      "order": 4,
+      "name": "Peter Orseolo",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "",
+      "reign": "1044 – 1046",
+      "notes": "nedynastický vládca"
+    },
+    {
+      "order": 5,
+      "name": "Ondrej I.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1046 Stoličný Belehrad",
+      "reign": "1046 – 1060",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "name": "Belo I.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "6. december 1060 Stoličný Belehrad",
+      "reign": "1060 – 1063",
+      "notes": ""
+    },
+    {
+      "order": 7,
+      "name": "Šalamún",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1063 Stoličný Belehrad",
+      "reign": "1063 – 1074",
+      "notes": ""
+    },
+    {
+      "order": 8,
+      "name": "Gejza I.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1075 Stoličný Belehrad",
+      "reign": "1074 – 1077",
+      "notes": ""
+    },
+    {
+      "order": 9,
+      "name": "Ladislav I. Svätý",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1081 Stoličný Belehrad",
+      "reign": "1077 – 1095",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "name": "Koloman Učený",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1095 Stoličný Belehrad",
+      "reign": "1095 – 1116",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "name": "Štefan II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1116 Stoličný Belehrad",
+      "reign": "1116 – 1131",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "name": "Belo II. Slepý",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "28. apríl 1131 Stoličný Belehrad",
+      "reign": "1131 – 1141",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "name": "Gejza II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "16. február 1141 Stoličný Belehrad",
+      "reign": "1141 – 1162",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "name": "Štefan III.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "1162 Stoličný Belehrad",
+      "reign": "1162 – 1172 (V Bratislave a okolí) 1162 – 1163",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "name": "Ladislav II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "15. júl 1162",
+      "reign": "1162 – 1163",
+      "notes": "protikráľ"
+    },
+    {
+      "order": 16,
+      "name": "Štefan IV.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "27. január 1163",
+      "reign": "1163 – 1163",
+      "notes": "protikráľ"
+    },
+    {
+      "order": 17,
+      "name": "Belo III.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "13. január 1173 Stoličný Belehrad",
+      "reign": "1172 – 1196",
+      "notes": ""
+    },
+    {
+      "order": 18,
+      "name": "Imrich",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "16. máj 1182 Ostrihom 1194 Stoličný Belehrad",
+      "reign": "1196 – 1204",
+      "notes": ""
+    },
+    {
+      "order": 19,
+      "name": "Ladislav III.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "26. august 1204 Stoličný Belehrad",
+      "reign": "1204 – 1205",
+      "notes": ""
+    },
+    {
+      "order": 20,
+      "name": "Ondrej II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "29. máj 1205 Stoličný Belehrad",
+      "reign": "1205 – 1235",
+      "notes": ""
+    },
+    {
+      "order": 21,
+      "name": "Belo IV.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "25. september 1235 Stoličný Belehrad",
+      "reign": "1235 – 1270",
+      "notes": ""
+    },
+    {
+      "order": 22,
+      "name": "Štefan V.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "17. máj 1270 Stoličný Belehrad",
+      "reign": "1262 – 1270 (východná časť Uhorska) 1270 – 1272",
+      "notes": ""
+    },
+    {
+      "order": 23,
+      "name": "Ladislav IV. Kumánsky",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "3. september 1272 Stoličný Belehrad",
+      "reign": "1272 – 1290",
+      "notes": ""
+    },
+    {
+      "order": 24,
+      "name": "Ondrej III. Benátsky",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Arpádovcov",
+      "coronation": "23. júl 1290 Stoličný Belehrad",
+      "reign": "1290 – 1301",
+      "notes": ""
+    },
+    {
+      "order": 25,
+      "name": "Ladislav V. (český kráľ ako Václav III.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Přemyslovcov",
+      "coronation": "27. august 1301 Stoličný Belehrad",
+      "reign": "1301 – 1305",
+      "notes": ""
+    },
+    {
+      "order": 26,
+      "name": "Oto I. Dolnobavorský (dolnobarvorský vojvoda ako Oto III. Bavorský)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Wittelsbachovcov",
+      "coronation": "6. december 1305 Stoličný Belehrad",
+      "reign": "1305 – 1307",
+      "notes": ""
+    },
+    {
+      "order": 27,
+      "name": "Karol I. Róbert",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Anjouovcov",
+      "coronation": "1301 Ostrihom 15. jún 1309 Budín 27. august 1310 Stoličný Belehrad",
+      "reign": "1301 – 1342",
+      "notes": ""
+    },
+    {
+      "order": 28,
+      "name": "Ľudovít I. Veľký",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Anjouovcov",
+      "coronation": "21. júl 1342 Stoličný Belehrad",
+      "reign": "1342 – 1382",
+      "notes": ""
+    },
+    {
+      "order": 29,
+      "name": "Mária z Anjou",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Anjouovcov",
+      "coronation": "17. september 1382 Stoličný Belehrad",
+      "reign": "1382 – 1385",
+      "notes": "Počas jej neplnoletosti vládla matka Alžbeta Kotromanićová ako regentka"
+    },
+    {
+      "order": 30,
+      "name": "Karol II. Malý (neapolský kráľ ako Karol III.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Anjouovcov",
+      "coronation": "31. december 1385 Stoličný Belehrad",
+      "reign": "1385 – 1386",
+      "notes": ""
+    },
+    {
+      "order": 31,
+      "name": "Mária z Anjou",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Anjouovcov",
+      "coronation": "",
+      "reign": "1386 – 1395",
+      "notes": "vládla v rokoch 1387 – 1395 spolu so Žigmundom Luxemburským"
+    },
+    {
+      "order": 32,
+      "name": "Žigmund Luxemburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Luxemburgovcov",
+      "coronation": "31. marec 1387 Stoličný Belehrad",
+      "reign": "1387 – 1437",
+      "notes": ""
+    },
+    {
+      "order": 33,
+      "name": "Albrecht Habsburský (rakúsky vojvoda ako Albrecht V. a rímsky kráľ ako Albrecht II.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "1. január 1438 Stoličný Belehrad",
+      "reign": "1437 – 1439",
+      "notes": "Po jeho smrti vládla manželka Alžbeta Luxemburská ako regentka neplnoletého Ladislava Pohrobka"
+    },
+    {
+      "order": 34,
+      "name": "Ladislav V. Pohrobok (rakúsky arcivojvoda, český kráľ ako Ladislav I.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "15. máj 1440 Stoličný Belehrad",
+      "reign": "1440 / 1453 – 1457",
+      "notes": "Počas jeho neplnoletosti vládla jeho matka Alžbeta Luxemburská a Fridrich III. ako regent, neskôr sa stal regentom gubernátor Ján Huňady od roku 1446 do roku 1453"
+    },
+    {
+      "order": 35,
+      "name": "Vladislav I. Jagelovský (poľský kráľ ako Vladislav III. Varnenčík)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Jagelovcov",
+      "coronation": "17. júl 1440 Stoličný Belehrad",
+      "reign": "1440 – 1444",
+      "notes": ""
+    },
+    {
+      "order": 36,
+      "name": "Matej I. Korvín",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Huňadyovcov",
+      "coronation": "29. marec 1464 Stoličný Belehrad",
+      "reign": "1458 – 1490",
+      "notes": ""
+    },
+    {
+      "order": 37,
+      "name": "Vladislav II. Jagelovský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Jagelovcov",
+      "coronation": "18. september 1490 Stoličný Belehrad",
+      "reign": "1490 – 1516",
+      "notes": ""
+    },
+    {
+      "order": 38,
+      "name": "Ľudovít II. Jagelovský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Jagelovcov",
+      "coronation": "4. jún 1508 Stoličný Belehrad",
+      "reign": "1516 – 1526",
+      "notes": ""
+    },
+    {
+      "order": 39,
+      "name": "Ján I. Zápoľský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Zápoľskovcov",
+      "coronation": "11. november 1526 Stoličný Belehrad",
+      "reign": "1526 – 1540 (východná časť Uhorska) 1538 – 1540",
+      "notes": "protikráľ"
+    },
+    {
+      "order": 40,
+      "name": "Ján II. Žigmund Zápoľský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Zápoľskovcov",
+      "coronation": "nekorunovaný",
+      "reign": "1540 – 1541",
+      "notes": "protikráľ (bol zvolený za uhorského kráľa"
+    },
+    {
+      "order": 41,
+      "name": "Ferdinand I. Habsburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "3. november 1526 Stoličný Belehrad",
+      "reign": "1526 – 1564 z toho 1538 – 1540 len v západnej časti Uhorska",
+      "notes": "protikráľ"
+    },
+    {
+      "order": 42,
+      "name": "Maximilián I. Habsburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "8. september 1563 Bratislava",
+      "reign": "1564 – 1576",
+      "notes": ""
+    },
+    {
+      "order": 43,
+      "name": "Rudolf I. Habsburský (rakúsky arcivojvoda ako Rudolf V., český a nemecký kráľ a rímskonemecký cisár ako Rudolf II.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "22. september 1572 Bratislava",
+      "reign": "1576 – 1608",
+      "notes": "Štefan Bočkaj v rokoch 1604 – 1606 ako protikráľ Kráľovského Uhorska a knieža Sedmohradska, vládol na území takmer celého súčasného Slovenska, okrem hlavného mesta Bratislavy"
+    },
+    {
+      "order": 44,
+      "name": "Matej II. Habsburský (český kráľ, nemecký kráľ a rímsky cisár ako Matej I.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "19. november 1608 Bratislava",
+      "reign": "1608 – 1619",
+      "notes": ""
+    },
+    {
+      "order": 45,
+      "name": "Ferdinand II. Habsburský alebo aj Štajerský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "1. júl 1618 Bratislava",
+      "reign": "1619 – 1637",
+      "notes": "Gabriel Betlen v rokoch 1619 – 1621 ako protikráľ"
+    },
+    {
+      "order": 46,
+      "name": "Ferdinand III. Habsburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "8. december 1625 Šopron",
+      "reign": "1637 – 1657",
+      "notes": ""
+    },
+    {
+      "order": 47,
+      "name": "Ferdinand IV.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "16. jún 1647 Bratislava",
+      "reign": "",
+      "notes": "Ferdinanda IV. síce roku 1647 korunovali, zomrel však pred Ferdinandom III. a preto sa nikdy nestal kráľom"
+    },
+    {
+      "order": 48,
+      "name": "Leopold I. Habsburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "27. jún 1655 Bratislava",
+      "reign": "1657 – 1705",
+      "notes": "Imrich Tököli v rokoch 1682 – 1685 ako protikráľ v Hornom Uhorsku, čiže v tom čase na východnom Slovensku"
+    },
+    {
+      "order": 49,
+      "name": "Jozef I. Habsburský",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "9. december 1687 Bratislava",
+      "reign": "1705 – 1711",
+      "notes": "František II. Rákoci v rokoch 1705 – 1711 ako protikráľ a „ knieža “ Uhorska"
+    },
+    {
+      "order": 50,
+      "name": "Karol III. Habsburský (cisár Svätej ríše rímskej ako Karol VI.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "20. máj 1712 Bratislava",
+      "reign": "1711 – 1740",
+      "notes": ""
+    },
+    {
+      "order": 51,
+      "name": "Mária Terézia",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsburgovcov",
+      "coronation": "25. jún 1741 Bratislava",
+      "reign": "1740 – 1780",
+      "notes": ""
+    },
+    {
+      "order": 52,
+      "name": "Jozef II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "nekorunovaný",
+      "reign": "1780 – 1790",
+      "notes": ""
+    },
+    {
+      "order": 53,
+      "name": "Leopold II.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "15. november 1790 Bratislava",
+      "reign": "1790 – 1792",
+      "notes": ""
+    },
+    {
+      "order": 54,
+      "name": "František I. (posledný rímskonemecký cisár ako František II.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "6. jún 1792 Budín",
+      "reign": "1792 – 1835",
+      "notes": ""
+    },
+    {
+      "order": 55,
+      "name": "Ferdinand V. (rakúsky cisár ako Ferdinand I.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "28. september 1830 Bratislava",
+      "reign": "1835 – 1848",
+      "notes": ""
+    },
+    {
+      "order": 56,
+      "name": "František Jozef I.",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "8. jún 1867 Budín",
+      "reign": "1848 – 1916",
+      "notes": ""
+    },
+    {
+      "order": 57,
+      "name": "blahoslavený Karol IV. (rakúsky cisár ako Karol I.)",
+      "title": "kráľ/kráľovná",
+      "dynasty": "Dynastia Habsbursko-lotrinská",
+      "coronation": "30. december 1916 Budapešť",
+      "reign": "1916 – 1918",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Panovníci Uhorska (895 – 1918) - Free Download",
+    "description": "Zoznam panovníkov Uhorska od Arpáda po Karola IV. podľa dynastií — poradie, meno, korunovácia (dátum a miesto), obdobie vlády a poznámky, podľa slovenskej Wikipédie. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Panovníci Uhorska (895 – 1918) | ListBase",
+    "seo_description": "Download Panovníci Uhorska (895 – 1918) — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_panovníkov_Uhorska"
+    ]
+  }
+}

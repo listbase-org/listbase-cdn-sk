@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-06T02:35:01.633Z",
-  "total_datasets": 547,
-  "total_records": 288546,
+  "generated": "2026-12-06T02:35:12.212Z",
+  "total_datasets": 548,
+  "total_records": 288610,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -5563,6 +5563,34 @@
         "xlsx": {
           "name": "sk-pamiatkove-zony_SK.xlsx",
           "size": 11462
+        }
+      }
+    },
+    {
+      "id": "sk-panovnici-uhorska",
+      "name": "Panovníci Uhorska (895 – 1918)",
+      "category": "history",
+      "record_count": 64,
+      "columns": [
+        "order",
+        "name",
+        "title",
+        "dynasty",
+        "coronation",
+        "reign",
+        "notes"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_panovníkov_Uhorska",
+      "updated": "2026-12",
+      "size": 19495,
+      "files": {
+        "csv": {
+          "name": "sk-panovnici-uhorska_SK.csv",
+          "size": 9450
+        },
+        "xlsx": {
+          "name": "sk-panovnici-uhorska_SK.xlsx",
+          "size": 11151
         }
       }
     },
