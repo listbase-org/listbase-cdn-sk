@@ -1,0 +1,163 @@
+{
+  "id": "sk-index-cien-nehnutelnosti-na-byvanie-podla-rokov",
+  "name": "Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100)",
+  "title": "Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100)",
+  "description": "Ročný index cien nehnuteľností na bývanie na Slovensku — spolu, nové a existujúce obydlia (2015 = 100) a medziročná zmena v %, podľa údajov Eurostatu.",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_index_2015_100",
+      "label": "Total Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "new_dwellings_index_2015_100",
+      "label": "New Dwellings Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "existing_dwellings_index_2015_100",
+      "label": "Existing Dwellings Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "annual_change_pct",
+      "label": "Annual Change Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2010,
+      "total_index_2015_100": 97.06,
+      "new_dwellings_index_2015_100": 104.33,
+      "existing_dwellings_index_2015_100": 93.94,
+      "annual_change_pct": -3.7
+    },
+    {
+      "year": 2011,
+      "total_index_2015_100": 95.6,
+      "new_dwellings_index_2015_100": 101.64,
+      "existing_dwellings_index_2015_100": 93.03,
+      "annual_change_pct": -1.5
+    },
+    {
+      "year": 2012,
+      "total_index_2015_100": 92.94,
+      "new_dwellings_index_2015_100": 96.11,
+      "existing_dwellings_index_2015_100": 91.57,
+      "annual_change_pct": -2.8
+    },
+    {
+      "year": 2013,
+      "total_index_2015_100": 93.69,
+      "new_dwellings_index_2015_100": 95.86,
+      "existing_dwellings_index_2015_100": 92.75,
+      "annual_change_pct": 0.8
+    },
+    {
+      "year": 2014,
+      "total_index_2015_100": 94.96,
+      "new_dwellings_index_2015_100": 97.19,
+      "existing_dwellings_index_2015_100": 93.98,
+      "annual_change_pct": 1.4
+    },
+    {
+      "year": 2015,
+      "total_index_2015_100": 100,
+      "new_dwellings_index_2015_100": 100,
+      "existing_dwellings_index_2015_100": 100,
+      "annual_change_pct": 5.3
+    },
+    {
+      "year": 2016,
+      "total_index_2015_100": 106.67,
+      "new_dwellings_index_2015_100": 105.88,
+      "existing_dwellings_index_2015_100": 106.96,
+      "annual_change_pct": 6.7
+    },
+    {
+      "year": 2017,
+      "total_index_2015_100": 112.91,
+      "new_dwellings_index_2015_100": 112.92,
+      "existing_dwellings_index_2015_100": 112.77,
+      "annual_change_pct": 5.9
+    },
+    {
+      "year": 2018,
+      "total_index_2015_100": 121.32,
+      "new_dwellings_index_2015_100": 119.69,
+      "existing_dwellings_index_2015_100": 121.96,
+      "annual_change_pct": 7.4
+    },
+    {
+      "year": 2019,
+      "total_index_2015_100": 132.4,
+      "new_dwellings_index_2015_100": 126.82,
+      "existing_dwellings_index_2015_100": 135.34,
+      "annual_change_pct": 9.1
+    },
+    {
+      "year": 2020,
+      "total_index_2015_100": 145.02,
+      "new_dwellings_index_2015_100": 136.77,
+      "existing_dwellings_index_2015_100": 149.64,
+      "annual_change_pct": 9.5
+    },
+    {
+      "year": 2021,
+      "total_index_2015_100": 154.27,
+      "new_dwellings_index_2015_100": 143.46,
+      "existing_dwellings_index_2015_100": 160.81,
+      "annual_change_pct": 6.4
+    },
+    {
+      "year": 2022,
+      "total_index_2015_100": 175.41,
+      "new_dwellings_index_2015_100": 166.74,
+      "existing_dwellings_index_2015_100": 180.29,
+      "annual_change_pct": 13.7
+    },
+    {
+      "year": 2023,
+      "total_index_2015_100": 175.08,
+      "new_dwellings_index_2015_100": 162.67,
+      "existing_dwellings_index_2015_100": 181.01,
+      "annual_change_pct": -0.2
+    },
+    {
+      "year": 2024,
+      "total_index_2015_100": 181.67,
+      "new_dwellings_index_2015_100": 166.28,
+      "existing_dwellings_index_2015_100": 188.46,
+      "annual_change_pct": 3.8
+    },
+    {
+      "year": 2025,
+      "total_index_2015_100": 204.22,
+      "new_dwellings_index_2015_100": 184.24,
+      "existing_dwellings_index_2015_100": 212.5,
+      "annual_change_pct": 12.4
+    }
+  ],
+  "meta": {
+    "title": "Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100) - Free Download",
+    "description": "Ročný index cien nehnuteľností na bývanie na Slovensku — spolu, nové a existujúce obydlia (2015 = 100) a medziročná zmena v %, podľa údajov Eurostatu. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100) | ListBase",
+    "seo_description": "Download Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table"
+    ]
+  }
+}

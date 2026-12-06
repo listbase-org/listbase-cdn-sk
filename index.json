@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-05T02:25:51.866Z",
-  "total_datasets": 545,
-  "total_records": 288504,
+  "generated": "2026-12-06T02:34:50.068Z",
+  "total_datasets": 546,
+  "total_records": 288520,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -1419,6 +1419,32 @@
         "xlsx": {
           "name": "sk-hdp-na-obyvatela-podla-krajov_SK.xlsx",
           "size": 7640
+        }
+      }
+    },
+    {
+      "id": "sk-index-cien-nehnutelnosti-na-byvanie-podla-rokov",
+      "name": "Index cien nehnuteľností na bývanie na Slovensku podľa rokov (2015 = 100)",
+      "category": "economy",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "total_index_2015_100",
+        "new_dwellings_index_2015_100",
+        "existing_dwellings_index_2015_100",
+        "annual_change_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+      "updated": "2026-12",
+      "size": 5324,
+      "files": {
+        "csv": {
+          "name": "sk-index-cien-nehnutelnosti-na-byvanie-podla-rokov_SK.csv",
+          "size": 740
+        },
+        "xlsx": {
+          "name": "sk-index-cien-nehnutelnosti-na-byvanie-podla-rokov_SK.xlsx",
+          "size": 7301
         }
       }
     },
