@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-07T02:18:27.796Z",
-  "total_datasets": 549,
-  "total_records": 288629,
+  "generated": "2026-12-07T02:18:39.086Z",
+  "total_datasets": 550,
+  "total_records": 288650,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "finance",
@@ -2716,6 +2716,32 @@
         "xlsx": {
           "name": "sk-narodne-prirodne-pamiatky_SK.xlsx",
           "size": 9192
+        }
+      }
+    },
+    {
+      "id": "sk-podiel-energie-z-obnovitelnych-zdrojov-podla-rokov",
+      "name": "Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024)",
+      "category": "environment",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "renewable_share_gross_final_consumption_pct",
+        "transport_pct",
+        "electricity_pct",
+        "heating_cooling_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+      "updated": "2026-12",
+      "size": 6134,
+      "files": {
+        "csv": {
+          "name": "sk-podiel-energie-z-obnovitelnych-zdrojov-podla-rokov_SK.csv",
+          "size": 871
+        },
+        "xlsx": {
+          "name": "sk-podiel-energie-z-obnovitelnych-zdrojov-podla-rokov_SK.xlsx",
+          "size": 7449
         }
       }
     },

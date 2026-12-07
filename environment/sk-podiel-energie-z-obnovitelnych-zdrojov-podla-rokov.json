@@ -1,0 +1,198 @@
+{
+  "id": "sk-podiel-energie-z-obnovitelnych-zdrojov-podla-rokov",
+  "name": "Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024)",
+  "title": "Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024)",
+  "description": "Podiel (%) energie z obnoviteľných zdrojov na hrubej konečnej spotrebe energie na Slovensku — spolu a v doprave, elektrine, vykurovaní a chladení, podľa údajov Eurostatu.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_gross_final_consumption_pct",
+      "label": "Renewable Share Gross Final Consumption Pct",
+      "type": "number"
+    },
+    {
+      "key": "transport_pct",
+      "label": "Transport Pct",
+      "type": "number"
+    },
+    {
+      "key": "electricity_pct",
+      "label": "Electricity Pct",
+      "type": "number"
+    },
+    {
+      "key": "heating_cooling_pct",
+      "label": "Heating Cooling Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2004,
+      "renewable_share_gross_final_consumption_pct": 6.39,
+      "transport_pct": 1.5,
+      "electricity_pct": 15.4,
+      "heating_cooling_pct": 5.06
+    },
+    {
+      "year": 2005,
+      "renewable_share_gross_final_consumption_pct": 6.36,
+      "transport_pct": 1.66,
+      "electricity_pct": 15.73,
+      "heating_cooling_pct": 5.03
+    },
+    {
+      "year": 2006,
+      "renewable_share_gross_final_consumption_pct": 6.58,
+      "transport_pct": 3.29,
+      "electricity_pct": 16.57,
+      "heating_cooling_pct": 4.45
+    },
+    {
+      "year": 2007,
+      "renewable_share_gross_final_consumption_pct": 7.77,
+      "transport_pct": 3.99,
+      "electricity_pct": 16.47,
+      "heating_cooling_pct": 6.23
+    },
+    {
+      "year": 2008,
+      "renewable_share_gross_final_consumption_pct": 7.72,
+      "transport_pct": 4.28,
+      "electricity_pct": 17.01,
+      "heating_cooling_pct": 6.1
+    },
+    {
+      "year": 2009,
+      "renewable_share_gross_final_consumption_pct": 9.37,
+      "transport_pct": 5.36,
+      "electricity_pct": 17.77,
+      "heating_cooling_pct": 8.18
+    },
+    {
+      "year": 2010,
+      "renewable_share_gross_final_consumption_pct": 9.1,
+      "transport_pct": 5.29,
+      "electricity_pct": 17.77,
+      "heating_cooling_pct": 7.9
+    },
+    {
+      "year": 2011,
+      "renewable_share_gross_final_consumption_pct": 10.35,
+      "transport_pct": 5.73,
+      "electricity_pct": 19.3,
+      "heating_cooling_pct": 9.26
+    },
+    {
+      "year": 2012,
+      "renewable_share_gross_final_consumption_pct": 10.45,
+      "transport_pct": 5.6,
+      "electricity_pct": 20.05,
+      "heating_cooling_pct": 8.8
+    },
+    {
+      "year": 2013,
+      "renewable_share_gross_final_consumption_pct": 10.13,
+      "transport_pct": 6.21,
+      "electricity_pct": 20.8,
+      "heating_cooling_pct": 7.88
+    },
+    {
+      "year": 2014,
+      "renewable_share_gross_final_consumption_pct": 11.71,
+      "transport_pct": 7.95,
+      "electricity_pct": 22.87,
+      "heating_cooling_pct": 8.87
+    },
+    {
+      "year": 2015,
+      "renewable_share_gross_final_consumption_pct": 12.88,
+      "transport_pct": 8.63,
+      "electricity_pct": 22.66,
+      "heating_cooling_pct": 10.79
+    },
+    {
+      "year": 2016,
+      "renewable_share_gross_final_consumption_pct": 12.03,
+      "transport_pct": 7.76,
+      "electricity_pct": 22.51,
+      "heating_cooling_pct": 9.88
+    },
+    {
+      "year": 2017,
+      "renewable_share_gross_final_consumption_pct": 11.46,
+      "transport_pct": 6.95,
+      "electricity_pct": 21.34,
+      "heating_cooling_pct": 9.84
+    },
+    {
+      "year": 2018,
+      "renewable_share_gross_final_consumption_pct": 11.9,
+      "transport_pct": 6.99,
+      "electricity_pct": 21.5,
+      "heating_cooling_pct": 10.6
+    },
+    {
+      "year": 2019,
+      "renewable_share_gross_final_consumption_pct": 16.89,
+      "transport_pct": 8.31,
+      "electricity_pct": 22.1,
+      "heating_cooling_pct": 19.7
+    },
+    {
+      "year": 2020,
+      "renewable_share_gross_final_consumption_pct": 17.34,
+      "transport_pct": 9.26,
+      "electricity_pct": 23.07,
+      "heating_cooling_pct": 19.43
+    },
+    {
+      "year": 2021,
+      "renewable_share_gross_final_consumption_pct": 17.42,
+      "transport_pct": 8.76,
+      "electricity_pct": 22.4,
+      "heating_cooling_pct": 19.52
+    },
+    {
+      "year": 2022,
+      "renewable_share_gross_final_consumption_pct": 17.48,
+      "transport_pct": 8.93,
+      "electricity_pct": 22.9,
+      "heating_cooling_pct": 19.88
+    },
+    {
+      "year": 2023,
+      "renewable_share_gross_final_consumption_pct": 16.99,
+      "transport_pct": 9.18,
+      "electricity_pct": 24.2,
+      "heating_cooling_pct": 18.8
+    },
+    {
+      "year": 2024,
+      "renewable_share_gross_final_consumption_pct": 18.09,
+      "transport_pct": 9.61,
+      "electricity_pct": 24.91,
+      "heating_cooling_pct": 20.43
+    }
+  ],
+  "meta": {
+    "title": "Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024) - Free Download",
+    "description": "Podiel (%) energie z obnoviteľných zdrojov na hrubej konečnej spotrebe energie na Slovensku — spolu a v doprave, elektrine, vykurovaní a chladení, podľa údajov Eurostatu. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024) | ListBase",
+    "seo_description": "Download Podiel energie z obnoviteľných zdrojov na Slovensku podľa rokov (2004–2024) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table"
+    ]
+  }
+}
