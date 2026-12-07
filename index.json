@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-06T02:35:12.212Z",
-  "total_datasets": 548,
-  "total_records": 288610,
+  "generated": "2026-12-07T02:18:27.796Z",
+  "total_datasets": 549,
+  "total_records": 288629,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "units",
@@ -15898,6 +15898,36 @@
         "xlsx": {
           "name": "sk-nitriansky-unlocode_SK.xlsx",
           "size": 16117
+        }
+      }
+    },
+    {
+      "id": "sk-obete-dopravnych-nehod-podla-rokov",
+      "name": "Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024)",
+      "category": "transport",
+      "record_count": 19,
+      "columns": [
+        "year",
+        "deaths_total",
+        "deaths_per_100k_inhabitants",
+        "on_motorways",
+        "on_urban_roads",
+        "on_rural_roads",
+        "drivers_killed",
+        "passengers_killed",
+        "pedestrians_killed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+      "updated": "2026-12",
+      "size": 7989,
+      "files": {
+        "csv": {
+          "name": "sk-obete-dopravnych-nehod-podla-rokov_SK.csv",
+          "size": 1165
+        },
+        "xlsx": {
+          "name": "sk-obete-dopravnych-nehod-podla-rokov_SK.xlsx",
+          "size": 7725
         }
       }
     },

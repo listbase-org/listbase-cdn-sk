@@ -1,0 +1,280 @@
+{
+  "id": "sk-obete-dopravnych-nehod-podla-rokov",
+  "name": "Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024)",
+  "title": "Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024)",
+  "description": "Počet usmrtených osôb pri dopravných nehodách na Slovensku podľa rokov — spolu a na 100 000 obyvateľov, podľa druhu cesty (diaľnice, cesty v obci a mimo obce) a podľa kategórie účastníka (vodiči, spolujazdci, chodci), podľa údajov Eurostatu.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "deaths_total",
+      "label": "Deaths Total",
+      "type": "number"
+    },
+    {
+      "key": "deaths_per_100k_inhabitants",
+      "label": "Deaths Per 100k Inhabitants",
+      "type": "number"
+    },
+    {
+      "key": "on_motorways",
+      "label": "On Motorways",
+      "type": "number"
+    },
+    {
+      "key": "on_urban_roads",
+      "label": "On Urban Roads",
+      "type": "number"
+    },
+    {
+      "key": "on_rural_roads",
+      "label": "On Rural Roads",
+      "type": "number"
+    },
+    {
+      "key": "drivers_killed",
+      "label": "Drivers Killed",
+      "type": "number"
+    },
+    {
+      "key": "passengers_killed",
+      "label": "Passengers Killed",
+      "type": "number"
+    },
+    {
+      "key": "pedestrians_killed",
+      "label": "Pedestrians Killed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2001,
+      "deaths_total": 625,
+      "deaths_per_100k_inhabitants": 11.6,
+      "on_motorways": 7,
+      "on_urban_roads": 301,
+      "on_rural_roads": 317,
+      "drivers_killed": 288,
+      "passengers_killed": 139,
+      "pedestrians_killed": 198
+    },
+    {
+      "year": 2002,
+      "deaths_total": 625,
+      "deaths_per_100k_inhabitants": 11.6,
+      "on_motorways": 19,
+      "on_urban_roads": 275,
+      "on_rural_roads": 331,
+      "drivers_killed": 285,
+      "passengers_killed": 142,
+      "pedestrians_killed": 198
+    },
+    {
+      "year": 2003,
+      "deaths_total": 653,
+      "deaths_per_100k_inhabitants": 12.2,
+      "on_motorways": 16,
+      "on_urban_roads": 311,
+      "on_rural_roads": 326,
+      "drivers_killed": 315,
+      "passengers_killed": 140,
+      "pedestrians_killed": 198
+    },
+    {
+      "year": 2004,
+      "deaths_total": 608,
+      "deaths_per_100k_inhabitants": 11.3,
+      "on_motorways": 20,
+      "on_urban_roads": 272,
+      "on_rural_roads": 316,
+      "drivers_killed": 266,
+      "passengers_killed": 143,
+      "pedestrians_killed": 199
+    },
+    {
+      "year": 2005,
+      "deaths_total": 606,
+      "deaths_per_100k_inhabitants": 11.3,
+      "on_motorways": 21,
+      "on_urban_roads": 277,
+      "on_rural_roads": 308,
+      "drivers_killed": 287,
+      "passengers_killed": 145,
+      "pedestrians_killed": 174
+    },
+    {
+      "year": 2006,
+      "deaths_total": 614,
+      "deaths_per_100k_inhabitants": 11.4,
+      "on_motorways": 15,
+      "on_urban_roads": 291,
+      "on_rural_roads": 308,
+      "drivers_killed": 266,
+      "passengers_killed": 134,
+      "pedestrians_killed": 214
+    },
+    {
+      "year": 2007,
+      "deaths_total": 661,
+      "deaths_per_100k_inhabitants": 12.3,
+      "on_motorways": 19,
+      "on_urban_roads": 298,
+      "on_rural_roads": 344,
+      "drivers_killed": 321,
+      "passengers_killed": 123,
+      "pedestrians_killed": 217
+    },
+    {
+      "year": 2008,
+      "deaths_total": 606,
+      "deaths_per_100k_inhabitants": 11.3,
+      "on_motorways": 14,
+      "on_urban_roads": 280,
+      "on_rural_roads": 312,
+      "drivers_killed": 282,
+      "passengers_killed": 120,
+      "pedestrians_killed": 204
+    },
+    {
+      "year": 2009,
+      "deaths_total": 384,
+      "deaths_per_100k_inhabitants": 7.1,
+      "on_motorways": 9,
+      "on_urban_roads": 176,
+      "on_rural_roads": 199,
+      "drivers_killed": 178,
+      "passengers_killed": 93,
+      "pedestrians_killed": 113
+    },
+    {
+      "year": 2010,
+      "deaths_total": 371,
+      "deaths_per_100k_inhabitants": 6.9,
+      "on_motorways": 14,
+      "on_urban_roads": 157,
+      "on_rural_roads": 200,
+      "drivers_killed": 170,
+      "passengers_killed": 75,
+      "pedestrians_killed": 126
+    },
+    {
+      "year": 2016,
+      "deaths_total": 275,
+      "deaths_per_100k_inhabitants": 5.1,
+      "on_motorways": 11,
+      "on_urban_roads": 108,
+      "on_rural_roads": 156,
+      "drivers_killed": 145,
+      "passengers_killed": 50,
+      "pedestrians_killed": 80
+    },
+    {
+      "year": 2017,
+      "deaths_total": 276,
+      "deaths_per_100k_inhabitants": 5.1,
+      "on_motorways": 21,
+      "on_urban_roads": 102,
+      "on_rural_roads": 153,
+      "drivers_killed": 152,
+      "passengers_killed": 69,
+      "pedestrians_killed": 55
+    },
+    {
+      "year": 2018,
+      "deaths_total": 260,
+      "deaths_per_100k_inhabitants": 4.8,
+      "on_motorways": 14,
+      "on_urban_roads": 91,
+      "on_rural_roads": 155,
+      "drivers_killed": 148,
+      "passengers_killed": 40,
+      "pedestrians_killed": 72
+    },
+    {
+      "year": 2019,
+      "deaths_total": 270,
+      "deaths_per_100k_inhabitants": 5,
+      "on_motorways": 8,
+      "on_urban_roads": 94,
+      "on_rural_roads": 168,
+      "drivers_killed": 125,
+      "passengers_killed": 65,
+      "pedestrians_killed": 80
+    },
+    {
+      "year": 2020,
+      "deaths_total": 247,
+      "deaths_per_100k_inhabitants": 4.5,
+      "on_motorways": 18,
+      "on_urban_roads": 95,
+      "on_rural_roads": 134,
+      "drivers_killed": 159,
+      "passengers_killed": 39,
+      "pedestrians_killed": 49
+    },
+    {
+      "year": 2021,
+      "deaths_total": 247,
+      "deaths_per_100k_inhabitants": 4.5,
+      "on_motorways": 12,
+      "on_urban_roads": 97,
+      "on_rural_roads": 138,
+      "drivers_killed": 145,
+      "passengers_killed": 42,
+      "pedestrians_killed": 60
+    },
+    {
+      "year": 2022,
+      "deaths_total": 266,
+      "deaths_per_100k_inhabitants": 4.9,
+      "on_motorways": 13,
+      "on_urban_roads": 105,
+      "on_rural_roads": 148,
+      "drivers_killed": 158,
+      "passengers_killed": 38,
+      "pedestrians_killed": 70
+    },
+    {
+      "year": 2023,
+      "deaths_total": 266,
+      "deaths_per_100k_inhabitants": 4.9,
+      "on_motorways": 24,
+      "on_urban_roads": 99,
+      "on_rural_roads": 143,
+      "drivers_killed": 150,
+      "passengers_killed": 41,
+      "pedestrians_killed": 75
+    },
+    {
+      "year": 2024,
+      "deaths_total": 262,
+      "deaths_per_100k_inhabitants": 4.8,
+      "on_motorways": 20,
+      "on_urban_roads": 112,
+      "on_rural_roads": 130,
+      "drivers_killed": 149,
+      "passengers_killed": 46,
+      "pedestrians_killed": 67
+    }
+  ],
+  "meta": {
+    "title": "Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024) - Free Download",
+    "description": "Počet usmrtených osôb pri dopravných nehodách na Slovensku podľa rokov — spolu a na 100 000 obyvateľov, podľa druhu cesty (diaľnice, cesty v obci a mimo obce) a podľa kategórie účastníka (vodiči, spolujazdci, chodci), podľa údajov Eurostatu. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024) | ListBase",
+    "seo_description": "Download Usmrtené osoby pri dopravných nehodách na Slovensku podľa rokov (2001–2024) — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table"
+    ]
+  }
+}
