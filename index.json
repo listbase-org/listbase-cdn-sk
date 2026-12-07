@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-07T02:18:39.086Z",
-  "total_datasets": 550,
-  "total_records": 288650,
+  "generated": "2026-12-07T02:18:51.043Z",
+  "total_datasets": 551,
+  "total_records": 288673,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -14284,6 +14284,34 @@
         "xlsx": {
           "name": "sk-signatari-charty-77_SK.xlsx",
           "size": 8644
+        }
+      }
+    },
+    {
+      "id": "sk-sobase-a-rozvody-podla-rokov",
+      "name": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024)",
+      "category": "society",
+      "record_count": 23,
+      "columns": [
+        "year",
+        "marriages",
+        "crude_marriage_rate_per_1000",
+        "mean_age_first_marriage_men",
+        "mean_age_first_marriage_women",
+        "divorces",
+        "crude_divorce_rate_per_1000"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+      "updated": "2026-12",
+      "size": 8105,
+      "files": {
+        "csv": {
+          "name": "sk-sobase-a-rozvody-podla-rokov_SK.csv",
+          "size": 1258
+        },
+        "xlsx": {
+          "name": "sk-sobase-a-rozvody-podla-rokov_SK.xlsx",
+          "size": 7712
         }
       }
     },

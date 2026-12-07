@@ -1,0 +1,268 @@
+{
+  "id": "sk-sobase-a-rozvody-podla-rokov",
+  "name": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024)",
+  "title": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024)",
+  "description": "Počet sobášov a rozvodov na Slovensku podľa rokov, miery na 1 000 obyvateľov a priemerný vek pri prvom sobáši mužov a žien, podľa údajov Eurostatu.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "marriages",
+      "label": "Marriages",
+      "type": "number"
+    },
+    {
+      "key": "crude_marriage_rate_per_1000",
+      "label": "Crude Marriage Rate Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "mean_age_first_marriage_men",
+      "label": "Mean Age First Marriage Men",
+      "type": "number"
+    },
+    {
+      "key": "mean_age_first_marriage_women",
+      "label": "Mean Age First Marriage Women",
+      "type": "number"
+    },
+    {
+      "key": "divorces",
+      "label": "Divorces",
+      "type": "number"
+    },
+    {
+      "key": "crude_divorce_rate_per_1000",
+      "label": "Crude Divorce Rate Per 1000",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1999,
+      "marriages": 27340,
+      "crude_marriage_rate_per_1000": 5.1,
+      "mean_age_first_marriage_men": 25.9,
+      "mean_age_first_marriage_women": 23.3,
+      "divorces": 9664,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2000,
+      "marriages": 25903,
+      "crude_marriage_rate_per_1000": 4.8,
+      "mean_age_first_marriage_men": 26.9,
+      "mean_age_first_marriage_women": 24.1,
+      "divorces": 9273,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 2001,
+      "marriages": 23795,
+      "crude_marriage_rate_per_1000": 4.4,
+      "mean_age_first_marriage_men": 27.1,
+      "mean_age_first_marriage_women": 24.3,
+      "divorces": 9817,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2002,
+      "marriages": 25062,
+      "crude_marriage_rate_per_1000": 4.7,
+      "mean_age_first_marriage_men": 27.6,
+      "mean_age_first_marriage_women": 24.7,
+      "divorces": 10960,
+      "crude_divorce_rate_per_1000": 2
+    },
+    {
+      "year": 2003,
+      "marriages": 26002,
+      "crude_marriage_rate_per_1000": 4.8,
+      "mean_age_first_marriage_men": 27.9,
+      "mean_age_first_marriage_women": 25.1,
+      "divorces": 10716,
+      "crude_divorce_rate_per_1000": 2
+    },
+    {
+      "year": 2004,
+      "marriages": 27885,
+      "crude_marriage_rate_per_1000": 5.2,
+      "mean_age_first_marriage_men": 28.3,
+      "mean_age_first_marriage_women": 25.4,
+      "divorces": 10889,
+      "crude_divorce_rate_per_1000": 2
+    },
+    {
+      "year": 2006,
+      "marriages": 25939,
+      "crude_marriage_rate_per_1000": 4.8,
+      "mean_age_first_marriage_men": 29.2,
+      "mean_age_first_marriage_women": 26.3,
+      "divorces": 12716,
+      "crude_divorce_rate_per_1000": 2.4
+    },
+    {
+      "year": 2007,
+      "marriages": 27437,
+      "crude_marriage_rate_per_1000": 5.1,
+      "mean_age_first_marriage_men": 29.3,
+      "mean_age_first_marriage_women": 26.5,
+      "divorces": 12174,
+      "crude_divorce_rate_per_1000": 2.3
+    },
+    {
+      "year": 2008,
+      "marriages": 28293,
+      "crude_marriage_rate_per_1000": 5.3,
+      "mean_age_first_marriage_men": 29.5,
+      "mean_age_first_marriage_women": 26.7,
+      "divorces": 12675,
+      "crude_divorce_rate_per_1000": 2.4
+    },
+    {
+      "year": 2009,
+      "marriages": 26356,
+      "crude_marriage_rate_per_1000": 4.9,
+      "mean_age_first_marriage_men": 29.7,
+      "mean_age_first_marriage_women": 26.9,
+      "divorces": 12671,
+      "crude_divorce_rate_per_1000": 2.4
+    },
+    {
+      "year": 2010,
+      "marriages": 25415,
+      "crude_marriage_rate_per_1000": 4.7,
+      "mean_age_first_marriage_men": 30,
+      "mean_age_first_marriage_women": 27.2,
+      "divorces": 12015,
+      "crude_divorce_rate_per_1000": 2.2
+    },
+    {
+      "year": 2012,
+      "marriages": 26006,
+      "crude_marriage_rate_per_1000": 4.8,
+      "mean_age_first_marriage_men": 30.1,
+      "mean_age_first_marriage_women": 27.6,
+      "divorces": 10948,
+      "crude_divorce_rate_per_1000": 2
+    },
+    {
+      "year": 2013,
+      "marriages": 25491,
+      "crude_marriage_rate_per_1000": 4.7,
+      "mean_age_first_marriage_men": 30.6,
+      "mean_age_first_marriage_women": 27.8,
+      "divorces": 10946,
+      "crude_divorce_rate_per_1000": 2
+    },
+    {
+      "year": 2014,
+      "marriages": 26737,
+      "crude_marriage_rate_per_1000": 4.9,
+      "mean_age_first_marriage_men": 30.8,
+      "mean_age_first_marriage_women": 28.1,
+      "divorces": 10514,
+      "crude_divorce_rate_per_1000": 1.9
+    },
+    {
+      "year": 2015,
+      "marriages": 28775,
+      "crude_marriage_rate_per_1000": 5.3,
+      "mean_age_first_marriage_men": 31.1,
+      "mean_age_first_marriage_women": 28.2,
+      "divorces": 9786,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2016,
+      "marriages": 29897,
+      "crude_marriage_rate_per_1000": 5.5,
+      "mean_age_first_marriage_men": 31.1,
+      "mean_age_first_marriage_women": 28.3,
+      "divorces": 9286,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 2017,
+      "marriages": 31309,
+      "crude_marriage_rate_per_1000": 5.8,
+      "mean_age_first_marriage_men": 31.2,
+      "mean_age_first_marriage_women": 28.6,
+      "divorces": 9618,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2018,
+      "marriages": 31177,
+      "crude_marriage_rate_per_1000": 5.7,
+      "mean_age_first_marriage_men": 31.4,
+      "mean_age_first_marriage_women": 28.7,
+      "divorces": 9560,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2019,
+      "marriages": 29664,
+      "crude_marriage_rate_per_1000": 5.4,
+      "mean_age_first_marriage_men": 31.4,
+      "mean_age_first_marriage_women": 28.7,
+      "divorces": 9466,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 2020,
+      "marriages": 23753,
+      "crude_marriage_rate_per_1000": 4.4,
+      "mean_age_first_marriage_men": 31.5,
+      "mean_age_first_marriage_women": 28.8,
+      "divorces": 8295,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2022,
+      "marriages": 29172,
+      "crude_marriage_rate_per_1000": 5.4,
+      "mean_age_first_marriage_men": 31.7,
+      "mean_age_first_marriage_women": 29.2,
+      "divorces": 8180,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2023,
+      "marriages": 26484,
+      "crude_marriage_rate_per_1000": 4.9,
+      "mean_age_first_marriage_men": 31.9,
+      "mean_age_first_marriage_women": 29.3,
+      "divorces": 8205,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2024,
+      "marriages": 24842,
+      "crude_marriage_rate_per_1000": 4.6,
+      "mean_age_first_marriage_men": 32.3,
+      "mean_age_first_marriage_women": 29.7,
+      "divorces": 8397,
+      "crude_divorce_rate_per_1000": 1.5
+    }
+  ],
+  "meta": {
+    "title": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024) - Free Download",
+    "description": "Počet sobášov a rozvodov na Slovensku podľa rokov, miery na 1 000 obyvateľov a priemerný vek pri prvom sobáši mužov a žien, podľa údajov Eurostatu. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024) | ListBase",
+    "seo_description": "Download Sobáše a rozvody na Slovensku podľa rokov (1999–2024) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table"
+    ]
+  }
+}
