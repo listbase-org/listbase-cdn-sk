@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-08T02:22:46.864Z",
-  "total_datasets": 554,
-  "total_records": 288749,
+  "generated": "2026-12-08T02:22:59.029Z",
+  "total_datasets": 555,
+  "total_records": 288769,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "finance",
@@ -2969,6 +2969,39 @@
         "xlsx": {
           "name": "sk-vodne-elektrarne_SK.xlsx",
           "size": 11254
+        }
+      }
+    },
+    {
+      "id": "sk-vyroba-elektriny-podla-zdrojov-podla-rokov",
+      "name": "Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024)",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "total_gwh",
+        "solid_fossil_fuels_gwh",
+        "natural_gas_gwh",
+        "oil_products_gwh",
+        "nuclear_gwh",
+        "hydro_gwh",
+        "wind_gwh",
+        "solar_pv_gwh",
+        "bioenergy_gwh",
+        "renewables_total_gwh",
+        "renewables_share_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+      "updated": "2026-12",
+      "size": 10202,
+      "files": {
+        "csv": {
+          "name": "sk-vyroba-elektriny-podla-zdrojov-podla-rokov_SK.csv",
+          "size": 1823
+        },
+        "xlsx": {
+          "name": "sk-vyroba-elektriny-podla-zdrojov-podla-rokov_SK.xlsx",
+          "size": 8265
         }
       }
     },

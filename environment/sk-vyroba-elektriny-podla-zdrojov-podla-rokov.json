@@ -1,0 +1,366 @@
+{
+  "id": "sk-vyroba-elektriny-podla-zdrojov-podla-rokov",
+  "name": "Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024)",
+  "title": "Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024)",
+  "description": "Hrubá výroba elektriny na Slovensku podľa rokov (GWh): spolu a podľa zdrojov — tuhé fosílne palivá (uhlie), zemný plyn, ropné produkty, jadrová energia, vodná, veterná a solárna (fotovoltická) energia, bioenergia — a podiel obnoviteľných zdrojov, podľa údajov Eurostatu.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_gwh",
+      "label": "Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solid_fossil_fuels_gwh",
+      "label": "Solid Fossil Fuels Gwh",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas_gwh",
+      "label": "Natural Gas Gwh",
+      "type": "number"
+    },
+    {
+      "key": "oil_products_gwh",
+      "label": "Oil Products Gwh",
+      "type": "number"
+    },
+    {
+      "key": "nuclear_gwh",
+      "label": "Nuclear Gwh",
+      "type": "number"
+    },
+    {
+      "key": "hydro_gwh",
+      "label": "Hydro Gwh",
+      "type": "number"
+    },
+    {
+      "key": "wind_gwh",
+      "label": "Wind Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solar_pv_gwh",
+      "label": "Solar Pv Gwh",
+      "type": "number"
+    },
+    {
+      "key": "bioenergy_gwh",
+      "label": "Bioenergy Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_total_gwh",
+      "label": "Renewables Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_share_pct",
+      "label": "Renewables Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "total_gwh": 31455,
+      "solid_fossil_fuels_gwh": 5535,
+      "natural_gas_gwh": 2184,
+      "oil_products_gwh": 741,
+      "nuclear_gwh": 17727,
+      "hydro_gwh": 4638,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 32,
+      "renewables_total_gwh": 4676,
+      "renewables_share_pct": 14.9
+    },
+    {
+      "year": 2006,
+      "total_gwh": 31418.3,
+      "solid_fossil_fuels_gwh": 5309,
+      "natural_gas_gwh": 1910,
+      "oil_products_gwh": 722,
+      "nuclear_gwh": 18012,
+      "hydro_gwh": 4399,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 398.3,
+      "renewables_total_gwh": 4803.3,
+      "renewables_share_pct": 15.3
+    },
+    {
+      "year": 2007,
+      "total_gwh": 28055,
+      "solid_fossil_fuels_gwh": 4802,
+      "natural_gas_gwh": 1617,
+      "oil_products_gwh": 710,
+      "nuclear_gwh": 15334,
+      "hydro_gwh": 4451,
+      "wind_gwh": 8,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 474,
+      "renewables_total_gwh": 4933,
+      "renewables_share_pct": 17.6
+    },
+    {
+      "year": 2008,
+      "total_gwh": 28962.3,
+      "solid_fossil_fuels_gwh": 4672,
+      "natural_gas_gwh": 1607,
+      "oil_products_gwh": 681,
+      "nuclear_gwh": 16703,
+      "hydro_gwh": 4039.3,
+      "wind_gwh": 7,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 517,
+      "renewables_total_gwh": 4563.3,
+      "renewables_share_pct": 15.8
+    },
+    {
+      "year": 2009,
+      "total_gwh": 26154.6,
+      "solid_fossil_fuels_gwh": 3855,
+      "natural_gas_gwh": 1970,
+      "oil_products_gwh": 626,
+      "nuclear_gwh": 14081,
+      "hydro_gwh": 4367.6,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 537,
+      "renewables_total_gwh": 4910.6,
+      "renewables_share_pct": 18.8
+    },
+    {
+      "year": 2010,
+      "total_gwh": 27857.9,
+      "solid_fossil_fuels_gwh": 3570,
+      "natural_gas_gwh": 2206,
+      "oil_products_gwh": 600,
+      "nuclear_gwh": 14574,
+      "hydro_gwh": 5255,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 16.9,
+      "bioenergy_gwh": 662,
+      "renewables_total_gwh": 5939.9,
+      "renewables_share_pct": 21.3
+    },
+    {
+      "year": 2011,
+      "total_gwh": 28656.2,
+      "solid_fossil_fuels_gwh": 3554,
+      "natural_gas_gwh": 3150,
+      "oil_products_gwh": 586,
+      "nuclear_gwh": 15411,
+      "hydro_gwh": 3778.2,
+      "wind_gwh": 5,
+      "solar_pv_gwh": 397,
+      "bioenergy_gwh": 819,
+      "renewables_total_gwh": 4999.2,
+      "renewables_share_pct": 17.4
+    },
+    {
+      "year": 2012,
+      "total_gwh": 28664,
+      "solid_fossil_fuels_gwh": 3416,
+      "natural_gas_gwh": 2853,
+      "oil_products_gwh": 506,
+      "nuclear_gwh": 15495,
+      "hydro_gwh": 4103,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 424,
+      "bioenergy_gwh": 941,
+      "renewables_total_gwh": 5474,
+      "renewables_share_pct": 19.1
+    },
+    {
+      "year": 2013,
+      "total_gwh": 28832,
+      "solid_fossil_fuels_gwh": 3074,
+      "natural_gas_gwh": 2393,
+      "oil_products_gwh": 429,
+      "nuclear_gwh": 15720,
+      "hydro_gwh": 4848,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 588,
+      "bioenergy_gwh": 911,
+      "renewables_total_gwh": 6353,
+      "renewables_share_pct": 22
+    },
+    {
+      "year": 2014,
+      "total_gwh": 27401,
+      "solid_fossil_fuels_gwh": 2873,
+      "natural_gas_gwh": 1619,
+      "oil_products_gwh": 302,
+      "nuclear_gwh": 15499,
+      "hydro_gwh": 4209,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 597,
+      "bioenergy_gwh": 1417,
+      "renewables_total_gwh": 6229,
+      "renewables_share_pct": 22.7
+    },
+    {
+      "year": 2015,
+      "total_gwh": 26903,
+      "solid_fossil_fuels_gwh": 2830,
+      "natural_gas_gwh": 1604,
+      "oil_products_gwh": 384,
+      "nuclear_gwh": 15146,
+      "hydro_gwh": 3866,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 506,
+      "bioenergy_gwh": 1662,
+      "renewables_total_gwh": 6040,
+      "renewables_share_pct": 22.5
+    },
+    {
+      "year": 2016,
+      "total_gwh": 27064,
+      "solid_fossil_fuels_gwh": 2799,
+      "natural_gas_gwh": 1524,
+      "oil_products_gwh": 470,
+      "nuclear_gwh": 14774,
+      "hydro_gwh": 4359,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 533,
+      "bioenergy_gwh": 1731,
+      "renewables_total_gwh": 6629,
+      "renewables_share_pct": 24.5
+    },
+    {
+      "year": 2017,
+      "total_gwh": 27738,
+      "solid_fossil_fuels_gwh": 2991,
+      "natural_gas_gwh": 1667,
+      "oil_products_gwh": 439,
+      "nuclear_gwh": 15081,
+      "hydro_gwh": 4324,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 506,
+      "bioenergy_gwh": 1696,
+      "renewables_total_gwh": 6532,
+      "renewables_share_pct": 23.5
+    },
+    {
+      "year": 2018,
+      "total_gwh": 26971,
+      "solid_fossil_fuels_gwh": 3011,
+      "natural_gas_gwh": 1857,
+      "oil_products_gwh": 459,
+      "nuclear_gwh": 14843,
+      "hydro_gwh": 3590,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 585,
+      "bioenergy_gwh": 1625,
+      "renewables_total_gwh": 5806,
+      "renewables_share_pct": 21.5
+    },
+    {
+      "year": 2019,
+      "total_gwh": 28434,
+      "solid_fossil_fuels_gwh": 2337,
+      "natural_gas_gwh": 3070,
+      "oil_products_gwh": 457,
+      "nuclear_gwh": 15282,
+      "hydro_gwh": 4356,
+      "wind_gwh": 6,
+      "solar_pv_gwh": 589,
+      "bioenergy_gwh": 1693,
+      "renewables_total_gwh": 6644,
+      "renewables_share_pct": 23.4
+    },
+    {
+      "year": 2020,
+      "total_gwh": 28838,
+      "solid_fossil_fuels_gwh": 1866,
+      "natural_gas_gwh": 3567,
+      "oil_products_gwh": 408,
+      "nuclear_gwh": 15444,
+      "hydro_gwh": 4517,
+      "wind_gwh": 4,
+      "solar_pv_gwh": 663,
+      "bioenergy_gwh": 1673,
+      "renewables_total_gwh": 6857,
+      "renewables_share_pct": 23.8
+    },
+    {
+      "year": 2021,
+      "total_gwh": 30016,
+      "solid_fossil_fuels_gwh": 1698,
+      "natural_gas_gwh": 4366,
+      "oil_products_gwh": 403,
+      "nuclear_gwh": 15730,
+      "hydro_gwh": 4258,
+      "wind_gwh": 5,
+      "solar_pv_gwh": 671,
+      "bioenergy_gwh": 1844,
+      "renewables_total_gwh": 6778,
+      "renewables_share_pct": 22.6
+    },
+    {
+      "year": 2022,
+      "total_gwh": 26838,
+      "solid_fossil_fuels_gwh": 1616,
+      "natural_gas_gwh": 2098,
+      "oil_products_gwh": 523,
+      "nuclear_gwh": 15920,
+      "hydro_gwh": 3678,
+      "wind_gwh": 4,
+      "solar_pv_gwh": 650,
+      "bioenergy_gwh": 1490,
+      "renewables_total_gwh": 5822,
+      "renewables_share_pct": 21.7
+    },
+    {
+      "year": 2023,
+      "total_gwh": 29903,
+      "solid_fossil_fuels_gwh": 1221,
+      "natural_gas_gwh": 2283,
+      "oil_products_gwh": 408,
+      "nuclear_gwh": 18333,
+      "hydro_gwh": 4686,
+      "wind_gwh": 4,
+      "solar_pv_gwh": 605,
+      "bioenergy_gwh": 1414,
+      "renewables_total_gwh": 6709,
+      "renewables_share_pct": 22.4
+    },
+    {
+      "year": 2024,
+      "total_gwh": 30070,
+      "solid_fossil_fuels_gwh": 526,
+      "natural_gas_gwh": 2883,
+      "oil_products_gwh": 357,
+      "nuclear_gwh": 18232,
+      "hydro_gwh": 4826,
+      "wind_gwh": 5,
+      "solar_pv_gwh": 694,
+      "bioenergy_gwh": 1583,
+      "renewables_total_gwh": 7108,
+      "renewables_share_pct": 23.6
+    }
+  ],
+  "meta": {
+    "title": "Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024) - Free Download",
+    "description": "Hrubá výroba elektriny na Slovensku podľa rokov (GWh): spolu a podľa zdrojov — tuhé fosílne palivá (uhlie), zemný plyn, ropné produkty, jadrová energia, vodná, veterná a solárna (fotovoltická) energia, bioenergia — a podiel obnoviteľných zdrojov, podľa údajov Eurostatu. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024) | ListBase",
+    "seo_description": "Download Hrubá výroba elektriny na Slovensku podľa zdrojov (2005 – 2024) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+    ]
+  }
+}
