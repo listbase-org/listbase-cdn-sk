@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-08T02:22:34.678Z",
-  "total_datasets": 553,
-  "total_records": 288702,
+  "generated": "2026-12-08T02:22:46.864Z",
+  "total_datasets": 554,
+  "total_records": 288749,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -6685,6 +6685,32 @@
         "xlsx": {
           "name": "sk-volby_SK.xlsx",
           "size": 8943
+        }
+      }
+    },
+    {
+      "id": "sk-volebna-ucast-podla-typu-volieb",
+      "name": "Volebná účasť na Slovensku podľa typu volieb (1990 – 2024)",
+      "category": "politics",
+      "record_count": 47,
+      "columns": [
+        "typ_volieb",
+        "rok",
+        "kolo",
+        "termin",
+        "ucast_pct"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Volebná_účasť_na_Slovensku",
+      "updated": "2026-12",
+      "size": 9800,
+      "files": {
+        "csv": {
+          "name": "sk-volebna-ucast-podla-typu-volieb_SK.csv",
+          "size": 3250
+        },
+        "xlsx": {
+          "name": "sk-volebna-ucast-podla-typu-volieb_SK.xlsx",
+          "size": 8294
         }
       }
     },

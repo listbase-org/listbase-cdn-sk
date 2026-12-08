@@ -1,0 +1,380 @@
+{
+  "id": "sk-volebna-ucast-podla-typu-volieb",
+  "name": "Volebná účasť na Slovensku podľa typu volieb (1990 – 2024)",
+  "title": "Volebná účasť na Slovensku podľa typu volieb (1990 – 2024)",
+  "description": "Volebná účasť (%) vo voľbách na Slovensku od roku 1990: parlamentné voľby, komunálne voľby, voľby do vyšších územných celkov, priame voľby prezidenta (1. a 2. kolo) a voľby do Európskeho parlamentu, s termínom konania (údaje Štatistického úradu SR).",
+  "category": "politics",
+  "source": "https://sk.wikipedia.org/wiki/Volebná_účasť_na_Slovensku",
+  "source_url": "https://sk.wikipedia.org/wiki/Volebná_účasť_na_Slovensku",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "typ_volieb",
+      "label": "Typ Volieb",
+      "type": "string"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "kolo",
+      "label": "Kolo",
+      "type": "string"
+    },
+    {
+      "key": "termin",
+      "label": "Termin",
+      "type": "string"
+    },
+    {
+      "key": "ucast_pct",
+      "label": "Ucast Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 1990,
+      "kolo": "jedno kolo",
+      "termin": "23. – 24. 11.",
+      "ucast_pct": 63.75
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 1990,
+      "kolo": "jedno kolo",
+      "termin": "8. - 9. jún",
+      "ucast_pct": 95.39
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 1992,
+      "kolo": "jedno kolo",
+      "termin": "5. - 6. jún",
+      "ucast_pct": 84.2
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 1994,
+      "kolo": "jedno kolo",
+      "termin": "18. - 19. 11.",
+      "ucast_pct": 52.42
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 1994,
+      "kolo": "jedno kolo",
+      "termin": "30. september - 1. október",
+      "ucast_pct": 75.65
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 1998,
+      "kolo": "jedno kolo",
+      "termin": "18. - 19. 12.",
+      "ucast_pct": 53.96
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 1998,
+      "kolo": "jedno kolo",
+      "termin": "25. - 26. september",
+      "ucast_pct": 84.24
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 1999,
+      "kolo": "1. kolo",
+      "termin": "15. mája",
+      "ucast_pct": 73.89
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 1999,
+      "kolo": "2. kolo",
+      "termin": "29. mája",
+      "ucast_pct": 75.45
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2001,
+      "kolo": "1. kolo",
+      "termin": "1.12.",
+      "ucast_pct": 26.02
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2001,
+      "kolo": "2. kolo",
+      "termin": "15.12.",
+      "ucast_pct": 22.61
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2002,
+      "kolo": "jedno kolo",
+      "termin": "6. - 7. 12.",
+      "ucast_pct": 49.51
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2002,
+      "kolo": "jedno kolo",
+      "termin": "20. - 21. september",
+      "ucast_pct": 70.06
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2004,
+      "kolo": "1. kolo",
+      "termin": "3. apríla",
+      "ucast_pct": 47.94
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2004,
+      "kolo": "2. kolo",
+      "termin": "17. apríla",
+      "ucast_pct": 43.5
+    },
+    {
+      "typ_volieb": "voľby do Európskeho parlamentu",
+      "rok": 2004,
+      "kolo": "jedno kolo",
+      "termin": "13. júna",
+      "ucast_pct": 16.97
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2005,
+      "kolo": "1. kolo",
+      "termin": "26.11.",
+      "ucast_pct": 18.02
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2005,
+      "kolo": "2. kolo",
+      "termin": "10.12.",
+      "ucast_pct": 11.07
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2006,
+      "kolo": "jedno kolo",
+      "termin": "02. 12.",
+      "ucast_pct": 47.65
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2006,
+      "kolo": "jedno kolo",
+      "termin": "17. jún",
+      "ucast_pct": 54.67
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2009,
+      "kolo": "1. kolo",
+      "termin": "21. marca",
+      "ucast_pct": 43.63
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2009,
+      "kolo": "2. kolo",
+      "termin": "4. apríla",
+      "ucast_pct": 51.67
+    },
+    {
+      "typ_volieb": "voľby do Európskeho parlamentu",
+      "rok": 2009,
+      "kolo": "jedno kolo",
+      "termin": "6. júna",
+      "ucast_pct": 19.64
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2009,
+      "kolo": "1. kolo",
+      "termin": "14.11.",
+      "ucast_pct": 22.9
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2009,
+      "kolo": "2. kolo",
+      "termin": "28.11.",
+      "ucast_pct": 18.39
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2010,
+      "kolo": "jedno kolo",
+      "termin": "27. 11.",
+      "ucast_pct": 49.69
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2010,
+      "kolo": "jedno kolo",
+      "termin": "12. jún",
+      "ucast_pct": 58.83
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2012,
+      "kolo": "jedno kolo",
+      "termin": "10. marec",
+      "ucast_pct": 59.11
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2013,
+      "kolo": "1. kolo",
+      "termin": "9.11.",
+      "ucast_pct": 20.11
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2013,
+      "kolo": "2. kolo",
+      "termin": "23.11.",
+      "ucast_pct": 17.29
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2014,
+      "kolo": "jedno kolo",
+      "termin": "15. 11.",
+      "ucast_pct": 48.34
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2014,
+      "kolo": "1. kolo",
+      "termin": "15. marca",
+      "ucast_pct": 43.4
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2014,
+      "kolo": "2. kolo",
+      "termin": "29. marca",
+      "ucast_pct": 50.48
+    },
+    {
+      "typ_volieb": "voľby do Európskeho parlamentu",
+      "rok": 2014,
+      "kolo": "jedno kolo",
+      "termin": "24. mája",
+      "ucast_pct": 13.05
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2016,
+      "kolo": "jedno kolo",
+      "termin": "5. marec",
+      "ucast_pct": 59.82
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2017,
+      "kolo": "jedno kolo",
+      "termin": "4.12.",
+      "ucast_pct": 29.95
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2018,
+      "kolo": "jedno kolo",
+      "termin": "10. 11.",
+      "ucast_pct": 48.67
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2019,
+      "kolo": "1. kolo",
+      "termin": "16. marca",
+      "ucast_pct": 48.74
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2019,
+      "kolo": "2. kolo",
+      "termin": "30. marca",
+      "ucast_pct": 41.79
+    },
+    {
+      "typ_volieb": "voľby do Európskeho parlamentu",
+      "rok": 2019,
+      "kolo": "jedno kolo",
+      "termin": "25. mája",
+      "ucast_pct": 22.74
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2020,
+      "kolo": "jedno kolo",
+      "termin": "29. február",
+      "ucast_pct": 65.8
+    },
+    {
+      "typ_volieb": "komunálne voľby",
+      "rok": 2022,
+      "kolo": "jedno kolo",
+      "termin": "29. 10.",
+      "ucast_pct": 46.19
+    },
+    {
+      "typ_volieb": "voľby do VÚC (regionálne)",
+      "rok": 2022,
+      "kolo": "jedno kolo",
+      "termin": "29.10.",
+      "ucast_pct": 43.74
+    },
+    {
+      "typ_volieb": "parlamentné voľby (SNR/NR SR)",
+      "rok": 2023,
+      "kolo": "jedno kolo",
+      "termin": "30. september",
+      "ucast_pct": 68.51
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2024,
+      "kolo": "1. kolo",
+      "termin": "23. marca",
+      "ucast_pct": 51.91
+    },
+    {
+      "typ_volieb": "priama voľba prezidenta",
+      "rok": 2024,
+      "kolo": "2. kolo",
+      "termin": "6. apríla",
+      "ucast_pct": 61.14
+    },
+    {
+      "typ_volieb": "voľby do Európskeho parlamentu",
+      "rok": 2024,
+      "kolo": "jedno kolo",
+      "termin": "8. jún",
+      "ucast_pct": 34.38
+    }
+  ],
+  "meta": {
+    "title": "Volebná účasť na Slovensku podľa typu volieb (1990 – 2024) - Free Download",
+    "description": "Volebná účasť (%) vo voľbách na Slovensku od roku 1990: parlamentné voľby, komunálne voľby, voľby do vyšších územných celkov, priame voľby prezidenta (1. a 2. kolo) a voľby do Európskeho parlamentu, s termínom konania (údaje Štatistického úradu SR). Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Volebná účasť na Slovensku podľa typu volieb (1990 – 2024) | ListBase",
+    "seo_description": "Download Volebná účasť na Slovensku podľa typu volieb (1990 – 2024) — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Volebná_účasť_na_Slovensku"
+    ]
+  }
+}
