@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-07T02:19:01.810Z",
-  "total_datasets": 552,
-  "total_records": 288685,
+  "generated": "2026-12-08T02:22:34.678Z",
+  "total_datasets": 553,
+  "total_records": 288702,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -6007,6 +6007,32 @@
         "xlsx": {
           "name": "sk-generalni-prokuratori_SK.xlsx",
           "size": 7235
+        }
+      }
+    },
+    {
+      "id": "sk-kapacita-vaznic-a-pocet-vaznenych-podla-rokov",
+      "name": "Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024)",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "official_capacity",
+        "prisoners",
+        "prisoners_per_100k",
+        "occupancy_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 4876,
+      "files": {
+        "csv": {
+          "name": "sk-kapacita-vaznic-a-pocet-vaznenych-podla-rokov_SK.csv",
+          "size": 708
+        },
+        "xlsx": {
+          "name": "sk-kapacita-vaznic-a-pocet-vaznenych-podla-rokov_SK.xlsx",
+          "size": 7306
         }
       }
     },

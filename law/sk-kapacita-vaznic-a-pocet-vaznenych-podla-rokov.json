@@ -1,0 +1,170 @@
+{
+  "id": "sk-kapacita-vaznic-a-pocet-vaznenych-podla-rokov",
+  "name": "Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024)",
+  "title": "Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024)",
+  "description": "Oficiálna kapacita väzníc, skutočný počet osôb vo väzení (väzba aj výkon trestu), počet väznených na 100 000 obyvateľov a obsadenosť väzníc (%) na Slovensku podľa rokov, podľa údajov Eurostatu.",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "official_capacity",
+      "label": "Official Capacity",
+      "type": "number"
+    },
+    {
+      "key": "prisoners",
+      "label": "Prisoners",
+      "type": "number"
+    },
+    {
+      "key": "prisoners_per_100k",
+      "label": "Prisoners Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "occupancy_pct",
+      "label": "Occupancy Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2008,
+      "official_capacity": 10818,
+      "prisoners": 8166,
+      "prisoners_per_100k": 151.9,
+      "occupancy_pct": 75.5
+    },
+    {
+      "year": 2009,
+      "official_capacity": 10876,
+      "prisoners": 9316,
+      "prisoners_per_100k": 173.1,
+      "occupancy_pct": 85.7
+    },
+    {
+      "year": 2010,
+      "official_capacity": 11085,
+      "prisoners": 10031,
+      "prisoners_per_100k": 186.1,
+      "occupancy_pct": 90.5
+    },
+    {
+      "year": 2011,
+      "official_capacity": 11201,
+      "prisoners": 10525,
+      "prisoners_per_100k": 195.2,
+      "occupancy_pct": 94
+    },
+    {
+      "year": 2012,
+      "official_capacity": 11304,
+      "prisoners": 10850,
+      "prisoners_per_100k": 200.8,
+      "occupancy_pct": 96
+    },
+    {
+      "year": 2013,
+      "official_capacity": 11812,
+      "prisoners": 9753,
+      "prisoners_per_100k": 180.2,
+      "occupancy_pct": 82.6
+    },
+    {
+      "year": 2014,
+      "official_capacity": 11828,
+      "prisoners": 10020,
+      "prisoners_per_100k": 185,
+      "occupancy_pct": 84.7
+    },
+    {
+      "year": 2015,
+      "official_capacity": 11184,
+      "prisoners": 9913,
+      "prisoners_per_100k": 182.8,
+      "occupancy_pct": 88.6
+    },
+    {
+      "year": 2016,
+      "official_capacity": 11033,
+      "prisoners": 9995,
+      "prisoners_per_100k": 184.2,
+      "occupancy_pct": 90.6
+    },
+    {
+      "year": 2017,
+      "official_capacity": 10941,
+      "prisoners": 10028,
+      "prisoners_per_100k": 184.5,
+      "occupancy_pct": 91.7
+    },
+    {
+      "year": 2018,
+      "official_capacity": 11499,
+      "prisoners": 10294,
+      "prisoners_per_100k": 189.1,
+      "occupancy_pct": 89.5
+    },
+    {
+      "year": 2019,
+      "official_capacity": 11625,
+      "prisoners": 10555,
+      "prisoners_per_100k": 193.7,
+      "occupancy_pct": 90.8
+    },
+    {
+      "year": 2020,
+      "official_capacity": 11625,
+      "prisoners": 10519,
+      "prisoners_per_100k": 192.7,
+      "occupancy_pct": 90.5
+    },
+    {
+      "year": 2021,
+      "official_capacity": 11621,
+      "prisoners": 10104,
+      "prisoners_per_100k": 185.1,
+      "occupancy_pct": 86.9
+    },
+    {
+      "year": 2022,
+      "official_capacity": 11653,
+      "prisoners": 9839,
+      "prisoners_per_100k": 181,
+      "occupancy_pct": 84.4
+    },
+    {
+      "year": 2023,
+      "official_capacity": 11558,
+      "prisoners": 9724,
+      "prisoners_per_100k": 179.1,
+      "occupancy_pct": 84.1
+    },
+    {
+      "year": 2024,
+      "official_capacity": 11537,
+      "prisoners": 8169,
+      "prisoners_per_100k": 150.6,
+      "occupancy_pct": 70.8
+    }
+  ],
+  "meta": {
+    "title": "Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024) - Free Download",
+    "description": "Oficiálna kapacita väzníc, skutočný počet osôb vo väzení (väzba aj výkon trestu), počet väznených na 100 000 obyvateľov a obsadenosť väzníc (%) na Slovensku podľa rokov, podľa údajov Eurostatu. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024) | ListBase",
+    "seo_description": "Download Kapacita väzníc a počet osôb vo výkone väzby a trestu na Slovensku (2008 – 2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}
