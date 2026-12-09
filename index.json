@@ -1,12 +1,12 @@
 {
   "lang": "sk",
-  "generated": "2026-12-09T02:36:18.565Z",
-  "total_datasets": 557,
-  "total_records": 288805,
+  "generated": "2026-12-09T02:36:29.108Z",
+  "total_datasets": 558,
+  "total_records": 288818,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -304,6 +304,45 @@
         "xlsx": {
           "name": "sk-urodnost-plodin-2005_SK.xlsx",
           "size": 6889
+        }
+      }
+    },
+    {
+      "id": "sk-urody-ovocia-zeleniny-a-hrozna-podla-rokov",
+      "name": "Úroda ovocia, zeleniny, hrozna a zemiakov na Slovensku podľa rokov (2013 – 2025)",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "apples_t",
+        "pears_t",
+        "peaches_t",
+        "apricots_t",
+        "cherries_t",
+        "plums_t",
+        "walnuts_t",
+        "grapes_t",
+        "potatoes_t",
+        "tomatoes_t",
+        "cabbages_t",
+        "carrots_t",
+        "onions_t",
+        "garlic_t",
+        "peppers_t",
+        "cucumbers_t",
+        "watermelons_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 9611,
+      "files": {
+        "csv": {
+          "name": "sk-urody-ovocia-zeleniny-a-hrozna-podla-rokov_SK.csv",
+          "size": 1866
+        },
+        "xlsx": {
+          "name": "sk-urody-ovocia-zeleniny-a-hrozna-podla-rokov_SK.xlsx",
+          "size": 8177
         }
       }
     },
