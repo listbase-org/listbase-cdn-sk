@@ -1,0 +1,141 @@
+{
+  "id": "sk-festival-pohoda-headlineri-podla-rokov",
+  "name": "Festival Pohoda — hlavní účinkujúci (headlineri) podľa rokov (2005 – 2026)",
+  "title": "Festival Pohoda — hlavní účinkujúci (headlineri) podľa rokov (2005 – 2026)",
+  "description": "Hlavní účinkujúci (headlineri) najväčšieho slovenského hudobného festivalu Pohoda v Trenčíne (od 2017 na letisku v Trenčíne) podľa ročníkov, s počtom uvedených interpretov.",
+  "category": "music",
+  "source": "https://sk.wikipedia.org/wiki/Pohoda_(festival)",
+  "source_url": "https://sk.wikipedia.org/wiki/Pohoda_(festival)",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "headlineri",
+      "label": "Headlineri",
+      "type": "string"
+    },
+    {
+      "key": "pocet_uvedenych_ucinkujucich",
+      "label": "Pocet Uvedenych Ucinkujucich",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2005,
+      "headlineri": "The Prodigy, Garbage, Asian Dub Foundation, Little Louie Vega & Elements of Life, Miroslav Žbirka",
+      "pocet_uvedenych_ucinkujucich": 5
+    },
+    {
+      "rok": 2006,
+      "headlineri": "The Pixies, Afu-Ra, Stereo MC's, The Frames, Zero 7, Dizzee Rascal",
+      "pocet_uvedenych_ucinkujucich": 6
+    },
+    {
+      "rok": 2007,
+      "headlineri": "The Hives, Basement Jaxx, AIR, Mando Diao, Wu-Tang Clan, Dj Shadow, Dave Clarke",
+      "pocet_uvedenych_ucinkujucich": 7
+    },
+    {
+      "rok": 2008,
+      "headlineri": "Fatboy Slim, The Streets, Editors, The Wombats, The Subways, Audio Bullys, Pendulum",
+      "pocet_uvedenych_ucinkujucich": 7
+    },
+    {
+      "rok": 2009,
+      "headlineri": "Patti Smith, Pendulum, Klaxons, The Ting Tings, Travis, High Contrast, Razorlight, Basement Jaxx, Max Romeo, Kraak & Smaak",
+      "pocet_uvedenych_ucinkujucich": 10
+    },
+    {
+      "rok": 2010,
+      "headlineri": "The Stranglers, Scissor Sisters, The XX, Crystal Castles, Klaxons, Skream, Leftfield, José González, Zinc, Ian Brown, Juliette Lewis",
+      "pocet_uvedenych_ucinkujucich": 11
+    },
+    {
+      "rok": 2011,
+      "headlineri": "Madness, Portishead, Pulp, M.I.A., Public Image Ltd., Moby, Santigold, Magnetic Man, Lamb, Rusko, Dirtyphonics, Deus, Junip, Imogen Heap, Peter, Björn and John",
+      "pocet_uvedenych_ucinkujucich": 16
+    },
+    {
+      "rok": 2012,
+      "headlineri": "Two Door Cinema Club, Chase & Status, Public Enemy, Aloe Blacc, The Kooks, Elbow, Lou Reed, Kasabian, Orbital, The Horrors, SebastiAn, White Lies, Emiliana Torrini",
+      "pocet_uvedenych_ucinkujucich": 13
+    },
+    {
+      "rok": 2013,
+      "headlineri": "Atoms for Peace, Nick Cave & the Bad Seeds, The Smashing Pumpkins, Major Lazer, Bloc Party, Justice, Kaiser Chiefs, SBTRKT, Kate Nash, Amon Tobin - Two fingers, Diplo",
+      "pocet_uvedenych_ucinkujucich": 11
+    },
+    {
+      "rok": 2014,
+      "headlineri": "Kraftwerk, Suede, Disclosure, Tame Impala, Travis, Azealia Banks, Moderat, Tricky, Mogwai, The Afghan Whigs, Modeselektor, A Tribe Called Red",
+      "pocet_uvedenych_ucinkujucich": 12
+    },
+    {
+      "rok": 2015,
+      "headlineri": "Björk, Manu Chao, Die Antwoord, Franz Ferdinand & Sparks, RL Grime, Hybrid Minds, A-Trak, Young Fathers, Koven, Roni Size Reprasent, CocoRosie, Of Montreal, Kate Tempest, Eagles of Death Metal",
+      "pocet_uvedenych_ucinkujucich": 14
+    },
+    {
+      "rok": 2016,
+      "headlineri": "The Prodigy, Parov Stelar, James Blake, ODESZA, PJ Harvey, Flying Lotus, Sigur Rós, The Vaccines, SPOR, Nina Kraviz, Sevdaliza, HO9909, Dub Pistols",
+      "pocet_uvedenych_ucinkujucich": 13
+    },
+    {
+      "rok": 2017,
+      "headlineri": "M.I.A., Alt-J, Solange, Ylvis, Birdy, Tommy Ca$h, Princess Nokia, The Jesus & Mary Chain, London Elektricity Big Band, Jake Bugg, Boys Noize, Austra, Slowdive, Slaves, Mykki Blanco",
+      "pocet_uvedenych_ucinkujucich": 15
+    },
+    {
+      "rok": 2018,
+      "headlineri": "The Chemical Brothers, Ziggy Marley, LP, Glass Animals, St. Vincent, AURORA, Jamie Cullum, Jessie Ware, Danny Brown, SOPHIE, Blossoms, Little Dragon, KillASon, Knower",
+      "pocet_uvedenych_ucinkujucich": 14
+    },
+    {
+      "rok": 2019,
+      "headlineri": "Liam Gallagher, The 1975, Lykke Li, Skepta, Little Big, The Roots, Mura Masa, Death Grips, TOKiMONSTA, IC3PEAK, Dimension, Charlotte Gainsbourg, Jeff Mills, Noga Erez, John B",
+      "pocet_uvedenych_ucinkujucich": 15
+    },
+    {
+      "rok": 2022,
+      "headlineri": "Nick Cave & the Bad Seeds, The Libertines, Flume, Sigrid, slowthai, ZHU, Wolf Alice, Go_A, Molchat Doma, Noga Erez, Yves Tumor, Metronomy, Brutalismus 3000, Tornádo Lue, Black Pumas",
+      "pocet_uvedenych_ucinkujucich": 15
+    },
+    {
+      "rok": 2023,
+      "headlineri": "Suzanne Vega, Central Cee, Jamie xx, Caroline Polachek, Wet Leg, Arca, Ben Howard, SOFI TUKKER, Shygirl, Sleaford Mods, Amelie Lens, Perfume Genius, HAZEY, FJAAK, Mandidextrous",
+      "pocet_uvedenych_ucinkujucich": 15
+    },
+    {
+      "rok": 2024,
+      "headlineri": "Pendulum, Jockstrap, Morcheeba, Peggy Gou, Skepta, James Blake",
+      "pocet_uvedenych_ucinkujucich": 6
+    },
+    {
+      "rok": 2025,
+      "headlineri": "Iggy Pop, Damon Albarn, Queens of the Stone Age, Fontaines D.C., Ashnikko, FERG, Morcheeba, JPEGMafia, Marc Rebillet, Magdalena Bay, Jana Kirschner, Luude, The Kills, Kamasi Washington",
+      "pocet_uvedenych_ucinkujucich": 14
+    },
+    {
+      "rok": 2026,
+      "headlineri": "The Cure, Gorillaz, The Prodigy, Lykke Li, Denzel Curry, IDLES, Apashe & Brass Orchestra, Emilíana Torrini, Aldous Harding, Baxter Dury, Dušan Vlk, Para, Slobodná Európa, Hex, Gleb",
+      "pocet_uvedenych_ucinkujucich": 15
+    }
+  ],
+  "meta": {
+    "title": "Festival Pohoda — hlavní účinkujúci (headlineri) podľa rokov (2005 – 2026) - Free Download",
+    "description": "Hlavní účinkujúci (headlineri) najväčšieho slovenského hudobného festivalu Pohoda v Trenčíne (od 2017 na letisku v Trenčíne) podľa ročníkov, s počtom uvedených interpretov. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Festival Pohoda — hlavní účinkujúci (headlineri) podľa rokov (2005 – 2026) | ListBase",
+    "seo_description": "Download Festival Pohoda — hlavní účinkujúci (headlineri) podľa rokov (2005 – 2026) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Pohoda_(festival)"
+    ]
+  }
+}
