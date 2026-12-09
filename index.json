@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-09T02:36:06.821Z",
-  "total_datasets": 556,
-  "total_records": 288789,
+  "generated": "2026-12-09T02:36:18.565Z",
+  "total_datasets": 557,
+  "total_records": 288805,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15509,6 +15509,31 @@
         "xlsx": {
           "name": "sk-parky-a-zahrady-bratislava_SK.xlsx",
           "size": 8926
+        }
+      }
+    },
+    {
+      "id": "sk-pocet-cestujucich-letiska-bratislava-kosice-podla-rokov",
+      "name": "Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025)",
+      "category": "tourism",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "bratislava",
+        "kosice",
+        "total_two_airports"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+      "updated": "2026-12",
+      "size": 4146,
+      "files": {
+        "csv": {
+          "name": "sk-pocet-cestujucich-letiska-bratislava-kosice-podla-rokov_SK.csv",
+          "size": 623
+        },
+        "xlsx": {
+          "name": "sk-pocet-cestujucich-letiska-bratislava-kosice-podla-rokov_SK.xlsx",
+          "size": 7232
         }
       }
     },

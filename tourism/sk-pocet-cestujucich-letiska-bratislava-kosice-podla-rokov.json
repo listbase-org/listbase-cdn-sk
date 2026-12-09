@@ -1,0 +1,142 @@
+{
+  "id": "sk-pocet-cestujucich-letiska-bratislava-kosice-podla-rokov",
+  "name": "Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025)",
+  "title": "Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025)",
+  "description": "Počet prepravených (vybavených) cestujúcich na dvoch najväčších letiskách Slovenska — Letisko M. R. Štefánika Bratislava a Letisko Košice — podľa rokov, a súčet za obe letiská, podľa údajov Eurostatu (štatistika leteckej dopravy, avia_paoa).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "bratislava",
+      "label": "Bratislava",
+      "type": "number"
+    },
+    {
+      "key": "kosice",
+      "label": "Kosice",
+      "type": "number"
+    },
+    {
+      "key": "total_two_airports",
+      "label": "Total Two Airports",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2010,
+      "bratislava": 1657982,
+      "kosice": 263735,
+      "total_two_airports": 1921717
+    },
+    {
+      "year": 2011,
+      "bratislava": 1577268,
+      "kosice": 263502,
+      "total_two_airports": 1840770
+    },
+    {
+      "year": 2012,
+      "bratislava": 1357724,
+      "kosice": 234133,
+      "total_two_airports": 1591857
+    },
+    {
+      "year": 2013,
+      "bratislava": 1339777,
+      "kosice": 235596,
+      "total_two_airports": 1575373
+    },
+    {
+      "year": 2014,
+      "bratislava": 1335943,
+      "kosice": 355343,
+      "total_two_airports": 1691286
+    },
+    {
+      "year": 2015,
+      "bratislava": 1555558,
+      "kosice": 408431,
+      "total_two_airports": 1963989
+    },
+    {
+      "year": 2016,
+      "bratislava": 1745967,
+      "kosice": 435231,
+      "total_two_airports": 2181198
+    },
+    {
+      "year": 2017,
+      "bratislava": 1928846,
+      "kosice": 495194,
+      "total_two_airports": 2424040
+    },
+    {
+      "year": 2018,
+      "bratislava": 2273358,
+      "kosice": 540037,
+      "total_two_airports": 2813395
+    },
+    {
+      "year": 2019,
+      "bratislava": 2284735,
+      "kosice": 555826,
+      "total_two_airports": 2840561
+    },
+    {
+      "year": 2020,
+      "bratislava": 404068,
+      "kosice": 96596,
+      "total_two_airports": 500664
+    },
+    {
+      "year": 2021,
+      "bratislava": 475977,
+      "kosice": 166850,
+      "total_two_airports": 642827
+    },
+    {
+      "year": 2022,
+      "bratislava": 1403032,
+      "kosice": 540092,
+      "total_two_airports": 1943124
+    },
+    {
+      "year": 2023,
+      "bratislava": 1811002,
+      "kosice": 622167,
+      "total_two_airports": 2433169
+    },
+    {
+      "year": 2024,
+      "bratislava": 1943826,
+      "kosice": 736556,
+      "total_two_airports": 2680382
+    },
+    {
+      "year": 2025,
+      "bratislava": 2433696,
+      "kosice": 825411,
+      "total_two_airports": 3259107
+    }
+  ],
+  "meta": {
+    "title": "Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025) - Free Download",
+    "description": "Počet prepravených (vybavených) cestujúcich na dvoch najväčších letiskách Slovenska — Letisko M. R. Štefánika Bratislava a Letisko Košice — podľa rokov, a súčet za obe letiská, podľa údajov Eurostatu (štatistika leteckej dopravy, avia_paoa). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025) | ListBase",
+    "seo_description": "Download Počet cestujúcich na letiskách Bratislava a Košice podľa rokov (2010 – 2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table"
+    ]
+  }
+}
