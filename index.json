@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-10T02:18:35.125Z",
-  "total_datasets": 559,
-  "total_records": 288840,
+  "generated": "2026-12-10T02:18:46.308Z",
+  "total_datasets": 560,
+  "total_records": 288852,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1866,6 +1866,41 @@
         "xlsx": {
           "name": "sk-studenti-vysokych-skol-podla-odborov_SK.xlsx",
           "size": 8018
+        }
+      }
+    },
+    {
+      "id": "sk-ucitelia-a-ziaci-podla-stupna-vzdelavania-podla-rokov",
+      "name": "Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "rok",
+        "ucitelia_materske_skoly",
+        "ucitelia_primarne_vzdelavanie",
+        "ucitelia_nizsie_sekundarne",
+        "ucitelia_vyssie_sekundarne",
+        "vysokoskolski_ucitelia",
+        "deti_materske_skoly",
+        "ziaci_primarne_vzdelavanie",
+        "ziaci_nizsie_sekundarne",
+        "ziaci_vyssie_sekundarne",
+        "spolu_vsetky_stupne",
+        "ziaci_na_ucitela_primarne",
+        "ziaci_na_ucitela_nizsie_sekundarne",
+        "ziaci_na_ucitela_vyssie_sekundarne"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+      "updated": "2026-12",
+      "size": 10721,
+      "files": {
+        "csv": {
+          "name": "sk-ucitelia-a-ziaci-podla-stupna-vzdelavania-podla-rokov_SK.csv",
+          "size": 1739
+        },
+        "xlsx": {
+          "name": "sk-ucitelia-a-ziaci-podla-stupna-vzdelavania-podla-rokov_SK.xlsx",
+          "size": 7990
         }
       }
     },

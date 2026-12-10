@@ -1,0 +1,288 @@
+{
+  "id": "sk-ucitelia-a-ziaci-podla-stupna-vzdelavania-podla-rokov",
+  "name": "Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024)",
+  "title": "Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024)",
+  "description": "Počet učiteľov (materské školy, primárne, nižšie a vyššie sekundárne vzdelávanie, vysokoškolskí učitelia), počet detí a žiakov podľa stupňov, celkový počet zapísaných na všetkých stupňoch a počet žiakov na jedného učiteľa na Slovensku podľa rokov 2013 – 2024. Stupne podľa klasifikácie ISCED 2011 (0, 1, 2, 3, 5 – 8). Údaje Eurostatu (UOE).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "ucitelia_materske_skoly",
+      "label": "Ucitelia Materske Skoly",
+      "type": "number"
+    },
+    {
+      "key": "ucitelia_primarne_vzdelavanie",
+      "label": "Ucitelia Primarne Vzdelavanie",
+      "type": "number"
+    },
+    {
+      "key": "ucitelia_nizsie_sekundarne",
+      "label": "Ucitelia Nizsie Sekundarne",
+      "type": "number"
+    },
+    {
+      "key": "ucitelia_vyssie_sekundarne",
+      "label": "Ucitelia Vyssie Sekundarne",
+      "type": "number"
+    },
+    {
+      "key": "vysokoskolski_ucitelia",
+      "label": "Vysokoskolski Ucitelia",
+      "type": "number"
+    },
+    {
+      "key": "deti_materske_skoly",
+      "label": "Deti Materske Skoly",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_primarne_vzdelavanie",
+      "label": "Ziaci Primarne Vzdelavanie",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_nizsie_sekundarne",
+      "label": "Ziaci Nizsie Sekundarne",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_vyssie_sekundarne",
+      "label": "Ziaci Vyssie Sekundarne",
+      "type": "number"
+    },
+    {
+      "key": "spolu_vsetky_stupne",
+      "label": "Spolu Vsetky Stupne",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_na_ucitela_primarne",
+      "label": "Ziaci Na Ucitela Primarne",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_na_ucitela_nizsie_sekundarne",
+      "label": "Ziaci Na Ucitela Nizsie Sekundarne",
+      "type": "number"
+    },
+    {
+      "key": "ziaci_na_ucitela_vyssie_sekundarne",
+      "label": "Ziaci Na Ucitela Vyssie Sekundarne",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2013,
+      "ucitelia_materske_skoly": 12250,
+      "ucitelia_primarne_vzdelavanie": 14050,
+      "ucitelia_nizsie_sekundarne": 23569,
+      "ucitelia_vyssie_sekundarne": 19313,
+      "vysokoskolski_ucitelia": 12832,
+      "deti_materske_skoly": 154680,
+      "ziaci_primarne_vzdelavanie": 211407,
+      "ziaci_nizsie_sekundarne": 259235,
+      "ziaci_vyssie_sekundarne": 222339,
+      "spolu_vsetky_stupne": 1075588,
+      "ziaci_na_ucitela_primarne": 16.9,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.5,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.6
+    },
+    {
+      "rok": 2014,
+      "ucitelia_materske_skoly": 12590,
+      "ucitelia_primarne_vzdelavanie": 14030,
+      "ucitelia_nizsie_sekundarne": 23527,
+      "ucitelia_vyssie_sekundarne": 18312,
+      "vysokoskolski_ucitelia": 12798,
+      "deti_materske_skoly": 158195,
+      "ziaci_primarne_vzdelavanie": 213766,
+      "ziaci_nizsie_sekundarne": 257407,
+      "ziaci_vyssie_sekundarne": 207550,
+      "spolu_vsetky_stupne": 1051484,
+      "ziaci_na_ucitela_primarne": 17.2,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.5,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.5
+    },
+    {
+      "rok": 2015,
+      "ucitelia_materske_skoly": 13016,
+      "ucitelia_primarne_vzdelavanie": 14182,
+      "ucitelia_nizsie_sekundarne": 23105,
+      "ucitelia_vyssie_sekundarne": 17607,
+      "vysokoskolski_ucitelia": 12767,
+      "deti_materske_skoly": 161906,
+      "ziaci_primarne_vzdelavanie": 216266,
+      "ziaci_nizsie_sekundarne": 253671,
+      "ziaci_vyssie_sekundarne": 200361,
+      "spolu_vsetky_stupne": 1031920,
+      "ziaci_na_ucitela_primarne": 17.2,
+      "ziaci_na_ucitela_nizsie_sekundarne": 11.6,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.5
+    },
+    {
+      "rok": 2016,
+      "ucitelia_materske_skoly": 13410,
+      "ucitelia_primarne_vzdelavanie": 14447,
+      "ucitelia_nizsie_sekundarne": 23199,
+      "ucitelia_vyssie_sekundarne": 17204,
+      "vysokoskolski_ucitelia": 12425,
+      "deti_materske_skoly": 163740,
+      "ziaci_primarne_vzdelavanie": 219866,
+      "ziaci_nizsie_sekundarne": 251578,
+      "ziaci_vyssie_sekundarne": 195344,
+      "spolu_vsetky_stupne": 1012368,
+      "ziaci_na_ucitela_primarne": 17.1,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.3,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.5
+    },
+    {
+      "rok": 2017,
+      "ucitelia_materske_skoly": 13782,
+      "ucitelia_primarne_vzdelavanie": 14507,
+      "ucitelia_nizsie_sekundarne": 23129,
+      "ucitelia_vyssie_sekundarne": 16765,
+      "vysokoskolski_ucitelia": 12204,
+      "deti_materske_skoly": 165009,
+      "ziaci_primarne_vzdelavanie": 225427,
+      "ziaci_nizsie_sekundarne": 251777,
+      "ziaci_vyssie_sekundarne": 189842,
+      "spolu_vsetky_stupne": 1002202,
+      "ziaci_na_ucitela_primarne": 17.4,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.4,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.6
+    },
+    {
+      "rok": 2018,
+      "ucitelia_materske_skoly": 14144,
+      "ucitelia_primarne_vzdelavanie": 14624,
+      "ucitelia_nizsie_sekundarne": 23018,
+      "ucitelia_vyssie_sekundarne": 16575,
+      "vysokoskolski_ucitelia": 12101,
+      "deti_materske_skoly": 166312,
+      "ziaci_primarne_vzdelavanie": 229456,
+      "ziaci_nizsie_sekundarne": 254233,
+      "ziaci_vyssie_sekundarne": 187719,
+      "spolu_vsetky_stupne": 995866,
+      "ziaci_na_ucitela_primarne": 17.5,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.5,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.5
+    },
+    {
+      "rok": 2019,
+      "ucitelia_materske_skoly": 14568,
+      "ucitelia_primarne_vzdelavanie": 14949,
+      "ucitelia_nizsie_sekundarne": 23469,
+      "ucitelia_vyssie_sekundarne": 16464,
+      "vysokoskolski_ucitelia": 12004,
+      "deti_materske_skoly": 168491,
+      "ziaci_primarne_vzdelavanie": 231720,
+      "ziaci_nizsie_sekundarne": 257904,
+      "ziaci_vyssie_sekundarne": 182797,
+      "spolu_vsetky_stupne": 994976,
+      "ziaci_na_ucitela_primarne": 17.4,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.7,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.4
+    },
+    {
+      "rok": 2020,
+      "ucitelia_materske_skoly": 14987,
+      "ucitelia_primarne_vzdelavanie": 14949,
+      "ucitelia_nizsie_sekundarne": 23681,
+      "ucitelia_vyssie_sekundarne": 16244,
+      "vysokoskolski_ucitelia": 11794,
+      "deti_materske_skoly": 171994,
+      "ziaci_primarne_vzdelavanie": 232979,
+      "ziaci_nizsie_sekundarne": 262951,
+      "ziaci_vyssie_sekundarne": 179587,
+      "spolu_vsetky_stupne": 998773,
+      "ziaci_na_ucitela_primarne": 17.5,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.8,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.4
+    },
+    {
+      "rok": 2021,
+      "ucitelia_materske_skoly": 15181,
+      "ucitelia_primarne_vzdelavanie": 14857,
+      "ucitelia_nizsie_sekundarne": 23884,
+      "ucitelia_vyssie_sekundarne": 16331,
+      "vysokoskolski_ucitelia": 11852,
+      "deti_materske_skoly": 172615,
+      "ziaci_primarne_vzdelavanie": 232330,
+      "ziaci_nizsie_sekundarne": 268827,
+      "ziaci_vyssie_sekundarne": 181128,
+      "spolu_vsetky_stupne": 1008084,
+      "ziaci_na_ucitela_primarne": 17.3,
+      "ziaci_na_ucitela_nizsie_sekundarne": 12.9,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.3
+    },
+    {
+      "rok": 2022,
+      "ucitelia_materske_skoly": 16115,
+      "ucitelia_primarne_vzdelavanie": 18690,
+      "ucitelia_nizsie_sekundarne": 21031,
+      "ucitelia_vyssie_sekundarne": 16288,
+      "vysokoskolski_ucitelia": 11664,
+      "deti_materske_skoly": 179253,
+      "ziaci_primarne_vzdelavanie": 233372,
+      "ziaci_nizsie_sekundarne": 274179,
+      "ziaci_vyssie_sekundarne": 183147,
+      "spolu_vsetky_stupne": 1022692,
+      "ziaci_na_ucitela_primarne": 13.6,
+      "ziaci_na_ucitela_nizsie_sekundarne": 15.3,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.7
+    },
+    {
+      "rok": 2023,
+      "ucitelia_materske_skoly": 15425,
+      "ucitelia_primarne_vzdelavanie": 18420,
+      "ucitelia_nizsie_sekundarne": 20718,
+      "ucitelia_vyssie_sekundarne": 16357,
+      "vysokoskolski_ucitelia": 11828,
+      "deti_materske_skoly": 181769,
+      "ziaci_primarne_vzdelavanie": 242236,
+      "ziaci_nizsie_sekundarne": 281139,
+      "ziaci_vyssie_sekundarne": 184981,
+      "spolu_vsetky_stupne": 1041940,
+      "ziaci_na_ucitela_primarne": 14.3,
+      "ziaci_na_ucitela_nizsie_sekundarne": 16.1,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.5
+    },
+    {
+      "rok": 2024,
+      "ucitelia_materske_skoly": 15619,
+      "ucitelia_primarne_vzdelavanie": 18530,
+      "ucitelia_nizsie_sekundarne": 21336,
+      "ucitelia_vyssie_sekundarne": 16357,
+      "vysokoskolski_ucitelia": 11789,
+      "deti_materske_skoly": 181903,
+      "ziaci_primarne_vzdelavanie": 244806,
+      "ziaci_nizsie_sekundarne": 285747,
+      "ziaci_vyssie_sekundarne": 187569,
+      "spolu_vsetky_stupne": 1052961,
+      "ziaci_na_ucitela_primarne": 14.4,
+      "ziaci_na_ucitela_nizsie_sekundarne": 16,
+      "ziaci_na_ucitela_vyssie_sekundarne": 13.8
+    }
+  ],
+  "meta": {
+    "title": "Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024) - Free Download",
+    "description": "Počet učiteľov (materské školy, primárne, nižšie a vyššie sekundárne vzdelávanie, vysokoškolskí učitelia), počet detí a žiakov podľa stupňov, celkový počet zapísaných na všetkých stupňoch a počet žiakov na jedného učiteľa na Slovensku podľa rokov 2013 – 2024. Stupne podľa klasifikácie ISCED 2011 (0, 1, 2, 3, 5 – 8). Údaje Eurostatu (UOE). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024) | ListBase",
+    "seo_description": "Download Učitelia a žiaci na Slovensku podľa stupňa vzdelávania (2013 – 2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table"
+    ]
+  }
+}
