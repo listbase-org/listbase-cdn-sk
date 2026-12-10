@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-10T02:18:46.308Z",
-  "total_datasets": 560,
-  "total_records": 288852,
+  "generated": "2026-12-10T02:40:08.238Z",
+  "total_datasets": 561,
+  "total_records": 288867,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -1397,6 +1397,34 @@
         "xlsx": {
           "name": "sk-zahrady_SK.xlsx",
           "size": 23727
+        }
+      }
+    },
+    {
+      "id": "sk-zamestnanost-v-kulture-podla-pohlavia-podla-rokov",
+      "name": "Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025)",
+      "category": "culture",
+      "record_count": 15,
+      "columns": [
+        "rok",
+        "zamestnani_v_kulture_tis",
+        "muzi_tis",
+        "zeny_tis",
+        "podiel_na_zamestnanosti_pct",
+        "podiel_muzi_pct",
+        "podiel_zeny_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+      "updated": "2026-12",
+      "size": 5970,
+      "files": {
+        "csv": {
+          "name": "sk-zamestnanost-v-kulture-podla-pohlavia-podla-rokov_SK.csv",
+          "size": 803
+        },
+        "xlsx": {
+          "name": "sk-zamestnanost-v-kulture-podla-pohlavia-podla-rokov_SK.xlsx",
+          "size": 7333
         }
       }
     },

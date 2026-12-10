@@ -1,0 +1,196 @@
+{
+  "id": "sk-zamestnanost-v-kulture-podla-pohlavia-podla-rokov",
+  "name": "Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025)",
+  "title": "Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025)",
+  "description": "Počet zamestnaných osôb v kultúrnych povolaniach a kultúrnych činnostiach na Slovensku (tisíce) – spolu, muži a ženy – a ich podiel na celkovej zamestnanosti (%) podľa rokov. Údaje Eurostatu (cult_emp_sex) z výberového zisťovania pracovných síl; od roku 2021 je časový rad prerušený pre metodické zmeny.",
+  "category": "culture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "zamestnani_v_kulture_tis",
+      "label": "Zamestnani V Kulture Tis",
+      "type": "number"
+    },
+    {
+      "key": "muzi_tis",
+      "label": "Muzi Tis",
+      "type": "number"
+    },
+    {
+      "key": "zeny_tis",
+      "label": "Zeny Tis",
+      "type": "number"
+    },
+    {
+      "key": "podiel_na_zamestnanosti_pct",
+      "label": "Podiel Na Zamestnanosti Pct",
+      "type": "number"
+    },
+    {
+      "key": "podiel_muzi_pct",
+      "label": "Podiel Muzi Pct",
+      "type": "number"
+    },
+    {
+      "key": "podiel_zeny_pct",
+      "label": "Podiel Zeny Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2011,
+      "zamestnani_v_kulture_tis": 67.5,
+      "muzi_tis": 32.7,
+      "zeny_tis": 34.8,
+      "podiel_na_zamestnanosti_pct": 2.9,
+      "podiel_muzi_pct": 2.5,
+      "podiel_zeny_pct": 3.4
+    },
+    {
+      "rok": 2012,
+      "zamestnani_v_kulture_tis": 67.8,
+      "muzi_tis": 31.6,
+      "zeny_tis": 36.2,
+      "podiel_na_zamestnanosti_pct": 2.9,
+      "podiel_muzi_pct": 2.4,
+      "podiel_zeny_pct": 3.5
+    },
+    {
+      "rok": 2013,
+      "zamestnani_v_kulture_tis": 60.8,
+      "muzi_tis": 32.7,
+      "zeny_tis": 28.1,
+      "podiel_na_zamestnanosti_pct": 2.6,
+      "podiel_muzi_pct": 2.5,
+      "podiel_zeny_pct": 2.7
+    },
+    {
+      "rok": 2014,
+      "zamestnani_v_kulture_tis": 71.4,
+      "muzi_tis": 37.7,
+      "zeny_tis": 33.7,
+      "podiel_na_zamestnanosti_pct": 3,
+      "podiel_muzi_pct": 2.9,
+      "podiel_zeny_pct": 3.2
+    },
+    {
+      "rok": 2015,
+      "zamestnani_v_kulture_tis": 69.4,
+      "muzi_tis": 35.4,
+      "zeny_tis": 34,
+      "podiel_na_zamestnanosti_pct": 2.9,
+      "podiel_muzi_pct": 2.6,
+      "podiel_zeny_pct": 3.2
+    },
+    {
+      "rok": 2016,
+      "zamestnani_v_kulture_tis": 69.8,
+      "muzi_tis": 35.4,
+      "zeny_tis": 34.4,
+      "podiel_na_zamestnanosti_pct": 2.8,
+      "podiel_muzi_pct": 2.6,
+      "podiel_zeny_pct": 3.1
+    },
+    {
+      "rok": 2017,
+      "zamestnani_v_kulture_tis": 81.8,
+      "muzi_tis": 41.8,
+      "zeny_tis": 39.9,
+      "podiel_na_zamestnanosti_pct": 3.2,
+      "podiel_muzi_pct": 3,
+      "podiel_zeny_pct": 3.5
+    },
+    {
+      "rok": 2018,
+      "zamestnani_v_kulture_tis": 79.4,
+      "muzi_tis": 41.3,
+      "zeny_tis": 38.2,
+      "podiel_na_zamestnanosti_pct": 3.1,
+      "podiel_muzi_pct": 2.9,
+      "podiel_zeny_pct": 3.3
+    },
+    {
+      "rok": 2019,
+      "zamestnani_v_kulture_tis": 87.7,
+      "muzi_tis": 46.5,
+      "zeny_tis": 41.2,
+      "podiel_na_zamestnanosti_pct": 3.4,
+      "podiel_muzi_pct": 3.3,
+      "podiel_zeny_pct": 3.5
+    },
+    {
+      "rok": 2020,
+      "zamestnani_v_kulture_tis": 82.6,
+      "muzi_tis": 41.8,
+      "zeny_tis": 40.8,
+      "podiel_na_zamestnanosti_pct": 3.3,
+      "podiel_muzi_pct": 3,
+      "podiel_zeny_pct": 3.6
+    },
+    {
+      "rok": 2021,
+      "zamestnani_v_kulture_tis": 80.6,
+      "muzi_tis": 40.1,
+      "zeny_tis": 40.6,
+      "podiel_na_zamestnanosti_pct": 3.1,
+      "podiel_muzi_pct": 2.9,
+      "podiel_zeny_pct": 3.4
+    },
+    {
+      "rok": 2022,
+      "zamestnani_v_kulture_tis": 84.7,
+      "muzi_tis": 42.3,
+      "zeny_tis": 42.4,
+      "podiel_na_zamestnanosti_pct": 3.3,
+      "podiel_muzi_pct": 3.1,
+      "podiel_zeny_pct": 3.5
+    },
+    {
+      "rok": 2023,
+      "zamestnani_v_kulture_tis": 83.1,
+      "muzi_tis": 41.3,
+      "zeny_tis": 41.8,
+      "podiel_na_zamestnanosti_pct": 3.2,
+      "podiel_muzi_pct": 3,
+      "podiel_zeny_pct": 3.4
+    },
+    {
+      "rok": 2024,
+      "zamestnani_v_kulture_tis": 84.5,
+      "muzi_tis": 43.8,
+      "zeny_tis": 40.7,
+      "podiel_na_zamestnanosti_pct": 3.2,
+      "podiel_muzi_pct": 3.1,
+      "podiel_zeny_pct": 3.3
+    },
+    {
+      "rok": 2025,
+      "zamestnani_v_kulture_tis": 86.7,
+      "muzi_tis": 43.2,
+      "zeny_tis": 43.5,
+      "podiel_na_zamestnanosti_pct": 3.3,
+      "podiel_muzi_pct": 3.1,
+      "podiel_zeny_pct": 3.6
+    }
+  ],
+  "meta": {
+    "title": "Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025) - Free Download",
+    "description": "Počet zamestnaných osôb v kultúrnych povolaniach a kultúrnych činnostiach na Slovensku (tisíce) – spolu, muži a ženy – a ich podiel na celkovej zamestnanosti (%) podľa rokov. Údaje Eurostatu (cult_emp_sex) z výberového zisťovania pracovných síl; od roku 2021 je časový rad prerušený pre metodické zmeny. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025) | ListBase",
+    "seo_description": "Download Zamestnanosť v kultúre na Slovensku podľa pohlavia podľa rokov (2011 – 2025) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table"
+    ]
+  }
+}
