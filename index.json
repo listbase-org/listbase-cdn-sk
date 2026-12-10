@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-09T02:36:29.108Z",
-  "total_datasets": 558,
-  "total_records": 288818,
+  "generated": "2026-12-10T02:18:35.125Z",
+  "total_datasets": 559,
+  "total_records": 288840,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "units",
@@ -15813,6 +15813,31 @@
         "xlsx": {
           "name": "sk-bratislavsky-unlocode_SK.xlsx",
           "size": 10972
+        }
+      }
+    },
+    {
+      "id": "sk-cestujuci-v-zeleznicnej-doprave-podla-rokov",
+      "name": "Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025)",
+      "category": "transport",
+      "record_count": 22,
+      "columns": [
+        "rok",
+        "cestujuci_tisice",
+        "osobokilometre_mil",
+        "priemerna_vzdialenost_km"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+      "updated": "2026-12",
+      "size": 5224,
+      "files": {
+        "csv": {
+          "name": "sk-cestujuci-v-zeleznicnej-doprave-podla-rokov_SK.csv",
+          "size": 713
+        },
+        "xlsx": {
+          "name": "sk-cestujuci-v-zeleznicnej-doprave-podla-rokov_SK.xlsx",
+          "size": 7330
         }
       }
     },

@@ -1,0 +1,178 @@
+{
+  "id": "sk-cestujuci-v-zeleznicnej-doprave-podla-rokov",
+  "name": "Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025)",
+  "title": "Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025)",
+  "description": "Počet prepravených cestujúcich v železničnej doprave (tisíce), prepravný výkon v osobokilometroch (mil.) a priemerná prepravná vzdialenosť jedného cestujúceho (km, vypočítaná) na Slovensku podľa rokov. Údaje Eurostatu (rail_pa_total).",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "cestujuci_tisice",
+      "label": "Cestujuci Tisice",
+      "type": "number"
+    },
+    {
+      "key": "osobokilometre_mil",
+      "label": "Osobokilometre Mil",
+      "type": "number"
+    },
+    {
+      "key": "priemerna_vzdialenost_km",
+      "label": "Priemerna Vzdialenost Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2004,
+      "cestujuci_tisice": 50325,
+      "osobokilometre_mil": 2228,
+      "priemerna_vzdialenost_km": 44.3
+    },
+    {
+      "rok": 2005,
+      "cestujuci_tisice": 50458,
+      "osobokilometre_mil": 2182,
+      "priemerna_vzdialenost_km": 43.2
+    },
+    {
+      "rok": 2006,
+      "cestujuci_tisice": 48438,
+      "osobokilometre_mil": 2213,
+      "priemerna_vzdialenost_km": 45.7
+    },
+    {
+      "rok": 2007,
+      "cestujuci_tisice": 46984,
+      "osobokilometre_mil": 2165,
+      "priemerna_vzdialenost_km": 46.1
+    },
+    {
+      "rok": 2008,
+      "cestujuci_tisice": 48655,
+      "osobokilometre_mil": 2296,
+      "priemerna_vzdialenost_km": 47.2
+    },
+    {
+      "rok": 2009,
+      "cestujuci_tisice": 46597,
+      "osobokilometre_mil": 2264,
+      "priemerna_vzdialenost_km": 48.6
+    },
+    {
+      "rok": 2010,
+      "cestujuci_tisice": 46509,
+      "osobokilometre_mil": 2309,
+      "priemerna_vzdialenost_km": 49.6
+    },
+    {
+      "rok": 2011,
+      "cestujuci_tisice": 47453,
+      "osobokilometre_mil": 2431,
+      "priemerna_vzdialenost_km": 51.2
+    },
+    {
+      "rok": 2012,
+      "cestujuci_tisice": 44609,
+      "osobokilometre_mil": 2459,
+      "priemerna_vzdialenost_km": 55.1
+    },
+    {
+      "rok": 2013,
+      "cestujuci_tisice": 45946,
+      "osobokilometre_mil": 2485,
+      "priemerna_vzdialenost_km": 54.1
+    },
+    {
+      "rok": 2014,
+      "cestujuci_tisice": 49098,
+      "osobokilometre_mil": 2583,
+      "priemerna_vzdialenost_km": 52.6
+    },
+    {
+      "rok": 2015,
+      "cestujuci_tisice": 60292,
+      "osobokilometre_mil": 3411,
+      "priemerna_vzdialenost_km": 56.6
+    },
+    {
+      "rok": 2016,
+      "cestujuci_tisice": 69150,
+      "osobokilometre_mil": 3484,
+      "priemerna_vzdialenost_km": 50.4
+    },
+    {
+      "rok": 2017,
+      "cestujuci_tisice": 74916,
+      "osobokilometre_mil": 3754,
+      "priemerna_vzdialenost_km": 50.1
+    },
+    {
+      "rok": 2018,
+      "cestujuci_tisice": 77265,
+      "osobokilometre_mil": 3792,
+      "priemerna_vzdialenost_km": 49.1
+    },
+    {
+      "rok": 2019,
+      "cestujuci_tisice": 80671,
+      "osobokilometre_mil": 3957,
+      "priemerna_vzdialenost_km": 49.1
+    },
+    {
+      "rok": 2020,
+      "cestujuci_tisice": 49421,
+      "osobokilometre_mil": 2133,
+      "priemerna_vzdialenost_km": 43.2
+    },
+    {
+      "rok": 2021,
+      "cestujuci_tisice": 45858,
+      "osobokilometre_mil": 1969,
+      "priemerna_vzdialenost_km": 42.9
+    },
+    {
+      "rok": 2022,
+      "cestujuci_tisice": 66705,
+      "osobokilometre_mil": 3168,
+      "priemerna_vzdialenost_km": 47.5
+    },
+    {
+      "rok": 2023,
+      "cestujuci_tisice": 71689,
+      "osobokilometre_mil": 3543,
+      "priemerna_vzdialenost_km": 49.4
+    },
+    {
+      "rok": 2024,
+      "cestujuci_tisice": 72056,
+      "osobokilometre_mil": 3571,
+      "priemerna_vzdialenost_km": 49.6
+    },
+    {
+      "rok": 2025,
+      "cestujuci_tisice": 74238,
+      "osobokilometre_mil": 3599,
+      "priemerna_vzdialenost_km": 48.5
+    }
+  ],
+  "meta": {
+    "title": "Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025) - Free Download",
+    "description": "Počet prepravených cestujúcich v železničnej doprave (tisíce), prepravný výkon v osobokilometroch (mil.) a priemerná prepravná vzdialenosť jedného cestujúceho (km, vypočítaná) na Slovensku podľa rokov. Údaje Eurostatu (rail_pa_total). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025) | ListBase",
+    "seo_description": "Download Cestujúci v železničnej doprave na Slovensku podľa rokov (2004 – 2025) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table"
+    ]
+  }
+}
