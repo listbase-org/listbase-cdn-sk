@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-11T02:27:41.347Z",
-  "total_datasets": 563,
-  "total_records": 289026,
+  "generated": "2026-12-11T02:27:52.619Z",
+  "total_datasets": 564,
+  "total_records": 289096,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -6618,6 +6618,30 @@
         "xlsx": {
           "name": "sk-slovenski-hudobni-skladatelia_SK.xlsx",
           "size": 12014
+        }
+      }
+    },
+    {
+      "id": "sk-slovenski-textari-piesni",
+      "name": "Slovenskí textári piesní",
+      "category": "music",
+      "record_count": 70,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_textárov_piesní",
+      "updated": "2026-12",
+      "size": 8240,
+      "files": {
+        "csv": {
+          "name": "sk-slovenski-textari-piesni_SK.csv",
+          "size": 2056
+        },
+        "xlsx": {
+          "name": "sk-slovenski-textari-piesni_SK.xlsx",
+          "size": 8689
         }
       }
     },

@@ -1,0 +1,391 @@
+{
+  "id": "sk-slovenski-textari-piesni",
+  "name": "Slovenskí textári piesní",
+  "title": "Slovenskí textári piesní",
+  "description": "Zoznam slovenských textárov piesní (autorov piesňových textov populárnej a ľudovej hudby) s rokom narodenia a prípadne úmrtia. Podľa slovenskej Wikipédie.",
+  "category": "music",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_textárov_piesní",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_textárov_piesní",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Štefan Anderko",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Pavol Braxatoris",
+      "birth_year": 1909,
+      "death_year": 1980
+    },
+    {
+      "name": "Vlasta Brezovská",
+      "birth_year": 1943,
+      "death_year": ""
+    },
+    {
+      "name": "Marián Brezáni",
+      "birth_year": 1966,
+      "death_year": 2026
+    },
+    {
+      "name": "Peter Brhlovič",
+      "birth_year": 1948,
+      "death_year": 2024
+    },
+    {
+      "name": "Pavol Čády",
+      "birth_year": 1911,
+      "death_year": 1978
+    },
+    {
+      "name": "Richard Čanaky",
+      "birth_year": 1973,
+      "death_year": ""
+    },
+    {
+      "name": "Ján Čižmár",
+      "birth_year": 1946,
+      "death_year": ""
+    },
+    {
+      "name": "Alojz Čobej",
+      "birth_year": 1935,
+      "death_year": 2020
+    },
+    {
+      "name": "Vlasta Dočkalová",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Boris Droppa",
+      "birth_year": 1934,
+      "death_year": 2004
+    },
+    {
+      "name": "Jarko Elen",
+      "birth_year": 1895,
+      "death_year": 1978
+    },
+    {
+      "name": "Boris Filan",
+      "birth_year": 1949,
+      "death_year": ""
+    },
+    {
+      "name": "Gabriel Glovacký",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Tibor Grünner",
+      "birth_year": 1927,
+      "death_year": 2016
+    },
+    {
+      "name": "Peter Guldan",
+      "birth_year": 1946,
+      "death_year": 2022
+    },
+    {
+      "name": "Daniel Hevier",
+      "birth_year": 1955,
+      "death_year": ""
+    },
+    {
+      "name": "Štefan Hoza",
+      "birth_year": 1906,
+      "death_year": 1982
+    },
+    {
+      "name": "Róbert Hrebenár",
+      "birth_year": 1919,
+      "death_year": 1999
+    },
+    {
+      "name": "Katarína Hudecová",
+      "birth_year": 1928,
+      "death_year": 2017
+    },
+    {
+      "name": "Gustáv Hupka",
+      "birth_year": 1925,
+      "death_year": 2012
+    },
+    {
+      "name": "Vít Ilek",
+      "birth_year": 1925,
+      "death_year": 2009
+    },
+    {
+      "name": "Anna Ivanová",
+      "birth_year": 1899,
+      "death_year": 1961
+    },
+    {
+      "name": "Tomáš Janovic",
+      "birth_year": 1937,
+      "death_year": ""
+    },
+    {
+      "name": "Miro Jurika",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Pavol Jursa",
+      "birth_year": 1954,
+      "death_year": ""
+    },
+    {
+      "name": "Alexander Karšay",
+      "birth_year": 1921,
+      "death_year": 1992
+    },
+    {
+      "name": "Otto Kaušitz",
+      "birth_year": 1909,
+      "death_year": 1982
+    },
+    {
+      "name": "Ervín Kliment",
+      "birth_year": 1939,
+      "death_year": ""
+    },
+    {
+      "name": "Mária Kodayová",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Vlado Krausz",
+      "birth_year": 1969,
+      "death_year": ""
+    },
+    {
+      "name": "Ľubomír Kupčok",
+      "birth_year": 1906,
+      "death_year": 1964
+    },
+    {
+      "name": "Emil Labaj",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Milan Lasica",
+      "birth_year": 1940,
+      "death_year": 2021
+    },
+    {
+      "name": "Miloš Lánik",
+      "birth_year": 1931,
+      "death_year": 1986
+    },
+    {
+      "name": "Zoro Laurinc",
+      "birth_year": 1949,
+      "death_year": ""
+    },
+    {
+      "name": "Iľja Jozef Marko",
+      "birth_year": 1907,
+      "death_year": 1980
+    },
+    {
+      "name": "Daniel Mikletič",
+      "birth_year": 1959,
+      "death_year": ""
+    },
+    {
+      "name": "Jozef Makar",
+      "birth_year": 1993,
+      "death_year": ""
+    },
+    {
+      "name": "Viera Palátová",
+      "birth_year": 1925,
+      "death_year": ""
+    },
+    {
+      "name": "Rastislav Padyšák",
+      "birth_year": 1974,
+      "death_year": ""
+    },
+    {
+      "name": "Kamil Peteraj",
+      "birth_year": 1945,
+      "death_year": ""
+    },
+    {
+      "name": "Alexander Petík",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Peter Petiška",
+      "birth_year": 1937,
+      "death_year": 2012
+    },
+    {
+      "name": "Mária Podhradská",
+      "birth_year": 1975,
+      "death_year": ""
+    },
+    {
+      "name": "Vladimír Puchala",
+      "birth_year": 1967,
+      "death_year": ""
+    },
+    {
+      "name": "Martin Sarvaš",
+      "birth_year": 1961,
+      "death_year": ""
+    },
+    {
+      "name": "Vojtech Scherhaufer",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Rudolf Skukálek",
+      "birth_year": 1931,
+      "death_year": 2008
+    },
+    {
+      "name": "Milan Slobodník",
+      "birth_year": 1932,
+      "death_year": 1970
+    },
+    {
+      "name": "Roman Spišiak",
+      "birth_year": 2016,
+      "death_year": 2016
+    },
+    {
+      "name": "Ivan Stanislav",
+      "birth_year": 1939,
+      "death_year": 2003
+    },
+    {
+      "name": "Peter Stašák",
+      "birth_year": 1950,
+      "death_year": ""
+    },
+    {
+      "name": "Juraj Soviar",
+      "birth_year": 1973,
+      "death_year": ""
+    },
+    {
+      "name": "Štefan Suchovský",
+      "birth_year": "",
+      "death_year": ""
+    },
+    {
+      "name": "Miroslav Šášky",
+      "birth_year": 1959,
+      "death_year": 2007
+    },
+    {
+      "name": "Albín Škoviera",
+      "birth_year": 1949,
+      "death_year": ""
+    },
+    {
+      "name": "Ľudovít Štassel",
+      "birth_year": 1923,
+      "death_year": 2002
+    },
+    {
+      "name": "Jozef Augustin Štefánik",
+      "birth_year": 1949,
+      "death_year": 2001
+    },
+    {
+      "name": "Stanislav Štepka",
+      "birth_year": 1944,
+      "death_year": ""
+    },
+    {
+      "name": "Ján Štrasser",
+      "birth_year": 1946,
+      "death_year": ""
+    },
+    {
+      "name": "Ivan Štrpka",
+      "birth_year": 1944,
+      "death_year": ""
+    },
+    {
+      "name": "Ján Turan",
+      "birth_year": 1932,
+      "death_year": 2021
+    },
+    {
+      "name": "Peter Uličný",
+      "birth_year": 1961,
+      "death_year": ""
+    },
+    {
+      "name": "Jozef Urban",
+      "birth_year": 1964,
+      "death_year": 1999
+    },
+    {
+      "name": "Dežo Ursíny",
+      "birth_year": 1947,
+      "death_year": 1995
+    },
+    {
+      "name": "Ivan Úradníček",
+      "birth_year": 1937,
+      "death_year": 1973
+    },
+    {
+      "name": "Karol Valečka",
+      "birth_year": 1918,
+      "death_year": 1970
+    },
+    {
+      "name": "Ľuboš Zeman",
+      "birth_year": 1949,
+      "death_year": ""
+    },
+    {
+      "name": "Juraj Žák",
+      "birth_year": 1966,
+      "death_year": ""
+    }
+  ],
+  "meta": {
+    "title": "Slovenskí textári piesní - Free Download",
+    "description": "Zoznam slovenských textárov piesní (autorov piesňových textov populárnej a ľudovej hudby) s rokom narodenia a prípadne úmrtia. Podľa slovenskej Wikipédie. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenskí textári piesní | ListBase",
+    "seo_description": "Download Slovenskí textári piesní — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_slovenských_textárov_piesní"
+    ]
+  }
+}
