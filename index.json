@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-10T02:40:08.238Z",
-  "total_datasets": 561,
-  "total_records": 288867,
+  "generated": "2026-12-11T02:27:30.151Z",
+  "total_datasets": 562,
+  "total_records": 288915,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -15302,6 +15302,31 @@
         "xlsx": {
           "name": "sk-dni-stvrtroky-ery_SK.xlsx",
           "size": 7607
+        }
+      }
+    },
+    {
+      "id": "sk-letny-cas-datumy-prechodu-podla-rokov",
+      "name": "Letný čas na Slovensku – dátumy prechodu podľa rokov (1979 – 2026)",
+      "category": "time",
+      "record_count": 48,
+      "columns": [
+        "year",
+        "start_date",
+        "end_date",
+        "summer_time_days"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/europe",
+      "updated": "2026-12",
+      "size": 8510,
+      "files": {
+        "csv": {
+          "name": "sk-letny-cas-datumy-prechodu-podla-rokov_SK.csv",
+          "size": 1924
+        },
+        "xlsx": {
+          "name": "sk-letny-cas-datumy-prechodu-podla-rokov_SK.xlsx",
+          "size": 8116
         }
       }
     },
