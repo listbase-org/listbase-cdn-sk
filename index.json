@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-11T02:27:30.151Z",
-  "total_datasets": 562,
-  "total_records": 288915,
+  "generated": "2026-12-11T02:27:41.347Z",
+  "total_datasets": 563,
+  "total_records": 289026,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -2476,6 +2476,29 @@
         "xlsx": {
           "name": "sk-slovenske-filmy-2010-2019-navstevnost_SK.xlsx",
           "size": 21739
+        }
+      }
+    },
+    {
+      "id": "sk-slovenske-televizne-serialy",
+      "name": "Slovenské televízne seriály – abecedný zoznam",
+      "category": "entertainment",
+      "record_count": 111,
+      "columns": [
+        "title",
+        "initial"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_televíznych_seriálov",
+      "updated": "2026-12",
+      "size": 8843,
+      "files": {
+        "csv": {
+          "name": "sk-slovenske-televizne-serialy_SK.csv",
+          "size": 2200
+        },
+        "xlsx": {
+          "name": "sk-slovenske-televizne-serialy_SK.xlsx",
+          "size": 9054
         }
       }
     },
