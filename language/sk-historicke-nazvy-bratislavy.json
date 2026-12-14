@@ -1,0 +1,144 @@
+{
+  "id": "sk-historicke-nazvy-bratislavy",
+  "name": "Historické názvy Bratislavy",
+  "title": "Historické názvy Bratislavy",
+  "description": "Chronologický prehľad historických názvov Bratislavy (napr. Brezalauspurc, Istropolis, Posonium, Prešporok, Pressburg, Pozsony) s obdobím doloženia a poznámkami k ich pôvodu. Údaje zo slovenskej Wikipédie.",
+  "category": "language",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_historických_názvov_Bratislavy",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_historických_názvov_Bratislavy",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "names",
+      "label": "Names",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "period": "805 / 807 (približne)",
+      "names": "Uratislaburgium / Wratisslaburgium, Pisonium (po latinsky) (podľa Aventina dalo roku 805/807 moravské knieža menom Uratislaus (čiže Vratislav) postaviť na mieste zničenej rímskej hraničnej pevnosti Pisonium mesto, ktoré nieslo meno po svojom zakladateľovi, čiže Uratislaburgium)"
+    },
+    {
+      "period": "okolo 850",
+      "names": "Istropolis (z gréčtiny, názov pochádza z čias christianizácie a používal ho neskôr Matej Korvín)"
+    },
+    {
+      "period": "9. storočie",
+      "names": "*Braslavъ (rekonštruovaná stredoveká slovanská forma podľa slovanského kniežaťa Braslava; pozri rok 907)"
+    },
+    {
+      "period": "1. polovica 10. storočia (?)",
+      "names": "*Božänjь (rekonštruovaná stredoveká slovanská forma podľa slovanského kniežaťa Božana; pozri 1001, 1107 atď.)"
+    },
+    {
+      "period": "907 (pozri aj podrobne v článku bitka pri Bratislave)",
+      "names": "Brezalauspurc (prvý doložený súdobý názov; v Salzburských análoch (Annales Juvavenses maximi); podľa starších prameňov vznikol názov podľa Braslava (pozri vyššie), podľa novších prameňov však má názov pôvod od Preslava/ Predslava, zrejme tretieho syna Svätoplukovho (pozri pod 1001); v tejto súvislosti si treba uvedomiť, že sa v rakúskych a bavorských menách písmená P a B často zamieňali), Braslavespurch (podľa Aventina podľa Annales Juvavenses), Pressalauspurch"
+    },
+    {
+      "period": "po 1001",
+      "names": "Preslav(v)a Civitas (po latinsky Hrad Preslava/Bratislava) (tento názov bol donedávna chybne uvádzaný ako „Breslava Civitas“, na nedávno nájdených minciach však jasne vidieť formu Preslavva Civitas)"
+    },
+    {
+      "period": "1001, 1052, 1142, 1172, 1194",
+      "names": "Poson (tento názov je zrejme odvodený od slovanského kniežaťa Božana (pozri vyššie), názov sa používal tiež v 13. a 14. storočí)"
+    },
+    {
+      "period": "1042",
+      "names": "Brezesburg (alebo Prezesburg), Brecisburg"
+    },
+    {
+      "period": "1045",
+      "names": "Bosenburg"
+    },
+    {
+      "period": "1048",
+      "names": "Brecesburg"
+    },
+    {
+      "period": "1052",
+      "names": "Brezisburg, Brezzizburch, Breisburg, Bresburc, Preslawaspurch"
+    },
+    {
+      "period": "1098",
+      "names": "Prespurch, Brespurg"
+    },
+    {
+      "period": "1107, 1109, 1146",
+      "names": "Bosan"
+    },
+    {
+      "period": "1108",
+      "names": "Preburch, Bosania, Prespurch, Bresburch, Bresburg, Prespuerch, Brespurg, Posonia, Possen (český prameň), Bossen (rukopis zo Štokholmu)"
+    },
+    {
+      "period": "1109",
+      "names": "Presburch"
+    },
+    {
+      "period": "1143",
+      "names": "Bosonium"
+    },
+    {
+      "period": "1147",
+      "names": "Prespurch"
+    },
+    {
+      "period": "1151 a 1163 / 4",
+      "names": "Posonium (po latinsky, pôvod ako vyššie uvedený názov Poson)"
+    },
+    {
+      "period": "1189",
+      "names": "Bosonium, Brezburc, Bosonium quod Prespurc teutonice nuncupatur, Brisburc, Posonium"
+    },
+    {
+      "period": "1197",
+      "names": "Posony (maďarská forma)"
+    },
+    {
+      "period": "12. storočie",
+      "names": "Bassan (alebo Massan) (arabský text)"
+    },
+    {
+      "period": "1217",
+      "names": "Posonia"
+    },
+    {
+      "period": "neskôr",
+      "names": "po nemecky: Preßburg (16. storočie)/ Presburg (16. storočie) / Pressburg (1786), Presburh (1773), v 20. storočí Preßburg, podľa nového nemeckého pravopisu od roku 1998 Pressburg po grécky: Istropolis (1465, znamená \"Mesto na Dunaji\") po latinsky: Posonium (pozri rok 1151); v Aventinových Análoch Bavorov zo zač. 16. stor. (porov. vyššie rok 805) sú k udalostiam zač. 9. stor. uvedené rovnocenné tvary Pisonium a Vratissolaoburgium (podľa iného vydania Pisonium a Vratislaburgium [začiatočné V možno v tomto texte čítať aj ako U], podľa iného vydania Pisonium a Wratislaburgium) a k udalostiam roku 907 je uvedený tvar (v akuzatíve) Vratizolaum alebo Vratislauiam po maďarsky: Posony (v roku 1773 ešte používané), Pozsony (1808) po slovensky: Pressporek (1773)/ Prešporek, Presspurek/Prešpurek, Prešporok a pod. (používané neskôr; tieto formy sú odvodené z nemeckej formy), Požúň a pod. (odvodené z maďarskej formy) po česky: Presspurk/Prešpurk, Presspurek/Prešpurek po poľsky: Pożoń, Preszburg po francúzsky: Pressbourg, neskôr Presbourg, pozri napr. ulica „ Rue de Presbourg “ v centre Paríža po anglicky: Pressburg(h), Pressborough, pozri napr. „Presburg Road“ na juhozápade Londýna"
+    },
+    {
+      "period": "v rokoch 1830 až 1840 používali prívrženci Ľudovíta Štúra nasledovné formy",
+      "names": "Břetislav, neskôr: Břetislava, po kodifikácii novej slovenčiny roku 1843 Braťislava (nad Dunajom); prípadne Tatranská Vratislava (pozri 805). Formu Břetislav (a) v roku 1837 zaviedol Pavol Jozef Šafárik (vo svojom diele Slovanské starožitnosti), v historickom názve Brecisburg (1042) videl slovanskú formu Bracislaw/Brecislaw a mylne predpokladal, že mesto založil český kráľ Břetislav I. V druhej polovici 19. storočia sa tvar Bratislava prestal používať, ojedinele sa však vyskytol tvar Břetislava"
+    },
+    {
+      "period": "koncom 1918",
+      "names": "prechodne Wilsonovo mesto (podľa amerického prezidenta Wilsona). Niektoré pramene však uvádzajú, že tento názov používali výlučne česko-slovenské légie v Taliansku začiatkom roku 1919 na svojich mapách"
+    },
+    {
+      "period": "22. február – 6. marec 1919",
+      "names": "Bratislav (oficiálny názov), inšpirovaný Štúrovcami, resp. Šafárikom, v marci jazykovo upravený, keďže koncovka -av má český pôvod (porov. napr. Břeclav), podľa ojedinelých názorov bolo meno odvodené nezávisle od Štúrovcov a Šafárika zo slovanskej formy Braslavъ, podľa iných (ešte zriedkavejších) názorov názov vytvoril americký prezident Wilson"
+    },
+    {
+      "period": "od 6. marca 1919",
+      "names": "Bratislava (oficiálny názov) – úprava koncovky oživila štúrovský názov z roku 1843, s prihliadnutím na reformu písania Martina Hattalu (1851)"
+    }
+  ],
+  "meta": {
+    "title": "Historické názvy Bratislavy - Free Download",
+    "description": "Chronologický prehľad historických názvov Bratislavy (napr. Brezalauspurc, Istropolis, Posonium, Prešporok, Pressburg, Pozsony) s obdobím doloženia a poznámkami k ich pôvodu. Údaje zo slovenskej Wikipédie. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Historické názvy Bratislavy | ListBase",
+    "seo_description": "Download Historické názvy Bratislavy — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_historických_názvov_Bratislavy"
+    ]
+  }
+}
