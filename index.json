@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-11T02:27:52.619Z",
-  "total_datasets": 564,
-  "total_records": 289096,
+  "generated": "2026-12-14T02:42:44.690Z",
+  "total_datasets": 565,
+  "total_records": 289222,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -3127,6 +3127,31 @@
         "xlsx": {
           "name": "sk-vyroba-elektriny-podla-zdrojov-podla-rokov_SK.xlsx",
           "size": 8265
+        }
+      }
+    },
+    {
+      "id": "sk-bankove-konstantne-symboly",
+      "name": "Bankové konštantné symboly na Slovensku",
+      "category": "finance",
+      "record_count": 126,
+      "columns": [
+        "symbol",
+        "description",
+        "class_no",
+        "class_name"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_bankových_konštantných_symbolov_na_Slovensku",
+      "updated": "2026-12",
+      "size": 28870,
+      "files": {
+        "csv": {
+          "name": "sk-bankove-konstantne-symboly_SK.csv",
+          "size": 15804
+        },
+        "xlsx": {
+          "name": "sk-bankove-konstantne-symboly_SK.xlsx",
+          "size": 11821
         }
       }
     },

@@ -1,0 +1,802 @@
+{
+  "id": "sk-bankove-konstantne-symboly",
+  "name": "Bankové konštantné symboly na Slovensku",
+  "title": "Bankové konštantné symboly na Slovensku",
+  "description": "Zoznam konštantných symbolov používaných v platobnom styku na Slovensku, s triedou (napr. platby za tovar a služby, vzťahy k štátnemu rozpočtu) a popisom účelu platby. Údaje zo slovenskej Wikipédie.",
+  "category": "finance",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_bankových_konštantných_symbolov_na_Slovensku",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_bankových_konštantných_symbolov_na_Slovensku",
+  "updated": "2026-12",
+  "record_count": 126,
+  "columns": [
+    {
+      "key": "symbol",
+      "label": "Symbol",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "class_no",
+      "label": "Class No",
+      "type": "number"
+    },
+    {
+      "key": "class_name",
+      "label": "Class Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "000X",
+      "description": "platby za tovar (okrem platieb pod symbolmi 010X)",
+      "class_no": 0,
+      "class_name": "platby za tovar a služby"
+    },
+    {
+      "symbol": "010X",
+      "description": "platby za poľnohospodárske výrobky",
+      "class_no": 0,
+      "class_name": "platby za tovar a služby"
+    },
+    {
+      "symbol": "030X",
+      "description": "platby za služby",
+      "class_no": 0,
+      "class_name": "platby za tovar a služby"
+    },
+    {
+      "symbol": "0508",
+      "description": "platba šekom za predaný tovar a poskytnuté služby",
+      "class_no": 0,
+      "class_name": "platby za tovar a služby"
+    },
+    {
+      "symbol": "0608",
+      "description": "platba platobnou kartou za predaný tovar a poskytnuté služby",
+      "class_no": 0,
+      "class_name": "platby za tovar a služby"
+    },
+    {
+      "symbol": "101X",
+      "description": "príjmy z podnikania a vlastníctva majetku",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "111X",
+      "description": "administratívne a iné poplatky a platby",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "121X",
+      "description": "kapitálové príjmy",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "131X",
+      "description": "príjmy zo splácania úverov a pôžičiek poskytnutých zo štátneho rozpočtu a z predaja majetkových účastí štátu",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "201X",
+      "description": "ostatné príjmy",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "301X",
+      "description": "mzdy, platy, služobné príjmy a ostatné osobné vyrovnania",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "311X",
+      "description": "poistné a príspevok zamestnávateľa do poisťovní a Národného úradu práce",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "321X",
+      "description": "cestovné výdavky",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "331X",
+      "description": "energie, voda a komunikácie",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "341X",
+      "description": "materiál a služby",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "351X",
+      "description": "dopravné",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "361X",
+      "description": "rutinná a štandardná údržba",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "371X",
+      "description": "nájomné za prenájom",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "381X",
+      "description": "ostatné tovary a služby",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "391X",
+      "description": "bežné transfery na rovnakej úrovni",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "401X",
+      "description": "dávky sociálneho zabezpečenia",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "411X",
+      "description": "dávky sociálnej pomoci",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "421X",
+      "description": "štátne sociálne dávky",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "431X",
+      "description": "ostatné bežné transfery jednotlivcom a neziskovým právnickým osobám",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "441X",
+      "description": "dávky štátnym zamestnancom",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "451X",
+      "description": "dotácie nefinančným subjektom",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "461X",
+      "description": "náklady na likvidáciu štátnych podnikov a akciových spoločností",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "471X",
+      "description": "náklady spojené s ručením Fondu národného majetku Slovenskej Republiky za sprivatizovaný majetok",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "481X",
+      "description": "bežné transfery do tuzemských finančných inštitúcií",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "491X",
+      "description": "bežné transfery na rôznej úrovni",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "501X",
+      "description": "bežné transfery do zahraničia",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "511X",
+      "description": "splácanie úrokov a ostatné platby súvisiace s úvermi",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "521X",
+      "description": "obstarávanie kapitálových aktív",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "531X",
+      "description": "kapitálové transfery na rovnakej úrovni",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "541X",
+      "description": "kapitálové transfery jednotlivcom a neziskovým právnickým osobám",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "551X",
+      "description": "kapitálové transfery nefinančným subjektom",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "561X",
+      "description": "kapitálové transfery na rôznej úrovni",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "571X",
+      "description": "kapitálové transfery do zahraničia",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "581X",
+      "description": "poskytovanie úverov a pôžičiek, účasť na majetku",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "591X",
+      "description": "splácanie domácej istiny, splácanie výnosov z cenných papierov",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "601X",
+      "description": "splácanie istiny do zahraničia",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "611X",
+      "description": "prevod bežných výdavkov",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "621X",
+      "description": "prevod kapitálových výdavkov",
+      "class_no": 1,
+      "class_name": "vzťahy k štátnemu rozpočtu a rozpočtom ostatných zložiek verejného rozpočtu"
+    },
+    {
+      "symbol": "002X",
+      "description": "platby za dodávky investičnej povahy",
+      "class_no": 2,
+      "class_name": "platby za dodávky investičnej povahy"
+    },
+    {
+      "symbol": "072X",
+      "description": "príspevky na združenú výstavbu",
+      "class_no": 2,
+      "class_name": "platby za dodávky investičnej povahy"
+    },
+    {
+      "symbol": "003X",
+      "description": "prostriedky na mzdy",
+      "class_no": 3,
+      "class_name": "mzdové a ostatné osobné náklady"
+    },
+    {
+      "symbol": "013X",
+      "description": "zrážky z miezd",
+      "class_no": 3,
+      "class_name": "mzdové a ostatné osobné náklady"
+    },
+    {
+      "symbol": "093X",
+      "description": "dávky sociálneho zabezpečenia",
+      "class_no": 3,
+      "class_name": "mzdové a ostatné osobné náklady"
+    },
+    {
+      "symbol": "114X",
+      "description": "bežná záloha",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "134X",
+      "description": "doúčtovanie daní za predchádzajúce zdaňovacie obdobie",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "154X",
+      "description": "dodatočné daňové priznanie",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "174X",
+      "description": "vyúčtovanie dane za posledné zdaňovacie obdobie (daň z príjmu fyzických osôb, daň z príjmu právnických osôb)",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "194X",
+      "description": "zúčtovanie rozdielov preddavkov na daň z príjmov zo závislej činnosti a funkčné pôžitky, zrážky daní a zabezpečenie dane",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "214X",
+      "description": "dodatočne vyrubená daň",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "234X",
+      "description": "zníženie oslobodenia",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "254X",
+      "description": "neoprávnený nárok spotrebnej dane z motorovej nafty u poľnohospodárov z kontroly",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "274X",
+      "description": "odvod neoprávnene použitých prostriedkov štátneho rozpočtu vyrubených iným orgánmi štátnej správy",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "294X",
+      "description": "paušálna daň podľa § 15 zákona č. 366/1999 Z. z. o daniach z príjmov v znení neskorších predpisov",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "314X",
+      "description": "penále z kontroly",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "334X",
+      "description": "penále zo správy",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "354X",
+      "description": "penále vyrubené daňovými orgánmi z kontroly",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "374X",
+      "description": "penále vyrubené daňovými orgánmi zo správy",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "394X",
+      "description": "penále neoprávneného nároku spotrebnej dane z motorovej nafty poľnohospodárom",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "494X",
+      "description": "vrátenie dane - nepriame dane",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "514X",
+      "description": "zvýšenie dane",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "534X",
+      "description": "nárok na odpočet dane",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "574X",
+      "description": "dodatočné daňové priznanie",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "594X",
+      "description": "zvýšenie dane - daňová inšpekcia",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "614X",
+      "description": "dodatočná platba z daňovej inšpekcie",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "634X",
+      "description": "pokuta z kontroly",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "654X",
+      "description": "pokuta zo správy",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "674X",
+      "description": "pokuty vyrubené daňovou inšpekciou",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "694X",
+      "description": "pokuty vyrubené daňovým orgánom, ktoré nie sú príjmom osobitného účtu štátneho rozpočtu",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "714X",
+      "description": "penále z daňovej inšpekcie",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "734X",
+      "description": "úrok pri odklade platenia",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "754X",
+      "description": "exekučné náklady",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "774X",
+      "description": "úrok platený daňovému subjektu za oneskorenie vrátenie preplatku",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "794X",
+      "description": "blokové pokuty vyrubené daňovým úradom",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "814X",
+      "description": "platba (účtovaná súčasne s predpisom)",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "854X",
+      "description": "vratky Ministerstva obrany Slovenskej republiky",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "874X",
+      "description": "platba na vyrovnanie preplatku",
+      "class_no": 4,
+      "class_name": "príjmy štátneho rozpočtu a rozpočtov ostatných zložiek verejného rozpočtu z daní a poplatkov"
+    },
+    {
+      "symbol": "0051",
+      "description": "platby na základe právoplatného a vykonateľného rozhodnutia príslušného orgánu 1) s označením „B\"",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "005X",
+      "description": "penále, poplatky z omeškania a iné majetkové sankcie, náhrady škôd (okrem platieb pod symbolom 0051)",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "205X",
+      "description": "nákup cenných papierov (akcie, dlhopisy, zmenky)",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "305X",
+      "description": "predaj cenných papierov",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "405X",
+      "description": "vyplácanie výnosov z cenných papierov, splatnosť menovitej hodnoty (istiny)",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "505X",
+      "description": "ostatné obchody s cennými papiermi",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "015X",
+      "description": "hospodárstvo operatívne výdavky",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "025X",
+      "description": "platby v Sk určené na úhrady do zahraničia",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "035X",
+      "description": "platby určené na výplaty v hotovosti prostredníctvom pôšt",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "055X",
+      "description": "finančné platby ostatné",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "1559",
+      "description": "výplaty z vkladov obyvateľstva",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "255X",
+      "description": "úhrady poistných plnení poisťovňami",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "355X",
+      "description": "platby poistného poisťovniam",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "4559",
+      "description": "výplaty z vkladov obyvateľstva prostredníctvom platobnej karty",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "085X",
+      "description": "prechodne poskytnuté pôžičky",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "0959",
+      "description": "výplaty hotovosti poštám „B\"",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "1959",
+      "description": "výplaty hotovosti bankám „B\"",
+      "class_no": 5,
+      "class_name": "ostatné finančné platby"
+    },
+    {
+      "symbol": "006X",
+      "description": "prevody prostriedkov na mzdy a ostatné osobné náklady",
+      "class_no": 6,
+      "class_name": "prevody medzi účtami toho istého klienta"
+    },
+    {
+      "symbol": "016X",
+      "description": "splátky úverov a pôžičiek",
+      "class_no": 6,
+      "class_name": "prevody medzi účtami toho istého klienta"
+    },
+    {
+      "symbol": "0468",
+      "description": "prevod prostriedkov z platobného systému SIPS do platobného systému RTGS",
+      "class_no": 6,
+      "class_name": "prevody medzi účtami toho istého klienta"
+    },
+    {
+      "symbol": "0568",
+      "description": "prevod prostriedkov z platobného systému RTGS do platobného systému SIPS",
+      "class_no": 6,
+      "class_name": "prevody medzi účtami toho istého klienta"
+    },
+    {
+      "symbol": "096X",
+      "description": "ostatné prevody",
+      "class_no": 6,
+      "class_name": "prevody medzi účtami toho istého klienta"
+    },
+    {
+      "symbol": "007X",
+      "description": "tržby za predaný tovar a poskytnuté stravovanie",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "017X",
+      "description": "tržby za poskytnuté služby",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "0379",
+      "description": "ostatné príjmy",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "1379",
+      "description": "vklady obyvateľstva (vrátane depozitných certifikátov a vkladových certifikátov a vkladových listov)",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "0479",
+      "description": "vrátené mzdy",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "0579",
+      "description": "vrátené hotovosti na nákup",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "1979",
+      "description": "vklady v hotovosti na účty pôšt \"B\"",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "2979",
+      "description": "vklady v hotovosti na účty bánk \"B\"",
+      "class_no": 7,
+      "class_name": "pokladničné príjmy"
+    },
+    {
+      "symbol": "0098",
+      "description": "automatické prevody zostatkov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "1098",
+      "description": "prevody zostatkov zrušených účtov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "209X",
+      "description": "nákup cenných papierov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "309X",
+      "description": "predaj cenných papierov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "409X",
+      "description": "vyplácanie výnosov z cenných papierov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0198",
+      "description": "regulácia zostatkov účtov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0298",
+      "description": "ostatné prevody",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0398",
+      "description": "poskytnuté úvery",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0498",
+      "description": "splátky úverov a pôžičiek",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0598",
+      "description": "zúčtovanie úrokov",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "269X",
+      "description": "devízové operácie nákup",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "369X",
+      "description": "devízové operácie predaj",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0898",
+      "description": "zúčtovanie ceny za peňažné služby",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "189X",
+      "description": "zúčtovanie náhrad skutočných výdavkov účtovaných inou bankou",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    },
+    {
+      "symbol": "0998",
+      "description": "zúčtovanie súpisiek poštových poukážok",
+      "class_no": 9,
+      "class_name": "vzťahy bánk ku klientom \"B\""
+    }
+  ],
+  "meta": {
+    "title": "Bankové konštantné symboly na Slovensku - Free Download",
+    "description": "Zoznam konštantných symbolov používaných v platobnom styku na Slovensku, s triedou (napr. platby za tovar a služby, vzťahy k štátnemu rozpočtu) a popisom účelu platby. Údaje zo slovenskej Wikipédie. Contains 126 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bankové konštantné symboly na Slovensku | ListBase",
+    "seo_description": "Download Bankové konštantné symboly na Slovensku — 126 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 126 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_bankových_konštantných_symbolov_na_Slovensku"
+    ]
+  }
+}
