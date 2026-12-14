@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-14T02:42:59.561Z",
-  "total_datasets": 566,
-  "total_records": 289249,
+  "generated": "2026-12-14T02:43:13.030Z",
+  "total_datasets": 567,
+  "total_records": 289574,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -5834,6 +5834,29 @@
         "xlsx": {
           "name": "sk-panovnici-uhorska_SK.xlsx",
           "size": 11151
+        }
+      }
+    },
+    {
+      "id": "sk-partizanske-oddiely-druha-svetova-vojna",
+      "name": "Partizánske oddiely a skupiny na Slovensku počas druhej svetovej vojny",
+      "category": "history",
+      "record_count": 325,
+      "columns": [
+        "unit",
+        "commander"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_partizánskych_oddielov_a_skupín_na_Slovensku_počas_druhej_svetovej_vojny",
+      "updated": "2026-12",
+      "size": 38827,
+      "files": {
+        "csv": {
+          "name": "sk-partizanske-oddiely-druha-svetova-vojna_SK.csv",
+          "size": 21613
+        },
+        "xlsx": {
+          "name": "sk-partizanske-oddiely-druha-svetova-vojna_SK.xlsx",
+          "size": 16293
         }
       }
     },
