@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-14T02:43:13.030Z",
-  "total_datasets": 567,
-  "total_records": 289574,
+  "generated": "2026-12-15T02:17:04.331Z",
+  "total_datasets": 568,
+  "total_records": 289604,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1451,6 +1451,35 @@
         "xlsx": {
           "name": "sk-guverneri-a-viceguverneri-nbs_SK.xlsx",
           "size": 7826
+        }
+      }
+    },
+    {
+      "id": "sk-hdp-a-hlavne-zlozky-podla-rokov",
+      "name": "HDP Slovenska a hlavné zložky podľa rokov (1996–2025)",
+      "category": "economy",
+      "record_count": 30,
+      "columns": [
+        "year",
+        "gdp_mln_eur",
+        "real_gdp_growth_pct",
+        "gdp_per_capita_eur",
+        "final_consumption_mln_eur",
+        "gross_fixed_capital_formation_mln_eur",
+        "exports_goods_services_mln_eur",
+        "imports_goods_services_mln_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+      "updated": "2026-12",
+      "size": 12387,
+      "files": {
+        "csv": {
+          "name": "sk-hdp-a-hlavne-zlozky-podla-rokov_SK.csv",
+          "size": 2295
+        },
+        "xlsx": {
+          "name": "sk-hdp-a-hlavne-zlozky-podla-rokov_SK.xlsx",
+          "size": 8458
         }
       }
     },
