@@ -1,0 +1,326 @@
+{
+  "id": "sk-priemerny-pracovny-tyzden-hodiny-podla-rokov",
+  "name": "Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025)",
+  "title": "Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025)",
+  "description": "Priemerný obvyklý počet odpracovaných hodín týždenne zamestnaných osôb vo veku 15 – 64 rokov na Slovensku: spolu, muži, ženy, plný úväzok, čiastočný úväzok, zamestnanci a samostatne zárobkovo činní. Údaje Eurostatu (lfsa_ewhuis).",
+  "category": "time",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "all_employed",
+      "label": "All Employed",
+      "type": "number"
+    },
+    {
+      "key": "men",
+      "label": "Men",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "number"
+    },
+    {
+      "key": "full_time",
+      "label": "Full Time",
+      "type": "number"
+    },
+    {
+      "key": "part_time",
+      "label": "Part Time",
+      "type": "number"
+    },
+    {
+      "key": "employees",
+      "label": "Employees",
+      "type": "number"
+    },
+    {
+      "key": "self_employed",
+      "label": "Self Employed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "all_employed": 42.6,
+      "men": 43.5,
+      "women": 41.5,
+      "full_time": 42.2,
+      "part_time": 24.2,
+      "employees": 41.9,
+      "self_employed": 50.8
+    },
+    {
+      "year": 2001,
+      "all_employed": 42.2,
+      "men": 43.1,
+      "women": 41.2,
+      "full_time": 42.6,
+      "part_time": 24.4,
+      "employees": 41.6,
+      "self_employed": 48.7
+    },
+    {
+      "year": 2002,
+      "all_employed": 41.9,
+      "men": 42.6,
+      "women": 41.1,
+      "full_time": 42.2,
+      "part_time": 23.6,
+      "employees": 41.4,
+      "self_employed": 47
+    },
+    {
+      "year": 2003,
+      "all_employed": 40.6,
+      "men": 41.4,
+      "women": 39.6,
+      "full_time": 41,
+      "part_time": 22.5,
+      "employees": 40.1,
+      "self_employed": 45.2
+    },
+    {
+      "year": 2004,
+      "all_employed": 40.7,
+      "men": 41.7,
+      "women": 39.5,
+      "full_time": 41.2,
+      "part_time": 22.1,
+      "employees": 40,
+      "self_employed": 46
+    },
+    {
+      "year": 2005,
+      "all_employed": 41,
+      "men": 42,
+      "women": 39.7,
+      "full_time": 41.5,
+      "part_time": 21.4,
+      "employees": 40.3,
+      "self_employed": 46
+    },
+    {
+      "year": 2006,
+      "all_employed": 41.1,
+      "men": 42.1,
+      "women": 39.7,
+      "full_time": 41.6,
+      "part_time": 21.9,
+      "employees": 40.4,
+      "self_employed": 45.8
+    },
+    {
+      "year": 2007,
+      "all_employed": 41.1,
+      "men": 42.2,
+      "women": 39.6,
+      "full_time": 41.6,
+      "part_time": 21.7,
+      "employees": 40.4,
+      "self_employed": 46
+    },
+    {
+      "year": 2008,
+      "all_employed": 41,
+      "men": 42.1,
+      "women": 39.6,
+      "full_time": 41.5,
+      "part_time": 21.3,
+      "employees": 40.3,
+      "self_employed": 45.4
+    },
+    {
+      "year": 2009,
+      "all_employed": 40.8,
+      "men": 41.8,
+      "women": 39.6,
+      "full_time": 41.4,
+      "part_time": 23.3,
+      "employees": 40,
+      "self_employed": 45.4
+    },
+    {
+      "year": 2010,
+      "all_employed": 40.6,
+      "men": 41.6,
+      "women": 39.5,
+      "full_time": 41.4,
+      "part_time": 20.6,
+      "employees": 39.8,
+      "self_employed": 45.4
+    },
+    {
+      "year": 2011,
+      "all_employed": 40.6,
+      "men": 41.6,
+      "women": 39.4,
+      "full_time": 41.5,
+      "part_time": 19.4,
+      "employees": 39.8,
+      "self_employed": 45.3
+    },
+    {
+      "year": 2012,
+      "all_employed": 40.8,
+      "men": 41.7,
+      "women": 39.6,
+      "full_time": 41.7,
+      "part_time": 20,
+      "employees": 40,
+      "self_employed": 45.1
+    },
+    {
+      "year": 2013,
+      "all_employed": 40.8,
+      "men": 41.8,
+      "women": 39.5,
+      "full_time": 41.8,
+      "part_time": 19.7,
+      "employees": 40,
+      "self_employed": 44.7
+    },
+    {
+      "year": 2014,
+      "all_employed": 40.5,
+      "men": 41.5,
+      "women": 39.2,
+      "full_time": 41.7,
+      "part_time": 19.4,
+      "employees": 39.8,
+      "self_employed": 44.7
+    },
+    {
+      "year": 2015,
+      "all_employed": 40.3,
+      "men": 41.3,
+      "women": 39,
+      "full_time": 41.6,
+      "part_time": 18.8,
+      "employees": 39.5,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2016,
+      "all_employed": 40.1,
+      "men": 41.1,
+      "women": 38.9,
+      "full_time": 41.4,
+      "part_time": 19.1,
+      "employees": 39.3,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2017,
+      "all_employed": 39.9,
+      "men": 41,
+      "women": 38.7,
+      "full_time": 41.2,
+      "part_time": 19,
+      "employees": 39.1,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2018,
+      "all_employed": 40.1,
+      "men": 41,
+      "women": 38.8,
+      "full_time": 41.1,
+      "part_time": 19.6,
+      "employees": 39.2,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2019,
+      "all_employed": 40.2,
+      "men": 41.2,
+      "women": 39,
+      "full_time": 41.2,
+      "part_time": 19.8,
+      "employees": 39.4,
+      "self_employed": 44.7
+    },
+    {
+      "year": 2020,
+      "all_employed": 40,
+      "men": 40.9,
+      "women": 38.8,
+      "full_time": 40.9,
+      "part_time": 20.1,
+      "employees": 39.3,
+      "self_employed": 43.6
+    },
+    {
+      "year": 2021,
+      "all_employed": 39.6,
+      "men": 40.5,
+      "women": 38.6,
+      "full_time": 40.2,
+      "part_time": 20.4,
+      "employees": 39.1,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2022,
+      "all_employed": 39.6,
+      "men": 40.5,
+      "women": 38.6,
+      "full_time": 40.2,
+      "part_time": 21.1,
+      "employees": 39,
+      "self_employed": 43.3
+    },
+    {
+      "year": 2023,
+      "all_employed": 39.6,
+      "men": 40.5,
+      "women": 38.5,
+      "full_time": 40.2,
+      "part_time": 20.8,
+      "employees": 38.9,
+      "self_employed": 43.3
+    },
+    {
+      "year": 2024,
+      "all_employed": 39.5,
+      "men": 40.4,
+      "women": 38.4,
+      "full_time": 40.3,
+      "part_time": 20.5,
+      "employees": 38.9,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2025,
+      "all_employed": 39.5,
+      "men": 40.4,
+      "women": 38.4,
+      "full_time": 40.3,
+      "part_time": 20.6,
+      "employees": 38.9,
+      "self_employed": 42.7
+    }
+  ],
+  "meta": {
+    "title": "Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025) - Free Download",
+    "description": "Priemerný obvyklý počet odpracovaných hodín týždenne zamestnaných osôb vo veku 15 – 64 rokov na Slovensku: spolu, muži, ženy, plný úväzok, čiastočný úväzok, zamestnanci a samostatne zárobkovo činní. Údaje Eurostatu (lfsa_ewhuis). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025) | ListBase",
+    "seo_description": "Download Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table"
+    ]
+  }
+}

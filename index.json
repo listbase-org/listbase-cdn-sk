@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-15T02:17:04.331Z",
-  "total_datasets": 568,
-  "total_records": 289604,
+  "generated": "2026-12-16T02:16:23.336Z",
+  "total_datasets": 569,
+  "total_records": 289630,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -15531,6 +15531,35 @@
         "xlsx": {
           "name": "sk-mesiace-kalendara_SK.xlsx",
           "size": 9181
+        }
+      }
+    },
+    {
+      "id": "sk-priemerny-pracovny-tyzden-hodiny-podla-rokov",
+      "name": "Priemerná dĺžka pracovného týždňa na Slovensku podľa rokov (2000 – 2025)",
+      "category": "time",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_employed",
+        "men",
+        "women",
+        "full_time",
+        "part_time",
+        "employees",
+        "self_employed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+      "updated": "2026-12",
+      "size": 7770,
+      "files": {
+        "csv": {
+          "name": "sk-priemerny-pracovny-tyzden-hodiny-podla-rokov_SK.csv",
+          "size": 1506
+        },
+        "xlsx": {
+          "name": "sk-priemerny-pracovny-tyzden-hodiny-podla-rokov_SK.xlsx",
+          "size": 7815
         }
       }
     },
