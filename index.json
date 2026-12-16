@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-16T02:16:23.336Z",
-  "total_datasets": 569,
-  "total_records": 289630,
+  "generated": "2026-12-16T02:27:45.099Z",
+  "total_datasets": 570,
+  "total_records": 289663,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -6265,6 +6265,33 @@
         "xlsx": {
           "name": "sk-generalni-prokuratori_SK.xlsx",
           "size": 7235
+        }
+      }
+    },
+    {
+      "id": "sk-indexy-pravneho-statu-a-demokracie-v-dem-podla-rokov",
+      "name": "Indexy právneho štátu, korupcie a demokracie V-Dem pre Slovensko podľa rokov (1993 – 2025)",
+      "category": "law",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "rule_of_law",
+        "political_corruption",
+        "freedom_of_expression",
+        "electoral_democracy",
+        "liberal_democracy"
+      ],
+      "source": "https://ourworldindata.org/grapher/rule-of-law-index",
+      "updated": "2026-12",
+      "size": 9069,
+      "files": {
+        "csv": {
+          "name": "sk-indexy-pravneho-statu-a-demokracie-v-dem-podla-rokov_SK.csv",
+          "size": 1640
+        },
+        "xlsx": {
+          "name": "sk-indexy-pravneho-statu-a-demokracie-v-dem-podla-rokov_SK.xlsx",
+          "size": 7834
         }
       }
     },
