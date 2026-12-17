@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-17T02:15:31.679Z",
-  "total_datasets": 571,
-  "total_records": 289681,
+  "generated": "2026-12-17T02:15:43.068Z",
+  "total_datasets": 572,
+  "total_records": 289694,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -5681,6 +5681,41 @@
         "xlsx": {
           "name": "sk-nemocnice-bratislava-kosice-lozka_SK.xlsx",
           "size": 8453
+        }
+      }
+    },
+    {
+      "id": "sk-standardizovana-umrtnost-podla-pricin-smrti",
+      "name": "Štandardizovaná úmrtnosť podľa hlavných príčin smrti na Slovensku (2011 – 2023)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "all_causes",
+        "circulatory_diseases",
+        "malignant_neoplasms",
+        "respiratory_diseases",
+        "digestive_diseases",
+        "diabetes",
+        "mental_behavioural",
+        "external_causes",
+        "ischaemic_heart_diseases",
+        "cerebrovascular_diseases",
+        "pneumonia",
+        "intentional_self_harm",
+        "transport_accidents"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+      "updated": "2026-12",
+      "size": 9841,
+      "files": {
+        "csv": {
+          "name": "sk-standardizovana-umrtnost-podla-pricin-smrti_SK.csv",
+          "size": 1756
+        },
+        "xlsx": {
+          "name": "sk-standardizovana-umrtnost-podla-pricin-smrti_SK.xlsx",
+          "size": 8182
         }
       }
     },
