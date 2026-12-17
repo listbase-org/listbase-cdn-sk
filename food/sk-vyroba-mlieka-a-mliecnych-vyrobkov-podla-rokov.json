@@ -1,0 +1,223 @@
+{
+  "id": "sk-vyroba-mlieka-a-mliecnych-vyrobkov-podla-rokov",
+  "name": "Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024)",
+  "title": "Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024)",
+  "description": "Kravské mlieko dodané do mliekarní a ročná výroba konzumného mlieka, smotany, jogurtov a kysnutých mliek, masla a syrov na Slovensku v tisícoch ton. Údaje Eurostatu (apro_mk_pobta).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cows_milk_delivered_to_dairies_kt",
+      "label": "Cows Milk Delivered To Dairies Kt",
+      "type": "number"
+    },
+    {
+      "key": "drinking_milk_kt",
+      "label": "Drinking Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "cream_kt",
+      "label": "Cream Kt",
+      "type": "number"
+    },
+    {
+      "key": "yoghurts_acidified_milk_kt",
+      "label": "Yoghurts Acidified Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "butter_kt",
+      "label": "Butter Kt",
+      "type": "number"
+    },
+    {
+      "key": "cheese_kt",
+      "label": "Cheese Kt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "cows_milk_delivered_to_dairies_kt": 967.94,
+      "drinking_milk_kt": 244.97,
+      "cream_kt": 34.53,
+      "yoghurts_acidified_milk_kt": 52.26,
+      "butter_kt": 6.39,
+      "cheese_kt": 42.73
+    },
+    {
+      "year": 2006,
+      "cows_milk_delivered_to_dairies_kt": 961.58,
+      "drinking_milk_kt": 235.7,
+      "cream_kt": 33.63,
+      "yoghurts_acidified_milk_kt": 51.3,
+      "butter_kt": 7.2,
+      "cheese_kt": 47.46
+    },
+    {
+      "year": 2007,
+      "cows_milk_delivered_to_dairies_kt": 964.22,
+      "drinking_milk_kt": 249.44,
+      "cream_kt": 34.54,
+      "yoghurts_acidified_milk_kt": 54.18,
+      "butter_kt": 7.68,
+      "cheese_kt": 43.81
+    },
+    {
+      "year": 2008,
+      "cows_milk_delivered_to_dairies_kt": 945.62,
+      "drinking_milk_kt": 238.88,
+      "cream_kt": 37.82,
+      "yoghurts_acidified_milk_kt": 51.09,
+      "butter_kt": 7.84,
+      "cheese_kt": 37.52
+    },
+    {
+      "year": 2009,
+      "cows_milk_delivered_to_dairies_kt": 852.36,
+      "drinking_milk_kt": 259.91,
+      "cream_kt": 27.04,
+      "yoghurts_acidified_milk_kt": 50.88,
+      "butter_kt": 6.81,
+      "cheese_kt": 34.13
+    },
+    {
+      "year": 2010,
+      "cows_milk_delivered_to_dairies_kt": 799.95,
+      "drinking_milk_kt": 274.75,
+      "cream_kt": 29.26,
+      "yoghurts_acidified_milk_kt": 48.68,
+      "butter_kt": 6.08,
+      "cheese_kt": 28.87
+    },
+    {
+      "year": 2011,
+      "cows_milk_delivered_to_dairies_kt": 811.5,
+      "drinking_milk_kt": 296.17,
+      "cream_kt": 34.79,
+      "yoghurts_acidified_milk_kt": 54.43,
+      "butter_kt": 6.31,
+      "cheese_kt": 30.66
+    },
+    {
+      "year": 2012,
+      "cows_milk_delivered_to_dairies_kt": 851.25,
+      "drinking_milk_kt": 317.2,
+      "cream_kt": 31.84,
+      "yoghurts_acidified_milk_kt": 62.24,
+      "butter_kt": 6.75,
+      "cheese_kt": 32.1
+    },
+    {
+      "year": 2013,
+      "cows_milk_delivered_to_dairies_kt": 826.64,
+      "drinking_milk_kt": 320.19,
+      "cream_kt": 32.33,
+      "yoghurts_acidified_milk_kt": 63.26,
+      "butter_kt": 7.03,
+      "cheese_kt": 32.92
+    },
+    {
+      "year": 2014,
+      "cows_milk_delivered_to_dairies_kt": 843.7,
+      "drinking_milk_kt": 287.26,
+      "cream_kt": 32.19,
+      "yoghurts_acidified_milk_kt": 62.09,
+      "butter_kt": 6.79,
+      "cheese_kt": 33.27
+    },
+    {
+      "year": 2015,
+      "cows_milk_delivered_to_dairies_kt": 864.63,
+      "drinking_milk_kt": 284.26,
+      "cream_kt": 32.18,
+      "yoghurts_acidified_milk_kt": 65.08,
+      "butter_kt": 6.82,
+      "cheese_kt": 35.76
+    },
+    {
+      "year": 2016,
+      "cows_milk_delivered_to_dairies_kt": 822.74,
+      "drinking_milk_kt": 251.16,
+      "cream_kt": 31.06,
+      "yoghurts_acidified_milk_kt": 66.41,
+      "butter_kt": 7.01,
+      "cheese_kt": 38.29
+    },
+    {
+      "year": 2018,
+      "cows_milk_delivered_to_dairies_kt": 817.11,
+      "drinking_milk_kt": 238.23,
+      "cream_kt": 28.38,
+      "yoghurts_acidified_milk_kt": 65.76,
+      "butter_kt": 8.21,
+      "cheese_kt": 42.72
+    },
+    {
+      "year": 2019,
+      "cows_milk_delivered_to_dairies_kt": 814.3,
+      "drinking_milk_kt": 227.59,
+      "cream_kt": 27.72,
+      "yoghurts_acidified_milk_kt": 58.13,
+      "butter_kt": 8.2,
+      "cheese_kt": 43.3
+    },
+    {
+      "year": 2020,
+      "cows_milk_delivered_to_dairies_kt": 832.24,
+      "drinking_milk_kt": 255.44,
+      "cream_kt": 29.63,
+      "yoghurts_acidified_milk_kt": 52.25,
+      "butter_kt": 9.33,
+      "cheese_kt": 43.29
+    },
+    {
+      "year": 2021,
+      "cows_milk_delivered_to_dairies_kt": 824.18,
+      "drinking_milk_kt": 243.94,
+      "cream_kt": 32.06,
+      "yoghurts_acidified_milk_kt": 47.11,
+      "butter_kt": 9.09,
+      "cheese_kt": 44.34
+    },
+    {
+      "year": 2022,
+      "cows_milk_delivered_to_dairies_kt": 823.38,
+      "drinking_milk_kt": 229.88,
+      "cream_kt": 32.43,
+      "yoghurts_acidified_milk_kt": 46.58,
+      "butter_kt": 8.48,
+      "cheese_kt": 42.28
+    },
+    {
+      "year": 2024,
+      "cows_milk_delivered_to_dairies_kt": 813.45,
+      "drinking_milk_kt": 250.2,
+      "cream_kt": 34.06,
+      "yoghurts_acidified_milk_kt": 57.21,
+      "butter_kt": 7.6,
+      "cheese_kt": 45.85
+    }
+  ],
+  "meta": {
+    "title": "Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024) - Free Download",
+    "description": "Kravské mlieko dodané do mliekarní a ročná výroba konzumného mlieka, smotany, jogurtov a kysnutých mliek, masla a syrov na Slovensku v tisícoch ton. Údaje Eurostatu (apro_mk_pobta). Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024) | ListBase",
+    "seo_description": "Download Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table"
+    ]
+  }
+}

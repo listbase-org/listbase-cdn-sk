@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-16T02:27:45.099Z",
-  "total_datasets": 570,
-  "total_records": 289663,
+  "generated": "2026-12-17T02:15:31.679Z",
+  "total_datasets": 571,
+  "total_records": 289681,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3672,6 +3672,34 @@
         "xlsx": {
           "name": "sk-vyroba-mliecnych-vyrobkov_SK.xlsx",
           "size": 8113
+        }
+      }
+    },
+    {
+      "id": "sk-vyroba-mlieka-a-mliecnych-vyrobkov-podla-rokov",
+      "name": "Výroba mlieka a mliečnych výrobkov v mliekarňach na Slovensku (2005 – 2024)",
+      "category": "food",
+      "record_count": 18,
+      "columns": [
+        "year",
+        "cows_milk_delivered_to_dairies_kt",
+        "drinking_milk_kt",
+        "cream_kt",
+        "yoghurts_acidified_milk_kt",
+        "butter_kt",
+        "cheese_kt"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+      "updated": "2026-12",
+      "size": 6629,
+      "files": {
+        "csv": {
+          "name": "sk-vyroba-mlieka-a-mliecnych-vyrobkov-podla-rokov_SK.csv",
+          "size": 1124
+        },
+        "xlsx": {
+          "name": "sk-vyroba-mlieka-a-mliecnych-vyrobkov-podla-rokov_SK.xlsx",
+          "size": 7651
         }
       }
     },
