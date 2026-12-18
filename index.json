@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-17T02:15:43.068Z",
-  "total_datasets": 572,
-  "total_records": 289694,
+  "generated": "2026-12-18T02:20:54.515Z",
+  "total_datasets": 573,
+  "total_records": 290388,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -14329,6 +14329,33 @@
         "xlsx": {
           "name": "sk-biotopy-slovenska_SK.xlsx",
           "size": 13875
+        }
+      }
+    },
+    {
+      "id": "sk-chranene-zivocichy",
+      "name": "Chránené živočíchy na Slovensku a ich spoločenská hodnota",
+      "category": "science",
+      "record_count": 694,
+      "columns": [
+        "scientific_name",
+        "slovak_name",
+        "taxonomic_group",
+        "protection_category",
+        "note",
+        "social_value_eur"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 181216,
+      "files": {
+        "csv": {
+          "name": "sk-chranene-zivocichy_SK.csv",
+          "size": 70680
+        },
+        "xlsx": {
+          "name": "sk-chranene-zivocichy_SK.xlsx",
+          "size": 36331
         }
       }
     },
