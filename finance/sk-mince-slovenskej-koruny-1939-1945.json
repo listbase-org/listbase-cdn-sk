@@ -1,0 +1,128 @@
+{
+  "id": "sk-mince-slovenskej-koruny-1939-1945",
+  "name": "Mince slovenskej koruny (1939 – 1945)",
+  "title": "Mince slovenskej koruny (1939 – 1945)",
+  "description": "Prehľad obežných a pamätných mincí slovenskej koruny (Ks) z rokov 1939 – 1945 vrátane nominálnej hodnoty, autorov, zloženia, priemeru, hmotnosti a obdobia platnosti.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    },
+    {
+      "key": "authors",
+      "label": "Authors",
+      "type": "string"
+    },
+    {
+      "key": "composition",
+      "label": "Composition",
+      "type": "string"
+    },
+    {
+      "key": "diameter_mm",
+      "label": "Diameter Mm",
+      "type": "number"
+    },
+    {
+      "key": "weight_g",
+      "label": "Weight G",
+      "type": "number"
+    },
+    {
+      "key": "validity",
+      "label": "Validity",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denomination": "5 h",
+      "authors": "Anton Hám , Štefan Grosch",
+      "composition": "Zinok",
+      "diameter_mm": 14,
+      "weight_g": 0.94,
+      "validity": "1942 – 1947"
+    },
+    {
+      "denomination": "10 h",
+      "authors": "Anton Hám, Andrej Peter",
+      "composition": "Mosazd - CuZn (92+8)",
+      "diameter_mm": 16,
+      "weight_g": 1.66,
+      "validity": "1939 – 1947"
+    },
+    {
+      "denomination": "20 h",
+      "authors": "Anton Hám, Andrej Peter",
+      "composition": "Mosazd - CuZn (92+8)",
+      "diameter_mm": 18.5,
+      "weight_g": 2.5,
+      "validity": "1940 – 1943"
+    },
+    {
+      "denomination": "50 h",
+      "authors": "Gejza Angyal , Anton Hám, Andrej Peter",
+      "composition": "Mednikel - CuNi (80+20)",
+      "diameter_mm": 20,
+      "weight_g": 3.33,
+      "validity": "1941 – 1948"
+    },
+    {
+      "denomination": "1 Ks",
+      "authors": "Gejza Angyal, Anton Hám, Andrej Peter",
+      "composition": "Medinikel - CuNi (80+20)",
+      "diameter_mm": 22,
+      "weight_g": 5,
+      "validity": "1940 – 1947"
+    },
+    {
+      "denomination": "5 Ks",
+      "authors": "Anton Hám, Andrej Peter",
+      "composition": "Nikel",
+      "diameter_mm": 27,
+      "weight_g": 8,
+      "validity": "1939 – 1947"
+    },
+    {
+      "denomination": "10 Ks",
+      "authors": "Ladislav Majerský",
+      "composition": "Striebro (500/1000)",
+      "diameter_mm": 29,
+      "weight_g": 7,
+      "validity": "1944 – 1947"
+    },
+    {
+      "denomination": "20 Ks",
+      "authors": "Anton Hám, Andrej Peter",
+      "composition": "Striebro (500/1000)",
+      "diameter_mm": 31,
+      "weight_g": 15,
+      "validity": "1939 – 1947"
+    },
+    {
+      "denomination": "50 Ks",
+      "authors": "Anton Hám, Andrej Peter",
+      "composition": "Striebro (700/1000)",
+      "diameter_mm": 34,
+      "weight_g": 16.5,
+      "validity": "1944 – 1947"
+    }
+  ],
+  "meta": {
+    "title": "Mince slovenskej koruny (1939 – 1945) - Free Download",
+    "description": "Prehľad obežných a pamätných mincí slovenskej koruny (Ks) z rokov 1939 – 1945 vrátane nominálnej hodnoty, autorov, zloženia, priemeru, hmotnosti a obdobia platnosti. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mince slovenskej koruny (1939 – 1945) | ListBase",
+    "seo_description": "Download Mince slovenskej koruny (1939 – 1945) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

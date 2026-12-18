@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-18T02:20:54.515Z",
-  "total_datasets": 573,
-  "total_records": 290388,
+  "generated": "2026-12-18T02:21:02.829Z",
+  "total_datasets": 574,
+  "total_records": 290397,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -3287,6 +3287,33 @@
         "xlsx": {
           "name": "sk-guverneri-narodnej-banky_SK.xlsx",
           "size": 7821
+        }
+      }
+    },
+    {
+      "id": "sk-mince-slovenskej-koruny-1939-1945",
+      "name": "Mince slovenskej koruny (1939 – 1945)",
+      "category": "finance",
+      "record_count": 9,
+      "columns": [
+        "denomination",
+        "authors",
+        "composition",
+        "diameter_mm",
+        "weight_g",
+        "validity"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3694,
+      "files": {
+        "csv": {
+          "name": "sk-mince-slovenskej-koruny-1939-1945_SK.csv",
+          "size": 834
+        },
+        "xlsx": {
+          "name": "sk-mince-slovenskej-koruny-1939-1945_SK.xlsx",
+          "size": 7258
         }
       }
     },
