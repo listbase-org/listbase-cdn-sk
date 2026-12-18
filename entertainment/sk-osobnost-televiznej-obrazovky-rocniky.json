@@ -1,0 +1,328 @@
+{
+  "id": "sk-osobnost-televiznej-obrazovky-rocniky",
+  "name": "Osobnosť televíznej obrazovky (OTO) – ročníky a sledovanosť",
+  "title": "Osobnosť televíznej obrazovky (OTO) – ročníky a sledovanosť",
+  "description": "Prehľad ročníkov slovenskej televíznej ankety Osobnosť televíznej obrazovky (OTO) s dátumom vysielania, televíznou stanicou a údajmi o sledovanosti.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "broadcast_time",
+      "label": "Broadcast Time",
+      "type": "string"
+    },
+    {
+      "key": "tv_station",
+      "label": "Tv Station",
+      "type": "string"
+    },
+    {
+      "key": "daily_rank",
+      "label": "Daily Rank",
+      "type": "string"
+    },
+    {
+      "key": "weekly_rank",
+      "label": "Weekly Rank",
+      "type": "string"
+    },
+    {
+      "key": "share_12_54",
+      "label": "Share 12 54",
+      "type": "string"
+    },
+    {
+      "key": "viewers_12_54",
+      "label": "Viewers 12 54",
+      "type": "string"
+    },
+    {
+      "key": "share_12_plus",
+      "label": "Share 12 Plus",
+      "type": "string"
+    },
+    {
+      "key": "viewers_12_plus",
+      "label": "Viewers 12 Plus",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1. (2000)",
+      "date": "3. 2. 2001",
+      "broadcast_time": "nedostupné",
+      "tv_station": "STV : 1",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "nedostupné",
+      "viewers_12_plus": "nedostupné"
+    },
+    {
+      "edition": "2. (2001)",
+      "date": "2. 2. 2002",
+      "broadcast_time": "nedostupné",
+      "tv_station": "STV: 1",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "nedostupné",
+      "viewers_12_plus": "nedostupné"
+    },
+    {
+      "edition": "3. (2002)",
+      "date": "1. 2. 2003",
+      "broadcast_time": "nedostupné",
+      "tv_station": "STV: 1",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "nedostupné",
+      "viewers_12_plus": "nedostupné"
+    },
+    {
+      "edition": "4. (2003)",
+      "date": "31. 1. 2004",
+      "broadcast_time": "nedostupné",
+      "tv_station": "TV JOJ",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "nedostupné",
+      "viewers_12_plus": "nedostupné"
+    },
+    {
+      "edition": "5. (2004)",
+      "date": "9. 2. 2005",
+      "broadcast_time": "nedostupné",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "7. miesto",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "38,4 %",
+      "viewers_12_plus": "680 tis."
+    },
+    {
+      "edition": "6. (2005)",
+      "date": "8. 2. 2006",
+      "broadcast_time": "nedostupné",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "34,5%",
+      "viewers_12_plus": "611 tis."
+    },
+    {
+      "edition": "7. (2006)",
+      "date": "14. 3. 2007",
+      "broadcast_time": "20:15",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "45,9%",
+      "viewers_12_plus": "855 tis."
+    },
+    {
+      "edition": "8. (2007)",
+      "date": "12. 3. 2008",
+      "broadcast_time": "20:15",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "9. miesto",
+      "share_12_54": "nedostupné",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "41,2%",
+      "viewers_12_plus": "709 tis."
+    },
+    {
+      "edition": "9. (2008)",
+      "date": "11. 3. 2009",
+      "broadcast_time": "20:15",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "39,8%",
+      "viewers_12_54": "421 tis.",
+      "share_12_plus": "42,3%",
+      "viewers_12_plus": "731 tis."
+    },
+    {
+      "edition": "10. (2009)",
+      "date": "13. 3. 2010",
+      "broadcast_time": "20:15",
+      "tv_station": "STV: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "32,0%",
+      "viewers_12_54": "394 tis.",
+      "share_12_plus": "37,1%",
+      "viewers_12_plus": "734 tis."
+    },
+    {
+      "edition": "STV 3",
+      "date": "+ 2,2%",
+      "broadcast_time": "+ 44 tis.",
+      "tv_station": "",
+      "daily_rank": "",
+      "weekly_rank": "",
+      "share_12_54": "",
+      "viewers_12_54": "",
+      "share_12_plus": "",
+      "viewers_12_plus": ""
+    },
+    {
+      "edition": "11. (2010)",
+      "date": "12. 3. 2011",
+      "broadcast_time": "20:15",
+      "tv_station": "RTVS : 1",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "20,3%",
+      "viewers_12_54": "248 tis.",
+      "share_12_plus": "27,9%",
+      "viewers_12_plus": "553 tis."
+    },
+    {
+      "edition": "12. (2011)",
+      "date": "9. 3. 2012",
+      "broadcast_time": "20:15",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "2. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "17,3%",
+      "viewers_12_54": "216 tis.",
+      "share_12_plus": "22,4%",
+      "viewers_12_plus": "464 tis."
+    },
+    {
+      "edition": "13. (2012)",
+      "date": "16. 3. 2013",
+      "broadcast_time": "20:15",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "22,3%",
+      "viewers_12_54": "271 tis.",
+      "share_12_plus": "28,6%",
+      "viewers_12_plus": "587 tis."
+    },
+    {
+      "edition": "14. (2013)",
+      "date": "8. 3. 2014",
+      "broadcast_time": "20:20",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "23,1%",
+      "viewers_12_54": "269 tis.",
+      "share_12_plus": "28,6%",
+      "viewers_12_plus": "551 tis."
+    },
+    {
+      "edition": "15. (2014)",
+      "date": "14. 3. 2015",
+      "broadcast_time": "20:22",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "26,6%",
+      "viewers_12_54": "308 tis.",
+      "share_12_plus": "30,6%",
+      "viewers_12_plus": "601 tis."
+    },
+    {
+      "edition": "16. (2015)",
+      "date": "12. 3. 2016",
+      "broadcast_time": "20:25",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "30,2%",
+      "viewers_12_54": "322 tis.",
+      "share_12_plus": "36,2%",
+      "viewers_12_plus": "675 tis."
+    },
+    {
+      "edition": "17. (2016)",
+      "date": "11. 3. 2017",
+      "broadcast_time": "20:25",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "30,0%",
+      "viewers_12_54": "356 tis.",
+      "share_12_plus": "32,7%",
+      "viewers_12_plus": "669 tis."
+    },
+    {
+      "edition": "18. (2017)",
+      "date": "17. 3. 2018",
+      "broadcast_time": "20:30",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "28,7%",
+      "viewers_12_54": "330 tis.",
+      "share_12_plus": "31,0%",
+      "viewers_12_plus": "629 tis."
+    },
+    {
+      "edition": "19. (2018)",
+      "date": "13. 4. 2019",
+      "broadcast_time": "20:30",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "1. miesto",
+      "weekly_rank": "2. miesto",
+      "share_12_54": "30,8%",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "33,2%",
+      "viewers_12_plus": "627 tis."
+    },
+    {
+      "edition": "20. (2019)",
+      "date": "5. 9. 2020",
+      "broadcast_time": "20:20",
+      "tv_station": "RTVS: 1",
+      "daily_rank": "nedostupné",
+      "weekly_rank": "nedostupné",
+      "share_12_54": "19,3%",
+      "viewers_12_54": "nedostupné",
+      "share_12_plus": "24,2%",
+      "viewers_12_plus": "418 tis."
+    }
+  ],
+  "meta": {
+    "title": "Osobnosť televíznej obrazovky (OTO) – ročníky a sledovanosť - Free Download",
+    "description": "Prehľad ročníkov slovenskej televíznej ankety Osobnosť televíznej obrazovky (OTO) s dátumom vysielania, televíznou stanicou a údajmi o sledovanosti. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Osobnosť televíznej obrazovky (OTO) – ročníky a sledovanosť | ListBase",
+    "seo_description": "Download Osobnosť televíznej obrazovky (OTO) – ročníky a sledovanosť — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
