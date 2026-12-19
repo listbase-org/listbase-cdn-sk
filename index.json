@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-18T02:21:12.372Z",
-  "total_datasets": 575,
-  "total_records": 290418,
+  "generated": "2026-12-19T02:10:19.959Z",
+  "total_datasets": 576,
+  "total_records": 291263,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1786,6 +1786,34 @@
         "xlsx": {
           "name": "sk-osm-skoly_SK.xlsx",
           "size": 73420
+        }
+      }
+    },
+    {
+      "id": "sk-profesori-vysokych-skol-2010-2019",
+      "name": "Slovenskí vysokoškolskí profesori vymenovaní v rokoch 2010 – 2019",
+      "category": "education",
+      "record_count": 845,
+      "columns": [
+        "title_before",
+        "name",
+        "title_after",
+        "faculty",
+        "university",
+        "field",
+        "appointment_date"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovensk%C3%BDch_vysoko%C5%A1kolsk%C3%BDch_profesorov%2C_vymenovan%C3%BDch_v_rokoch_2010_%E2%80%93_2019",
+      "updated": "2026-12",
+      "size": 238246,
+      "files": {
+        "csv": {
+          "name": "sk-profesori-vysokych-skol-2010-2019_SK.csv",
+          "size": 105825
+        },
+        "xlsx": {
+          "name": "sk-profesori-vysokych-skol-2010-2019_SK.xlsx",
+          "size": 43871
         }
       }
     },
