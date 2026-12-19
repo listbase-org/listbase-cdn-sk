@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-19T02:10:31.914Z",
-  "total_datasets": 577,
-  "total_records": 291475,
+  "generated": "2026-12-19T02:10:42.907Z",
+  "total_datasets": 578,
+  "total_records": 291762,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6333,6 +6333,31 @@
         "xlsx": {
           "name": "sk-slovenski-basnici_SK.xlsx",
           "size": 14379
+        }
+      }
+    },
+    {
+      "id": "sk-slovenski-prozaici",
+      "name": "Slovenskí prozaici podľa literárnych období",
+      "category": "language",
+      "record_count": 287,
+      "columns": [
+        "name",
+        "life_years",
+        "period",
+        "note"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovensk%C3%BDch_prozaikov",
+      "updated": "2026-12",
+      "size": 45476,
+      "files": {
+        "csv": {
+          "name": "sk-slovenski-prozaici_SK.csv",
+          "size": 20884
+        },
+        "xlsx": {
+          "name": "sk-slovenski-prozaici_SK.xlsx",
+          "size": 16451
         }
       }
     },
