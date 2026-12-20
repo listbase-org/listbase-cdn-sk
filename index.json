@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-19T02:10:42.907Z",
-  "total_datasets": 578,
-  "total_records": 291762,
+  "generated": "2026-12-20T02:16:24.165Z",
+  "total_datasets": 579,
+  "total_records": 293048,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -14465,6 +14465,31 @@
         "xlsx": {
           "name": "sk-biotopy-slovenska_SK.xlsx",
           "size": 13875
+        }
+      }
+    },
+    {
+      "id": "sk-chranene-rastliny",
+      "name": "Chránené rastliny na Slovensku a ich spoločenská hodnota",
+      "category": "science",
+      "record_count": 1286,
+      "columns": [
+        "note",
+        "scientific_name",
+        "slovak_name",
+        "social_value_eur"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 210557,
+      "files": {
+        "csv": {
+          "name": "sk-chranene-rastliny_SK.csv",
+          "size": 79282
+        },
+        "xlsx": {
+          "name": "sk-chranene-rastliny_SK.xlsx",
+          "size": 58295
         }
       }
     },
