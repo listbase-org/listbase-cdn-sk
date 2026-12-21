@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-21T02:22:46.453Z",
-  "total_datasets": 582,
-  "total_records": 293640,
+  "generated": "2026-12-21T02:23:01.353Z",
+  "total_datasets": 583,
+  "total_records": 293650,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -2487,6 +2487,32 @@
         "xlsx": {
           "name": "sk-osobnost-televiznej-obrazovky-rocniky_SK.xlsx",
           "size": 8217
+        }
+      }
+    },
+    {
+      "id": "sk-pocuvanost-rozhlasovych-stanic",
+      "name": "Počúvanosť rozhlasových staníc na Slovensku",
+      "category": "entertainment",
+      "record_count": 10,
+      "columns": [
+        "rank",
+        "station",
+        "listenership_pct",
+        "listeners",
+        "share_pct"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_rozhlasov%C3%BDch_stan%C3%ADc_na_Slovensku",
+      "updated": "2026-12",
+      "size": 3268,
+      "files": {
+        "csv": {
+          "name": "sk-pocuvanost-rozhlasovych-stanic_SK.csv",
+          "size": 480
+        },
+        "xlsx": {
+          "name": "sk-pocuvanost-rozhlasovych-stanic_SK.xlsx",
+          "size": 7123
         }
       }
     },

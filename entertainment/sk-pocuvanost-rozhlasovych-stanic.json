@@ -1,0 +1,121 @@
+{
+  "id": "sk-pocuvanost-rozhlasovych-stanic",
+  "name": "Počúvanosť rozhlasových staníc na Slovensku",
+  "title": "Počúvanosť rozhlasových staníc na Slovensku",
+  "description": "Rebríček slovenských rozhlasových staníc podľa počúvanosti, počtu poslucháčov a podielu na trhu.",
+  "category": "entertainment",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_rozhlasov%C3%BDch_stan%C3%ADc_na_Slovensku",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_rozhlasov%C3%BDch_stan%C3%ADc_na_Slovensku",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "listenership_pct",
+      "label": "Listenership Pct",
+      "type": "number"
+    },
+    {
+      "key": "listeners",
+      "label": "Listeners",
+      "type": "number"
+    },
+    {
+      "key": "share_pct",
+      "label": "Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "station": "Rádio Expres",
+      "listenership_pct": 14.26,
+      "listeners": 630304,
+      "share_pct": 21.53
+    },
+    {
+      "rank": 2,
+      "station": "Rádio Slovensko",
+      "listenership_pct": 10.29,
+      "listeners": 454982,
+      "share_pct": 14.07
+    },
+    {
+      "rank": 3,
+      "station": "Fun Rádio",
+      "listenership_pct": 9.82,
+      "listeners": 433940,
+      "share_pct": 15.82
+    },
+    {
+      "rank": 4,
+      "station": "Rádio Europa 2",
+      "listenership_pct": 9.31,
+      "listeners": 411565,
+      "share_pct": 11.53
+    },
+    {
+      "rank": 5,
+      "station": "Rádio Vlna",
+      "listenership_pct": 8.01,
+      "listeners": 354154,
+      "share_pct": 11.58
+    },
+    {
+      "rank": 6,
+      "station": "Rádio Melody",
+      "listenership_pct": 6.08,
+      "listeners": 268584,
+      "share_pct": 9.55
+    },
+    {
+      "rank": 7,
+      "station": "Rádio Regina",
+      "listenership_pct": 3.77,
+      "listeners": 166580,
+      "share_pct": 3.63
+    },
+    {
+      "rank": 8,
+      "station": "Rádio Lumen",
+      "listenership_pct": 1.72,
+      "listeners": 75882,
+      "share_pct": ""
+    },
+    {
+      "rank": 9,
+      "station": "Rádio FM",
+      "listenership_pct": 1.65,
+      "listeners": 73087,
+      "share_pct": ""
+    },
+    {
+      "rank": 10,
+      "station": "Rádio Devín",
+      "listenership_pct": 1.49,
+      "listeners": 65917,
+      "share_pct": ""
+    }
+  ],
+  "meta": {
+    "title": "Počúvanosť rozhlasových staníc na Slovensku - Free Download",
+    "description": "Rebríček slovenských rozhlasových staníc podľa počúvanosti, počtu poslucháčov a podielu na trhu. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Počúvanosť rozhlasových staníc na Slovensku | ListBase",
+    "seo_description": "Download Počúvanosť rozhlasových staníc na Slovensku — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_rozhlasov%C3%BDch_stan%C3%ADc_na_Slovensku"
+    ]
+  }
+}
