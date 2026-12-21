@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-20T02:16:33.442Z",
-  "total_datasets": 580,
-  "total_records": 293510,
+  "generated": "2026-12-21T02:22:35.478Z",
+  "total_datasets": 581,
+  "total_records": 293622,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6135,6 +6135,29 @@
         "xlsx": {
           "name": "sk-vladcovia-slovenska_SK.xlsx",
           "size": 7622
+        }
+      }
+    },
+    {
+      "id": "sk-vypalene-obce-druha-svetova-vojna",
+      "name": "Obce vypálené na Slovensku počas druhej svetovej vojny",
+      "category": "history",
+      "record_count": 112,
+      "columns": [
+        "no",
+        "place"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_obc%C3%AD_vyp%C3%A1len%C3%BDch_na_Slovensku_po%C4%8Das_druhej_svetovej_vojny",
+      "updated": "2026-12",
+      "size": 8591,
+      "files": {
+        "csv": {
+          "name": "sk-vypalene-obce-druha-svetova-vojna_SK.csv",
+          "size": 2474
+        },
+        "xlsx": {
+          "name": "sk-vypalene-obce-druha-svetova-vojna_SK.xlsx",
+          "size": 9104
         }
       }
     },
