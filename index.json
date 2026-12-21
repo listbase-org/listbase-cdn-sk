@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-21T02:22:35.478Z",
-  "total_datasets": 581,
-  "total_records": 293622,
+  "generated": "2026-12-21T02:22:46.453Z",
+  "total_datasets": 582,
+  "total_records": 293640,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -5857,6 +5857,29 @@
         "xlsx": {
           "name": "sk-stredna-dlzka-zivota-podla-regionov_SK.xlsx",
           "size": 8381
+        }
+      }
+    },
+    {
+      "id": "sk-zdravotne-poistovne",
+      "name": "Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté",
+      "category": "health",
+      "record_count": 18,
+      "columns": [
+        "no",
+        "health_insurer"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zdravotn%C3%A9_poistenie",
+      "updated": "2026-12",
+      "size": 3362,
+      "files": {
+        "csv": {
+          "name": "sk-zdravotne-poistovne_SK.csv",
+          "size": 924
+        },
+        "xlsx": {
+          "name": "sk-zdravotne-poistovne_SK.xlsx",
+          "size": 7219
         }
       }
     },

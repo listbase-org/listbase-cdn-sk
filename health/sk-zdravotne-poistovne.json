@@ -1,0 +1,108 @@
+{
+  "id": "sk-zdravotne-poistovne",
+  "name": "Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté",
+  "title": "Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté",
+  "description": "Zoznam zdravotných poisťovní pôsobiacich na Slovensku od vzniku systému viacerých poisťovní, vrátane zaniknutých a zlúčených poisťovní.",
+  "category": "health",
+  "source": "https://sk.wikipedia.org/wiki/Zdravotn%C3%A9_poistenie",
+  "source_url": "https://sk.wikipedia.org/wiki/Zdravotn%C3%A9_poistenie",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "health_insurer",
+      "label": "Health Insurer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "health_insurer": "Národná poisťovňa – Správa fondu zdravotného poistenia"
+    },
+    {
+      "no": 2,
+      "health_insurer": "Poisťovňa Ministerstva vnútra SR"
+    },
+    {
+      "no": 3,
+      "health_insurer": "Vojenská zdravotná poisťovňa"
+    },
+    {
+      "no": 4,
+      "health_insurer": "GARANT Železničiarska zdravotná poisťovňa"
+    },
+    {
+      "no": 5,
+      "health_insurer": "APOLLO Chemická zdravotná poisťovňa"
+    },
+    {
+      "no": 6,
+      "health_insurer": "Zdravotná poisťovňa – Vzájomná životná poisťovňa"
+    },
+    {
+      "no": 7,
+      "health_insurer": "Občianska zdravotná poisťovňa ISTOTA"
+    },
+    {
+      "no": 8,
+      "health_insurer": "SIDERIA – Slovenská hutnícka zdravotná poisťovňa"
+    },
+    {
+      "no": 9,
+      "health_insurer": "Zdravotná poisťovňa Perspektíva"
+    },
+    {
+      "no": 10,
+      "health_insurer": "DRUZAP Družstevná zdravotná poisťovňa"
+    },
+    {
+      "no": 11,
+      "health_insurer": "Zdravotná poisťovňa Medipharma"
+    },
+    {
+      "no": 12,
+      "health_insurer": "Prvá Východoslovenská zdravotná poisťovňa"
+    },
+    {
+      "no": 13,
+      "health_insurer": "Družstevná zdravotná poisťovňa Perspektíva"
+    },
+    {
+      "no": 14,
+      "health_insurer": "Združená zamestnanecká zdravotná poisťovňa SIDERIA – ISTOTA"
+    },
+    {
+      "no": 15,
+      "health_insurer": "Spoločná zdravotná poisťovňa"
+    },
+    {
+      "no": 16,
+      "health_insurer": "Všeobecná zdravotná poisťovňa"
+    },
+    {
+      "no": 17,
+      "health_insurer": "Union zdravotná poisťovňa"
+    },
+    {
+      "no": 18,
+      "health_insurer": "Dôvera zdravotná poisťovňa"
+    }
+  ],
+  "meta": {
+    "title": "Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté - Free Download",
+    "description": "Zoznam zdravotných poisťovní pôsobiacich na Slovensku od vzniku systému viacerých poisťovní, vrátane zaniknutých a zlúčených poisťovní. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté | ListBase",
+    "seo_description": "Download Zdravotné poisťovne na Slovensku – súčasné aj zaniknuté — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zdravotn%C3%A9_poistenie"
+    ]
+  }
+}
