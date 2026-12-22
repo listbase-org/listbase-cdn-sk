@@ -1,0 +1,718 @@
+{
+  "id": "sk-slovenske-zvazy",
+  "name": "Slovenské zväzy",
+  "title": "Slovenské zväzy",
+  "description": "Zoznam slovenských zväzov podľa oblastí (šport, chovateľstvo, družstvá, gastronómia a ďalšie), s prípadnou skratkou.",
+  "category": "society",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_zväzov",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_zväzov",
+  "updated": "2026-12",
+  "record_count": 112,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Slovenský zväz bytových družstiev",
+      "abbreviation": "SZBD",
+      "group": "Družstvá",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz spotrebných družstiev",
+      "abbreviation": "SZSD",
+      "group": "Družstvá",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz výrobných družstiev",
+      "abbreviation": "SZVD",
+      "group": "Družstvá",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz chovateľov anglického plnokrvníka",
+      "abbreviation": "",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz chovateľov",
+      "abbreviation": "SZCH",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz chovateľov mačiek",
+      "abbreviation": "",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz chovateľov poštových holubov",
+      "abbreviation": "SZCHPH",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovensky zväz chovateľov a priateľov huculskych koni",
+      "abbreviation": "",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz včelárov",
+      "abbreviation": "SZV",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Zväz chovateľov slovenského strakatého dobytka",
+      "abbreviation": "",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Zväz športovej kynológie Slovenskej republiky",
+      "abbreviation": "",
+      "group": "Chovateľstvo",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz kuchárov a cukrárov",
+      "abbreviation": "SZKC",
+      "group": "Gastronómia",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz pekárov, cukrárov a cestovinárov",
+      "abbreviation": "SZPCC",
+      "group": "Gastronómia",
+      "note": ""
+    },
+    {
+      "name": "Slovenský atletický zväz",
+      "abbreviation": "SAZ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský biliardový zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský curlingový zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský futbalový zväz",
+      "abbreviation": "SFZ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský krasokorčuliarsky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský lukostrelecký zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský lyžiarsky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský rýchlokorčuliarsky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský stolnotenisový zväz",
+      "abbreviation": "SSTZ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský strelecký zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský šachový zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský šermiarsky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský tenisový zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský veslársky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský volejbalový zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zápasnícky zväz",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz biatlonu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz bedmintonu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz bobistov",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz cyklistiky",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz dráhového golfu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz hádzanej",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz florbalu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz jachtingu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz judo",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz kanoistiky na divokej vode",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz karate",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz kickboxu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz kulturistiky, fitness a bodyfitness",
+      "abbreviation": "SZKFB",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz Kyokushin Budo Kai",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz ľadového hokeja",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz minikár",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz moderného a módneho tanca",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz moderného päťboja",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz modernej gymnastiky",
+      "abbreviation": "SZMG",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz Mölkky",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz nepočujúcich športovcov",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz orientačných športov",
+      "abbreviation": "SZOŠ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz pozemného hokeja",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz psích záprahov",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz rekreačnej telesnej výchovy a športu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz rýchlostnej kanoistiky",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz sánkarov",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz športovcov s mentálnym postihnutím",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz taekwon-do ITF",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz tanečného športu",
+      "abbreviation": "SZTŠ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz technických športov",
+      "abbreviation": "SZTŠ",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz telesne postihnutých športovcov",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vodného lyžovania",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vodného motorizmu",
+      "abbreviation": "SZVM",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vodného póla",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vodného slalomu a zjazdu",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vzpierania",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Zväz potápačov Slovenska",
+      "abbreviation": "",
+      "group": "Šport",
+      "note": ""
+    },
+    {
+      "name": "Slovenský elektrotechnický zväz",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský mliekarenský zväz",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský poľovnícky zväz",
+      "abbreviation": "SPZ",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský živnostenský zväz",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz astronómov amatérov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz geodetov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz hádankárov a krížovkárov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz hráčov guličiek",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz mariášových klubov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz novinárov",
+      "abbreviation": "SZN",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz olejninárov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz ochrancov prírody a krajiny",
+      "abbreviation": "SZOPK",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz podnikateľov v doprave",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz pokrokových novinárov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz pre dojaciu techniku",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz pre chladiacu a klimatizačnú techniku",
+      "abbreviation": "SZCHKT",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz protifašistických bojovníkov",
+      "abbreviation": "SZPB",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz prvovýrobcov mlieka",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz rádioamatérov",
+      "abbreviation": "SZR",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský rybársky zväz – názov Slovenský zväz rybárov (1957 – 1990 )",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz sclerosis multiplex",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz sluchovo postihnutých",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz spracovateľov mäsa",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz stavebných inžinierov",
+      "abbreviation": "SZSI",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz syfilitikov",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz telesne postihnutých",
+      "abbreviation": "SZTP",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vidieckej turistiky a agroturistiky",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz vojakov v zálohe",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz výrobcov tepla",
+      "abbreviation": "SZVT",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz záhradkárov",
+      "abbreviation": "SZZ",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Slovenský zväz zdravotne postihnutých",
+      "abbreviation": "SZZP",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz československo-sovietskeho priateľstva",
+      "abbreviation": "ZČSP",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz chemického a farmaceutického priemyslu Slovenskej republiky",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz pre spoluprácu s armádou (Zväzarm) (1951 – 1989 )",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz priemyslu Slovenska",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských architektov (1945 – 1990)",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských dramatických umelcov",
+      "abbreviation": "ZSDU",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských filatelistov",
+      "abbreviation": "SZF",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských liečebných kúpeľov a žriediel",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských spisovateľov (od roku 1949 – do roku 1990)",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz slovenských vedecko-technických spoločností",
+      "abbreviation": "ZSVTS",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz stavebných podnikateľov Slovenska",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz strojárskeho priemyslu Slovenskej republiky",
+      "abbreviation": "ZSP SR",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz vojakov Slovenskej republiky",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    },
+    {
+      "name": "Zväz zamestnávateľov energetiky",
+      "abbreviation": "",
+      "group": "Ďalšie",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Slovenské zväzy - Free Download",
+    "description": "Zoznam slovenských zväzov podľa oblastí (šport, chovateľstvo, družstvá, gastronómia a ďalšie), s prípadnou skratkou. Contains 112 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenské zväzy | ListBase",
+    "seo_description": "Download Slovenské zväzy — 112 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 112 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_slovenských_zväzov"
+    ]
+  }
+}

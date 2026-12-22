@@ -1,0 +1,170 @@
+{
+  "id": "sk-vlady-slovenskej-republiky",
+  "name": "Vlády Slovenskej republiky",
+  "title": "Vlády Slovenskej republiky",
+  "description": "Zoznam vlád Slovenskej republiky od roku 1989 s funkčným obdobím (od – do) a počtom dní vo funkcii.",
+  "category": "politics",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_vlád_Slovenskej_republiky",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_vlád_Slovenskej_republiky",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "government",
+      "label": "Government",
+      "type": "string"
+    },
+    {
+      "key": "from",
+      "label": "From",
+      "type": "string"
+    },
+    {
+      "key": "to",
+      "label": "To",
+      "type": "string"
+    },
+    {
+      "key": "days",
+      "label": "Days",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "government": "Vláda Milana Čiča",
+      "from": "12. december 1989",
+      "to": "26. jún 1990",
+      "days": 197
+    },
+    {
+      "order": 2,
+      "government": "Prvá vláda Vladimíra Mečiara",
+      "from": "27. jún 1990",
+      "to": "22. apríl 1991",
+      "days": 300
+    },
+    {
+      "order": 3,
+      "government": "Vláda Jána Čarnogurského",
+      "from": "23. apríl 1991",
+      "to": "24. jún 1992",
+      "days": 429
+    },
+    {
+      "order": 4,
+      "government": "Druhá vláda Vladimíra Mečiara",
+      "from": "24. jún 1992",
+      "to": "15. marec 1994",
+      "days": 630
+    },
+    {
+      "order": 5,
+      "government": "Vláda Jozefa Moravčíka",
+      "from": "15. marec 1994",
+      "to": "13. december 1994",
+      "days": 274
+    },
+    {
+      "order": 6,
+      "government": "Tretia vláda Vladimíra Mečiara",
+      "from": "13. december 1994",
+      "to": "30. október 1998",
+      "days": 1418
+    },
+    {
+      "order": 7,
+      "government": "Prvá vláda Mikuláša Dzurindu",
+      "from": "30. október 1998",
+      "to": "15. október 2002",
+      "days": 1447
+    },
+    {
+      "order": 8,
+      "government": "Druhá vláda Mikuláša Dzurindu",
+      "from": "16. október 2002",
+      "to": "4. júl 2006",
+      "days": 1358
+    },
+    {
+      "order": 9,
+      "government": "Prvá vláda Roberta Fica",
+      "from": "4. júl 2006",
+      "to": "8. júl 2010",
+      "days": 1466
+    },
+    {
+      "order": 10,
+      "government": "Vláda Ivety Radičovej",
+      "from": "8. júl 2010",
+      "to": "4. apríl 2012",
+      "days": 637
+    },
+    {
+      "order": 11,
+      "government": "Druhá vláda Roberta Fica",
+      "from": "4. apríl 2012",
+      "to": "23. marec 2016",
+      "days": 1450
+    },
+    {
+      "order": 12,
+      "government": "Tretia vláda Roberta Fica",
+      "from": "23. marec 2016",
+      "to": "22. marec 2018",
+      "days": 730
+    },
+    {
+      "order": 13,
+      "government": "Vláda Petra Pellegriniho",
+      "from": "22. marec 2018",
+      "to": "21. marec 2020",
+      "days": 731
+    },
+    {
+      "order": 14,
+      "government": "Vláda Igora Matoviča",
+      "from": "21. marec 2020",
+      "to": "1. apríl 2021",
+      "days": 377
+    },
+    {
+      "order": 15,
+      "government": "Vláda Eduarda Hegera",
+      "from": "1. apríl 2021",
+      "to": "15. máj 2023",
+      "days": 775
+    },
+    {
+      "order": 16,
+      "government": "Vláda Ľudovíta Ódora",
+      "from": "15. máj 2023",
+      "to": "25. október 2023",
+      "days": 163
+    },
+    {
+      "order": 17,
+      "government": "Štvrtá vláda Roberta Fica",
+      "from": "25. október 2023",
+      "to": "súčasnosť",
+      "days": 1154
+    }
+  ],
+  "meta": {
+    "title": "Vlády Slovenskej republiky - Free Download",
+    "description": "Zoznam vlád Slovenskej republiky od roku 1989 s funkčným obdobím (od – do) a počtom dní vo funkcii. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vlády Slovenskej republiky | ListBase",
+    "seo_description": "Download Vlády Slovenskej republiky — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_vlád_Slovenskej_republiky"
+    ]
+  }
+}

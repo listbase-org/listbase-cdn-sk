@@ -1,0 +1,986 @@
+{
+  "id": "sk-slovenski-hokejisti-v-nhl",
+  "name": "Slovenskí hokejisti v NHL",
+  "title": "Slovenskí hokejisti v NHL",
+  "description": "Slovenskí hokejisti (korčuliari), ktorí hrali v NHL, zoradení podľa počtu získaných bodov, s tímami, sezónami, počtom zápasov, gólov a asistencií.",
+  "category": "sports",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_hokejistov_v_NHL",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_hokejistov_v_NHL",
+  "updated": "2026-12",
+  "record_count": 92,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "teams",
+      "label": "Teams",
+      "type": "string"
+    },
+    {
+      "key": "seasons",
+      "label": "Seasons",
+      "type": "string"
+    },
+    {
+      "key": "games",
+      "label": "Games",
+      "type": "number"
+    },
+    {
+      "key": "goals",
+      "label": "Goals",
+      "type": "number"
+    },
+    {
+      "key": "assists",
+      "label": "Assists",
+      "type": "number"
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "–",
+      "name": "Stan Mikita",
+      "teams": "Chicago Blackhawks",
+      "seasons": "1958–1980",
+      "games": 1394,
+      "goals": 541,
+      "assists": 926,
+      "points": 1467
+    },
+    {
+      "rank": 1,
+      "name": "Peter Šťastný",
+      "teams": "Quebec Nordiques New Jersey Devils St. Louis Blues",
+      "seasons": "1980–1995",
+      "games": 977,
+      "goals": 450,
+      "assists": 789,
+      "points": 1239
+    },
+    {
+      "rank": 2,
+      "name": "Marián Hossa",
+      "teams": "Ottawa Senators Atlanta Thrashers Pittsburgh Penguins Detroit Red Wings Chicago Blackhawks",
+      "seasons": "1997–2017",
+      "games": 1309,
+      "goals": 525,
+      "assists": 609,
+      "points": 1134
+    },
+    {
+      "rank": 3,
+      "name": "Peter Bondra",
+      "teams": "Washington Capitals Ottawa Senators Atlanta Thrashers Chicago Blackhawks",
+      "seasons": "1990–2007",
+      "games": 1081,
+      "goals": 503,
+      "assists": 389,
+      "points": 892
+    },
+    {
+      "rank": 4,
+      "name": "Marián Gáborík",
+      "teams": "Minnesota Wild New York Rangers Columbus Blue Jackets Los Angeles Kings Ottawa Senators",
+      "seasons": "2000–2018",
+      "games": 1035,
+      "goals": 407,
+      "assists": 408,
+      "points": 815
+    },
+    {
+      "rank": 5,
+      "name": "Pavol Demitra",
+      "teams": "Ottawa Senators St. Louis Blues Los Angeles Kings Minnesota Wild Vancouver Canucks",
+      "seasons": "1993–2010",
+      "games": 848,
+      "goals": 304,
+      "assists": 464,
+      "points": 768
+    },
+    {
+      "rank": 6,
+      "name": "Miroslav Šatan",
+      "teams": "Edmonton Oilers Buffalo Sabres New York Islanders Pittsburgh Penguins Boston Bruins",
+      "seasons": "1995–2010",
+      "games": 1050,
+      "goals": 363,
+      "assists": 372,
+      "points": 735
+    },
+    {
+      "rank": 7,
+      "name": "Žigmund Pálffy",
+      "teams": "New York Islanders Los Angeles Kings Pittsburgh Penguins",
+      "seasons": "1993–2006",
+      "games": 684,
+      "goals": 329,
+      "assists": 384,
+      "points": 713
+    },
+    {
+      "rank": 8,
+      "name": "Zdeno Chára",
+      "teams": "New York Islanders Ottawa Senators Boston Bruins Washington Capitals",
+      "seasons": "1997–2022",
+      "games": 1680,
+      "goals": 209,
+      "assists": 471,
+      "points": 680
+    },
+    {
+      "rank": 9,
+      "name": "Jozef Stümpel",
+      "teams": "Boston Bruins Los Angeles Kings Florida Panthers",
+      "seasons": "1991–2008",
+      "games": 957,
+      "goals": 196,
+      "assists": 481,
+      "points": 677
+    },
+    {
+      "rank": 10,
+      "name": "Anton Šťastný",
+      "teams": "Quebec Nordiques",
+      "seasons": "1980–1989",
+      "games": 650,
+      "goals": 252,
+      "assists": 384,
+      "points": 636
+    },
+    {
+      "rank": 11,
+      "name": "Ľubomír Višňovský",
+      "teams": "Los Angeles Kings Edmonton Oilers Anaheim Ducks New York Islanders",
+      "seasons": "2000–2015",
+      "games": 883,
+      "goals": 128,
+      "assists": 367,
+      "points": 495
+    },
+    {
+      "rank": 12,
+      "name": "Michal Handzuš",
+      "teams": "St. Louis Blues Phoenix Coyotes Philadelphia Flyers Chicago Blackhawks Los Angeles Kings San Jose Sharks",
+      "seasons": "1998–2014",
+      "games": 1010,
+      "goals": 185,
+      "assists": 298,
+      "points": 483
+    },
+    {
+      "rank": 13,
+      "name": "Tomáš Tatar",
+      "teams": "Detroit Red Wings Vegas Golden Knights Montreal Canadiens New Jersey Devils Colorado Avalanche Seattle Kraken",
+      "seasons": "2010–2025",
+      "games": 853,
+      "goals": 220,
+      "assists": 259,
+      "points": 479
+    },
+    {
+      "rank": 14,
+      "name": "Richard Zedník",
+      "teams": "Washington Capitals Montreal Canadiens New York Islanders Florida Panthers",
+      "seasons": "1995–2009",
+      "games": 745,
+      "goals": 199,
+      "assists": 179,
+      "points": 378
+    },
+    {
+      "rank": 15,
+      "name": "Róbert Švehla",
+      "teams": "Florida Panthers Toronto Maple Leafs",
+      "seasons": "1994–2003",
+      "games": 655,
+      "goals": 68,
+      "assists": 267,
+      "points": 335
+    },
+    {
+      "rank": 16,
+      "name": "Ladislav Nagy",
+      "teams": "St. Louis Blues Phoenix Coyotes Dallas Stars Los Angeles Kings",
+      "seasons": "1999–2008",
+      "games": 435,
+      "goals": 115,
+      "assists": 196,
+      "points": 311
+    },
+    {
+      "rank": 17,
+      "name": "Marián Šťastný",
+      "teams": "Quebec Nordiques Toronto Maple Leafs",
+      "seasons": "1981–1986",
+      "games": 322,
+      "goals": 121,
+      "assists": 173,
+      "points": 294
+    },
+    {
+      "rank": 18,
+      "name": "Peter Ihnačák",
+      "teams": "Toronto Maple Leafs",
+      "seasons": "1982–1990",
+      "games": 417,
+      "goals": 102,
+      "assists": 165,
+      "points": 267
+    },
+    {
+      "rank": 19,
+      "name": "Andrej Sekera",
+      "teams": "Buffalo Sabres Carolina Hurricanes Los Angeles Kings Edmonton Oilers Dallas Stars",
+      "seasons": "2006–2022",
+      "games": 842,
+      "goals": 51,
+      "assists": 202,
+      "points": 253
+    },
+    {
+      "rank": 20,
+      "name": "Andrej Meszároš",
+      "teams": "Ottawa Senators Tampa Bay Lightning Philadelphia Flyers Boston Bruins Buffalo Sabres",
+      "seasons": "2005–2015",
+      "games": 645,
+      "goals": 63,
+      "assists": 175,
+      "points": 238
+    },
+    {
+      "rank": 21,
+      "name": "Zdeno Cíger",
+      "teams": "New Jersey Devils Edmonton Oilers New York Rangers Tampa Bay Lightning",
+      "seasons": "1990–1996, 2001–2002",
+      "games": 352,
+      "goals": 94,
+      "assists": 134,
+      "points": 228
+    },
+    {
+      "rank": 22,
+      "name": "Richard Pánik",
+      "teams": "Tampa Bay Lightning Toronto Maple Leafs Chicago Blackhawks Arizona Coyotes Washington Capitals Detroit Red Wings New York Islanders",
+      "seasons": "2012–2022",
+      "games": 521,
+      "goals": 88,
+      "assists": 107,
+      "points": 195
+    },
+    {
+      "rank": 23,
+      "name": "Tomáš Kopecký",
+      "teams": "Detroit Red Wings Chicago Blackhawks Florida Panthers",
+      "seasons": "2005–2015",
+      "games": 578,
+      "goals": 68,
+      "assists": 106,
+      "points": 174
+    },
+    {
+      "rank": 24,
+      "name": "Marek Svatoš",
+      "teams": "Colorado Avalanche Nashville Predators Ottawa Senators",
+      "seasons": "2003–2011",
+      "games": 344,
+      "goals": 100,
+      "assists": 72,
+      "points": 172
+    },
+    {
+      "rank": 25,
+      "name": "Branko Radivojevič",
+      "teams": "Phoenix Coyotes Philadelphia Flyers Minnesota Wild",
+      "seasons": "2001–2008",
+      "games": 399,
+      "goals": 52,
+      "assists": 68,
+      "points": 120
+    },
+    {
+      "rank": 26,
+      "name": "Vladimír Országh",
+      "teams": "New York Islanders Nashville Predators St. Louis Blues",
+      "seasons": "1997–2000, 2001–2004, 2005–2006",
+      "games": 289,
+      "goals": 54,
+      "assists": 65,
+      "points": 119
+    },
+    {
+      "rank": 27,
+      "name": "Ľuboš Bartečko",
+      "teams": "St. Louis Blues Atlanta Thrashers",
+      "seasons": "1998–2003",
+      "games": 257,
+      "goals": 46,
+      "assists": 65,
+      "points": 111
+    },
+    {
+      "rank": 28,
+      "name": "Juraj Kolník",
+      "teams": "New York Islanders Florida Panthers",
+      "seasons": "2000–2007",
+      "games": 250,
+      "goals": 46,
+      "assists": 49,
+      "points": 95
+    },
+    {
+      "rank": 29,
+      "name": "Ronald Petrovický",
+      "teams": "Calgary Flames New York Rangers Atlanta Thrashers Pittsburgh Penguins",
+      "seasons": "2000–2007",
+      "games": 342,
+      "goals": 41,
+      "assists": 51,
+      "points": 92
+    },
+    {
+      "rank": 30,
+      "name": "Erik Černák",
+      "teams": "Tampa Bay Lightning",
+      "seasons": "2018– Súčasnosť",
+      "games": 365,
+      "goals": 20,
+      "assists": 68,
+      "points": 88
+    },
+    {
+      "rank": 31,
+      "name": "Milan Jurčina",
+      "teams": "Boston Bruins Washington Capitals Columbus Blue Jackets New York Islanders",
+      "seasons": "2005–2012",
+      "games": 430,
+      "goals": 22,
+      "assists": 59,
+      "points": 81
+    },
+    {
+      "rank": 32,
+      "name": "Ľubomír Sekeráš",
+      "teams": "Minnesota Wild Dallas Stars",
+      "seasons": "2000–2004",
+      "games": 213,
+      "goals": 18,
+      "assists": 53,
+      "points": 71
+    },
+    {
+      "rank": 33,
+      "name": "Radoslav Suchý",
+      "teams": "Phoenix Coyotes Columbus Blue Jackets",
+      "seasons": "1999–2006",
+      "games": 451,
+      "goals": 13,
+      "assists": 58,
+      "points": 71
+    },
+    {
+      "rank": 34,
+      "name": "Róbert Petrovický",
+      "teams": "Hartford Whalers Dallas Stars St. Louis Blues Tampa Bay Lightning New York Islanders",
+      "seasons": "1992–1997, 1998–2001",
+      "games": 208,
+      "goals": 27,
+      "assists": 38,
+      "points": 65
+    },
+    {
+      "rank": 35,
+      "name": "Marcel Hossa",
+      "teams": "Montreal Canadiens New York Rangers Phoenix Coyotes",
+      "seasons": "2001–2008",
+      "games": 237,
+      "goals": 31,
+      "assists": 30,
+      "points": 61
+    },
+    {
+      "rank": 36,
+      "name": "Juraj Slafkovský",
+      "teams": "Montreal Canadiens",
+      "seasons": "2022– Súčasnosť",
+      "games": 121,
+      "goals": 24,
+      "assists": 36,
+      "points": 60
+    },
+    {
+      "rank": 37,
+      "name": "Tomáš Surový",
+      "teams": "Pittsburgh Penguins",
+      "seasons": "2002–2006",
+      "games": 126,
+      "goals": 27,
+      "assists": 32,
+      "points": 59
+    },
+    {
+      "rank": 38,
+      "name": "Tomáš Jurčo",
+      "teams": "Detroit Red Wings Chicago Blackhawks Edmonton Oilers Vegas Golden Knights",
+      "seasons": "2013–2018, 2019–2021",
+      "games": 221,
+      "goals": 22,
+      "assists": 31,
+      "points": 53
+    },
+    {
+      "rank": 39,
+      "name": "Martin Fehérváry",
+      "teams": "Washington Capitals",
+      "seasons": "2019– Súčasnosť",
+      "games": 218,
+      "goals": 17,
+      "assists": 33,
+      "points": 50
+    },
+    {
+      "rank": 40,
+      "name": "Marko Daňo",
+      "teams": "Columbus Blue Jackets Chicago Blackhawks Winnipeg Jets Colorado Avalanche",
+      "seasons": "2014–2020",
+      "games": 141,
+      "goals": 19,
+      "assists": 26,
+      "points": 45
+    },
+    {
+      "rank": 41,
+      "name": "Adam Ružička",
+      "teams": "Calgary Flames Arizona Coyotes",
+      "seasons": "2020–2024",
+      "games": 117,
+      "goals": 14,
+      "assists": 26,
+      "points": 40
+    },
+    {
+      "rank": 42,
+      "name": "Martin Marinčin",
+      "teams": "Edmonton Oilers Toronto Maple Leafs",
+      "seasons": "2013–2020",
+      "games": 227,
+      "goals": 5,
+      "assists": 29,
+      "points": 34
+    },
+    {
+      "rank": 43,
+      "name": "Radovan Somík",
+      "teams": "Philadelphia Flyers",
+      "seasons": "2002–2004",
+      "games": 113,
+      "goals": 12,
+      "assists": 20,
+      "points": 32
+    },
+    {
+      "rank": 44,
+      "name": "Ivan Majeský",
+      "teams": "Florida Panthers Atlanta Thrashers Washington Capitals",
+      "seasons": "2002–2006",
+      "games": 202,
+      "goals": 8,
+      "assists": 23,
+      "points": 31
+    },
+    {
+      "rank": 45,
+      "name": "Marián Cisár",
+      "teams": "Nashville Predators",
+      "seasons": "1999–2002",
+      "games": 73,
+      "goals": 13,
+      "assists": 17,
+      "points": 30
+    },
+    {
+      "rank": 46,
+      "name": "Ivan Čiernik",
+      "teams": "Ottawa Senators Washington Capitals",
+      "seasons": "1997–1998, 2000–2004",
+      "games": 89,
+      "goals": 12,
+      "assists": 14,
+      "points": 26
+    },
+    {
+      "rank": 47,
+      "name": "Igor Liba",
+      "teams": "New York Rangers Los Angeles Kings",
+      "seasons": "1988–1989",
+      "games": 37,
+      "goals": 7,
+      "assists": 18,
+      "points": 25
+    },
+    {
+      "rank": 48,
+      "name": "Martin Pospíšil",
+      "teams": "Calgary Flames",
+      "seasons": "2023– Súčasnosť",
+      "games": 63,
+      "goals": 8,
+      "assists": 16,
+      "points": 24
+    },
+    {
+      "rank": 49,
+      "name": "Branislav Mezei",
+      "teams": "New York Islanders Florida Panthers",
+      "seasons": "2000–2008",
+      "games": 240,
+      "goals": 5,
+      "assists": 19,
+      "points": 24
+    },
+    {
+      "rank": 50,
+      "name": "Martin Cibák",
+      "teams": "Tampa Bay Lightning",
+      "seasons": "2001–2002, 2003–2006",
+      "games": 149,
+      "goals": 5,
+      "assists": 18,
+      "points": 23
+    },
+    {
+      "rank": 51,
+      "name": "Richard Lintner",
+      "teams": "Nashville Predators New York Rangers Pittsburgh Penguins",
+      "seasons": "1999–2001, 2002–2003",
+      "games": 112,
+      "goals": 8,
+      "assists": 12,
+      "points": 20
+    },
+    {
+      "rank": 52,
+      "name": "Šimon Nemec",
+      "teams": "New Jersey Devils Calgary Flames",
+      "seasons": "2023– Súčasnosť",
+      "games": 60,
+      "goals": 3,
+      "assists": 16,
+      "points": 19
+    },
+    {
+      "rank": 53,
+      "name": "Miroslav Ihnačák",
+      "teams": "Toronto Maple Leafs Detroit Red Wings",
+      "seasons": "1985–1987, 1988–1989",
+      "games": 56,
+      "goals": 8,
+      "assists": 9,
+      "points": 17
+    },
+    {
+      "rank": 54,
+      "name": "Štefan Ružička",
+      "teams": "Philadelphia Flyers",
+      "seasons": "2005–2008",
+      "games": 55,
+      "goals": 4,
+      "assists": 13,
+      "points": 17
+    },
+    {
+      "rank": 55,
+      "name": "Milan Bartovič",
+      "teams": "Buffalo Sabres Chicago Blackhawks",
+      "seasons": "2002–2004, 2005–2006",
+      "games": 50,
+      "goals": 3,
+      "assists": 14,
+      "points": 17
+    },
+    {
+      "rank": 56,
+      "name": "Martin Štrbák",
+      "teams": "Los Angeles Kings Pittsburgh Penguins",
+      "seasons": "2003–2004",
+      "games": 49,
+      "goals": 5,
+      "assists": 11,
+      "points": 16
+    },
+    {
+      "rank": 57,
+      "name": "Róbert Döme",
+      "teams": "Pittsburgh Penguins Calgary Flames",
+      "seasons": "1997–1998, 1999–2000, 2002–2003",
+      "games": 53,
+      "goals": 7,
+      "assists": 7,
+      "points": 14
+    },
+    {
+      "rank": 58,
+      "name": "Dušan Pašek",
+      "teams": "Minnesota North Stars",
+      "seasons": "1988–1989",
+      "games": 48,
+      "goals": 4,
+      "assists": 10,
+      "points": 14
+    },
+    {
+      "rank": 59,
+      "name": "Christián Jaroš",
+      "teams": "Ottawa Senators San Jose Sharks New Jersey Devils",
+      "seasons": "2017–2022",
+      "games": 94,
+      "goals": 1,
+      "assists": 13,
+      "points": 14
+    },
+    {
+      "rank": 60,
+      "name": "Jiří Bicek",
+      "teams": "New Jersey Devils",
+      "seasons": "2000–2004",
+      "games": 62,
+      "goals": 6,
+      "assists": 7,
+      "points": 13
+    },
+    {
+      "rank": 61,
+      "name": "Peter Cehlárik",
+      "teams": "Boston Bruins",
+      "seasons": "2016–2020",
+      "games": 40,
+      "goals": 5,
+      "assists": 6,
+      "points": 11
+    },
+    {
+      "rank": 62,
+      "name": "Peter Sejna",
+      "teams": "St. Louis Blues",
+      "seasons": "2002–2007",
+      "games": 48,
+      "goals": 6,
+      "assists": 4,
+      "points": 11
+    },
+    {
+      "rank": 63,
+      "name": "Peter Ölvecký",
+      "teams": "Minnesota Wild Nashville Predators",
+      "seasons": "2008–2010",
+      "games": 32,
+      "goals": 2,
+      "assists": 5,
+      "points": 7
+    },
+    {
+      "rank": 64,
+      "name": "Boris Valábik",
+      "teams": "Atlanta Thrashers",
+      "seasons": "2007–2010",
+      "games": 80,
+      "goals": 0,
+      "assists": 7,
+      "points": 7
+    },
+    {
+      "rank": 65,
+      "name": "Peter Bartoš",
+      "teams": "Minnesota Wild",
+      "seasons": "2000–2001",
+      "games": 13,
+      "goals": 4,
+      "assists": 2,
+      "points": 6
+    },
+    {
+      "rank": 66,
+      "name": "Marián Studenič",
+      "teams": "New Jersey Devils Dallas Stars Seattle Kraken",
+      "seasons": "2020– Súčasnosť",
+      "games": 46,
+      "goals": 3,
+      "assists": 3,
+      "points": 6
+    },
+    {
+      "rank": 67,
+      "name": "Peter Smrek",
+      "teams": "St. Louis Blues New York Rangers",
+      "seasons": "2000–2002",
+      "games": 28,
+      "goals": 2,
+      "assists": 4,
+      "points": 6
+    },
+    {
+      "rank": 68,
+      "name": "Jozef Balej",
+      "teams": "Montreal Canadiens New York Rangers Vancouver Canucks",
+      "seasons": "2003–2006",
+      "games": 18,
+      "goals": 1,
+      "assists": 5,
+      "points": 6
+    },
+    {
+      "rank": 69,
+      "name": "Andrej Nedorost",
+      "teams": "Columbus Blue Jackets",
+      "seasons": "2001–2004",
+      "games": 28,
+      "goals": 2,
+      "assists": 3,
+      "points": 5
+    },
+    {
+      "rank": 70,
+      "name": "Kristián Kudroč",
+      "teams": "Tampa Bay Lightning Florida Panthers",
+      "seasons": "2000–2002, 2003–2004",
+      "games": 26,
+      "goals": 2,
+      "assists": 2,
+      "points": 4
+    },
+    {
+      "rank": 71,
+      "name": "Miroslav Zálešák",
+      "teams": "San Jose Sharks",
+      "seasons": "2002–2004",
+      "games": 12,
+      "goals": 1,
+      "assists": 2,
+      "points": 3
+    },
+    {
+      "rank": 72,
+      "name": "Pavol Regenda",
+      "teams": "Anaheim Ducks San Jose Sharks",
+      "seasons": "2022–2026",
+      "games": 19,
+      "goals": 1,
+      "assists": 2,
+      "points": 3
+    },
+    {
+      "rank": 73,
+      "name": "Vladimír Mihálik",
+      "teams": "Tampa Bay Lightning",
+      "seasons": "2008–2010",
+      "games": 15,
+      "goals": 0,
+      "assists": 3,
+      "points": 3
+    },
+    {
+      "rank": 74,
+      "name": "Marek Hrivík",
+      "teams": "New York Rangers Calgary Flames",
+      "seasons": "2015–2018",
+      "games": 24,
+      "goals": 0,
+      "assists": 3,
+      "points": 3
+    },
+    {
+      "rank": 75,
+      "name": "Ľubomír Vaic",
+      "teams": "Vancouver Canucks",
+      "seasons": "1997–1998, 1999–2000",
+      "games": 9,
+      "goals": 1,
+      "assists": 1,
+      "points": 2
+    },
+    {
+      "rank": 76,
+      "name": "Miloš Kelemen",
+      "teams": "Arizona Coyotes",
+      "seasons": "2022– Súčasnosť",
+      "games": 24,
+      "goals": 1,
+      "assists": 1,
+      "points": 2
+    },
+    {
+      "rank": 77,
+      "name": "Jerguš Bača",
+      "teams": "Hartford Whalers",
+      "seasons": "1990–1992",
+      "games": 10,
+      "goals": 0,
+      "assists": 2,
+      "points": 2
+    },
+    {
+      "rank": 78,
+      "name": "Tomáš Malec",
+      "teams": "Carolina Hurricanes Ottawa Senators",
+      "seasons": "2002–2007",
+      "games": 46,
+      "goals": 0,
+      "assists": 2,
+      "points": 2
+    },
+    {
+      "rank": 79,
+      "name": "Mário Bližňák",
+      "teams": "Vancouver Canucks",
+      "seasons": "2009–2011",
+      "games": 6,
+      "goals": 1,
+      "assists": 0,
+      "points": 1
+    },
+    {
+      "rank": 80,
+      "name": "Andrej Podkonický",
+      "teams": "Florida Panthers Washington Capitals",
+      "seasons": "2000–2001, 2003–2004",
+      "games": 8,
+      "goals": 1,
+      "assists": 0,
+      "points": 1
+    },
+    {
+      "rank": 81,
+      "name": "Ivan Baranka",
+      "teams": "New York Rangers",
+      "seasons": "2007–2008",
+      "games": 1,
+      "goals": 0,
+      "assists": 1,
+      "points": 1
+    },
+    {
+      "rank": 82,
+      "name": "Roman Tvrdoň",
+      "teams": "Washington Capitals",
+      "seasons": "2003–2004",
+      "games": 9,
+      "goals": 0,
+      "assists": 1,
+      "points": 1
+    },
+    {
+      "rank": 83,
+      "name": "Ivan Droppa",
+      "teams": "Chicago Blackhawks",
+      "seasons": "1993–1994, 1995–1996",
+      "games": 19,
+      "goals": 0,
+      "assists": 1,
+      "points": 1
+    },
+    {
+      "rank": 84,
+      "name": "Jozef Čierny",
+      "teams": "Edmonton Oilers",
+      "seasons": "1993–1994",
+      "games": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 85,
+      "name": "Stanislav Gron",
+      "teams": "New Jersey Devils",
+      "seasons": "2000–2001",
+      "games": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 86,
+      "name": "Milan Kytnár",
+      "teams": "Edmonton Oilers",
+      "seasons": "2011–2012",
+      "games": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 87,
+      "name": "Patrik Koch",
+      "teams": "Arizona Coyotes",
+      "seasons": "2023– Súčasnosť",
+      "games": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 88,
+      "name": "Samuel Kňažko",
+      "teams": "Columbus Blue Jackets",
+      "seasons": "2022–2023",
+      "games": 2,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 89,
+      "name": "Jaroslav Obšut",
+      "teams": "St. Louis Blues Colorado Avalanche",
+      "seasons": "2000–2002",
+      "games": 7,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 90,
+      "name": "Ladislav Karabin",
+      "teams": "Pittsburgh Penguins",
+      "seasons": "1993–1994",
+      "games": 9,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    },
+    {
+      "rank": 91,
+      "name": "Radoslav Hecl",
+      "teams": "Buffalo Sabres",
+      "seasons": "2002–2003",
+      "games": 14,
+      "goals": 0,
+      "assists": 0,
+      "points": 0
+    }
+  ],
+  "meta": {
+    "title": "Slovenskí hokejisti v NHL - Free Download",
+    "description": "Slovenskí hokejisti (korčuliari), ktorí hrali v NHL, zoradení podľa počtu získaných bodov, s tímami, sezónami, počtom zápasov, gólov a asistencií. Contains 92 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenskí hokejisti v NHL | ListBase",
+    "seo_description": "Download Slovenskí hokejisti v NHL — 92 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 92 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_slovenských_hokejistov_v_NHL"
+    ]
+  }
+}

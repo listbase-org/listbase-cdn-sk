@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-21T02:23:01.353Z",
-  "total_datasets": 583,
-  "total_records": 293650,
+  "generated": "2026-12-22T02:09:54.303Z",
+  "total_datasets": 586,
+  "total_records": 293871,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -74,11 +74,11 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -7266,6 +7266,32 @@
         "xlsx": {
           "name": "sk-referenda-na-slovensku_SK.xlsx",
           "size": 8989
+        }
+      }
+    },
+    {
+      "id": "sk-vlady-slovenskej-republiky",
+      "name": "Vlády Slovenskej republiky",
+      "category": "politics",
+      "record_count": 17,
+      "columns": [
+        "order",
+        "government",
+        "from",
+        "to",
+        "days"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_vlád_Slovenskej_republiky",
+      "updated": "2026-12",
+      "size": 4380,
+      "files": {
+        "csv": {
+          "name": "sk-vlady-slovenskej-republiky_SK.csv",
+          "size": 1324
+        },
+        "xlsx": {
+          "name": "sk-vlady-slovenskej-republiky_SK.xlsx",
+          "size": 7581
         }
       }
     },
@@ -15052,6 +15078,31 @@
       }
     },
     {
+      "id": "sk-slovenske-zvazy",
+      "name": "Slovenské zväzy",
+      "category": "society",
+      "record_count": 112,
+      "columns": [
+        "name",
+        "abbreviation",
+        "group",
+        "note"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_zväzov",
+      "updated": "2026-12",
+      "size": 17028,
+      "files": {
+        "csv": {
+          "name": "sk-slovenske-zvazy_SK.csv",
+          "size": 6499
+        },
+        "xlsx": {
+          "name": "sk-slovenske-zvazy_SK.xlsx",
+          "size": 10356
+        }
+      }
+    },
+    {
       "id": "sk-sobase-a-rozvody-podla-rokov",
       "name": "Sobáše a rozvody na Slovensku podľa rokov (1999–2024)",
       "category": "society",
@@ -15342,6 +15393,35 @@
         "xlsx": {
           "name": "sk-slovenske-kluby-v-poharoch-uefa-zapasy_SK.xlsx",
           "size": 13444
+        }
+      }
+    },
+    {
+      "id": "sk-slovenski-hokejisti-v-nhl",
+      "name": "Slovenskí hokejisti v NHL",
+      "category": "sports",
+      "record_count": 92,
+      "columns": [
+        "rank",
+        "name",
+        "teams",
+        "seasons",
+        "games",
+        "goals",
+        "assists",
+        "points"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_slovenských_hokejistov_v_NHL",
+      "updated": "2026-12",
+      "size": 23684,
+      "files": {
+        "csv": {
+          "name": "sk-slovenski-hokejisti-v-nhl_SK.csv",
+          "size": 9554
+        },
+        "xlsx": {
+          "name": "sk-slovenski-hokejisti-v-nhl_SK.xlsx",
+          "size": 12581
         }
       }
     },
