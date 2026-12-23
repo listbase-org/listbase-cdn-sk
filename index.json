@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-23T02:29:08.146Z",
-  "total_datasets": 587,
-  "total_records": 294089,
+  "generated": "2026-12-23T02:29:17.514Z",
+  "total_datasets": 588,
+  "total_records": 294131,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6731,6 +6731,30 @@
         "xlsx": {
           "name": "sk-sudcovia-najvyssieho-spravneho-sudu_SK.xlsx",
           "size": 8826
+        }
+      }
+    },
+    {
+      "id": "sk-sudcovia-ustavneho-sudu",
+      "name": "Sudcovia Ústavného súdu Slovenskej republiky",
+      "category": "law",
+      "record_count": 42,
+      "columns": [
+        "meno",
+        "funkcne_obdobie",
+        "stav"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7706,
+      "files": {
+        "csv": {
+          "name": "sk-sudcovia-ustavneho-sudu_SK.csv",
+          "size": 3530
+        },
+        "xlsx": {
+          "name": "sk-sudcovia-ustavneho-sudu_SK.xlsx",
+          "size": 8163
         }
       }
     },
