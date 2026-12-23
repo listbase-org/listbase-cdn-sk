@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-22T02:09:54.303Z",
-  "total_datasets": 586,
-  "total_records": 293871,
+  "generated": "2026-12-23T02:29:08.146Z",
+  "total_datasets": 587,
+  "total_records": 294089,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6937,6 +6937,30 @@
         "xlsx": {
           "name": "sk-operni-speaci_SK.xlsx",
           "size": 12305
+        }
+      }
+    },
+    {
+      "id": "sk-radio-head-awards-vitazi",
+      "name": "Radio Head Awards – víťazi podľa ročníkov a kategórií (2008 – 2025)",
+      "category": "music",
+      "record_count": 218,
+      "columns": [
+        "rok",
+        "kategoria",
+        "vitaz"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 30331,
+      "files": {
+        "csv": {
+          "name": "sk-radio-head-awards-vitazi_SK.csv",
+          "size": 15335
+        },
+        "xlsx": {
+          "name": "sk-radio-head-awards-vitazi_SK.xlsx",
+          "size": 14099
         }
       }
     },
