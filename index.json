@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-23T02:29:17.514Z",
-  "total_datasets": 588,
-  "total_records": 294131,
+  "generated": "2026-12-23T02:29:26.689Z",
+  "total_datasets": 589,
+  "total_records": 294142,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3702,6 +3702,29 @@
         "xlsx": {
           "name": "sk-slovenske-jedla_SK.xlsx",
           "size": 8973
+        }
+      }
+    },
+    {
+      "id": "sk-slovenske-mineralne-vody",
+      "name": "Slovenské minerálne vody",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "nazov",
+        "popis"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3691,
+      "files": {
+        "csv": {
+          "name": "sk-slovenske-mineralne-vody_SK.csv",
+          "size": 2060
+        },
+        "xlsx": {
+          "name": "sk-slovenske-mineralne-vody_SK.xlsx",
+          "size": 7688
         }
       }
     },
