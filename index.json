@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-24T02:25:35.341Z",
-  "total_datasets": 590,
-  "total_records": 294148,
+  "generated": "2026-12-24T02:25:44.823Z",
+  "total_datasets": 591,
+  "total_records": 294160,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -15995,6 +15995,34 @@
         "xlsx": {
           "name": "sk-dni-stvrtroky-ery_SK.xlsx",
           "size": 7607
+        }
+      }
+    },
+    {
+      "id": "sk-historicke-ludove-nazvy-mesiacov",
+      "name": "Slovenské historické a ľudové názvy mesiacov",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "mesiac",
+        "nazov_1597_matej_hranica",
+        "novy_kalendar_1717",
+        "fandly",
+        "stur_1845",
+        "domova_pokladnica_1848",
+        "historicky_slovnik_slovenskeho_jazyka"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Mesiac_(časová_jednotka)",
+      "updated": "2026-12",
+      "size": 5864,
+      "files": {
+        "csv": {
+          "name": "sk-historicke-ludove-nazvy-mesiacov_SK.csv",
+          "size": 1126
+        },
+        "xlsx": {
+          "name": "sk-historicke-ludove-nazvy-mesiacov_SK.xlsx",
+          "size": 7676
         }
       }
     },

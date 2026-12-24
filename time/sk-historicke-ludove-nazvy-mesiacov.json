@@ -1,0 +1,169 @@
+{
+  "id": "sk-historicke-ludove-nazvy-mesiacov",
+  "name": "Slovenské historické a ľudové názvy mesiacov",
+  "title": "Slovenské historické a ľudové názvy mesiacov",
+  "description": "Historické a ľudové slovenské názvy mesiacov podľa prameňov: zoznam Mateja Hranicu z roku 1597, Nowý kalendář z roku 1717, Fándlyho hospodár, návrh Ľudovíta Štúra z roku 1845, Domová pokladnica z roku 1848 a Historický slovník slovenského jazyka.",
+  "category": "time",
+  "source": "https://sk.wikipedia.org/wiki/Mesiac_(časová_jednotka)",
+  "source_url": "https://sk.wikipedia.org/wiki/Mesiac_(časová_jednotka)",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "mesiac",
+      "label": "Mesiac",
+      "type": "string"
+    },
+    {
+      "key": "nazov_1597_matej_hranica",
+      "label": "Nazov 1597 Matej Hranica",
+      "type": "string"
+    },
+    {
+      "key": "novy_kalendar_1717",
+      "label": "Novy Kalendar 1717",
+      "type": "string"
+    },
+    {
+      "key": "fandly",
+      "label": "Fandly",
+      "type": "string"
+    },
+    {
+      "key": "stur_1845",
+      "label": "Stur 1845",
+      "type": "string"
+    },
+    {
+      "key": "domova_pokladnica_1848",
+      "label": "Domova Pokladnica 1848",
+      "type": "string"
+    },
+    {
+      "key": "historicky_slovnik_slovenskeho_jazyka",
+      "label": "Historicky Slovnik Slovenskeho Jazyka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mesiac": "január",
+      "nazov_1597_matej_hranica": "Welký Sečen",
+      "novy_kalendar_1717": "leden",
+      "fandly": "ledeň, hrubí sečeň",
+      "stur_1845": "Veľký Sečeň",
+      "domova_pokladnica_1848": "Velkí Sečeň",
+      "historicky_slovnik_slovenskeho_jazyka": "velkí sečen, leden"
+    },
+    {
+      "mesiac": "február",
+      "nazov_1597_matej_hranica": "Malý Sečen",
+      "novy_kalendar_1717": "unor",
+      "fandly": "unor, malí sečeň",
+      "stur_1845": "Malí Sečeň",
+      "domova_pokladnica_1848": "Malí Sečeň",
+      "historicky_slovnik_slovenskeho_jazyka": "malí sečen, unor"
+    },
+    {
+      "mesiac": "marec",
+      "nazov_1597_matej_hranica": "Brezon",
+      "novy_kalendar_1717": "březen",
+      "fandly": "brezeň",
+      "stur_1845": "Brezen",
+      "domova_pokladnica_1848": "Brezeň",
+      "historicky_slovnik_slovenskeho_jazyka": "březen, brezen, brezeň"
+    },
+    {
+      "mesiac": "apríl",
+      "nazov_1597_matej_hranica": "Dubon",
+      "novy_kalendar_1717": "duben",
+      "fandly": "dubeň",
+      "stur_1845": "Duben",
+      "domova_pokladnica_1848": "Dubeň",
+      "historicky_slovnik_slovenskeho_jazyka": "duben, dubeň"
+    },
+    {
+      "mesiac": "máj",
+      "nazov_1597_matej_hranica": "Mag",
+      "novy_kalendar_1717": "mag",
+      "fandly": "máj",
+      "stur_1845": "Kveten",
+      "domova_pokladnica_1848": "Traveň",
+      "historicky_slovnik_slovenskeho_jazyka": "maj"
+    },
+    {
+      "mesiac": "jún",
+      "nazov_1597_matej_hranica": "Turýči",
+      "novy_kalendar_1717": "čerwen",
+      "fandly": "červeň",
+      "stur_1845": "Lipen",
+      "domova_pokladnica_1848": "Lipeň",
+      "historicky_slovnik_slovenskeho_jazyka": "červen, červeň"
+    },
+    {
+      "mesiac": "júl",
+      "nazov_1597_matej_hranica": "Sw'etho Yána",
+      "novy_kalendar_1717": "čerwenec",
+      "fandly": "?",
+      "stur_1845": "Červenec",
+      "domova_pokladnica_1848": "Klaseň",
+      "historicky_slovnik_slovenskeho_jazyka": "červenec"
+    },
+    {
+      "mesiac": "august",
+      "nazov_1597_matej_hranica": "Sw'etho Yakuba",
+      "novy_kalendar_1717": "srpen",
+      "fandly": "srpeň",
+      "stur_1845": "Klasen",
+      "domova_pokladnica_1848": "Srpeň",
+      "historicky_slovnik_slovenskeho_jazyka": "srpeň, srpen"
+    },
+    {
+      "mesiac": "september",
+      "nazov_1597_matej_hranica": "Matky Božég",
+      "novy_kalendar_1717": "žárj",
+      "fandly": "žári",
+      "stur_1845": "Malí Rujen",
+      "domova_pokladnica_1848": "Jaseň",
+      "historicky_slovnik_slovenskeho_jazyka": "zarj"
+    },
+    {
+      "mesiac": "október",
+      "nazov_1597_matej_hranica": "Sw'etho Michala",
+      "novy_kalendar_1717": "rjgen",
+      "fandly": "rijen",
+      "stur_1845": "Velkí Rujen",
+      "domova_pokladnica_1848": "Rujeň",
+      "historicky_slovnik_slovenskeho_jazyka": "rijen"
+    },
+    {
+      "mesiac": "november",
+      "nazov_1597_matej_hranica": "wssech Swetých",
+      "novy_kalendar_1717": "lystopad",
+      "fandly": "listopad",
+      "stur_1845": "Listopad",
+      "domova_pokladnica_1848": "Studeň",
+      "historicky_slovnik_slovenskeho_jazyka": "listopad"
+    },
+    {
+      "mesiac": "december",
+      "nazov_1597_matej_hranica": "Sw'etho Ondrege",
+      "novy_kalendar_1717": "prasynec",
+      "fandly": "prasinec",
+      "stur_1845": "Prosinec",
+      "domova_pokladnica_1848": "Mrazeň",
+      "historicky_slovnik_slovenskeho_jazyka": "prosinec, prasinec"
+    }
+  ],
+  "meta": {
+    "title": "Slovenské historické a ľudové názvy mesiacov - Free Download",
+    "description": "Historické a ľudové slovenské názvy mesiacov podľa prameňov: zoznam Mateja Hranicu z roku 1597, Nowý kalendář z roku 1717, Fándlyho hospodár, návrh Ľudovíta Štúra z roku 1845, Domová pokladnica z roku 1848 a Historický slovník slovenského jazyka. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenské historické a ľudové názvy mesiacov | ListBase",
+    "seo_description": "Download Slovenské historické a ľudové názvy mesiacov — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Mesiac_(časová_jednotka)"
+    ]
+  }
+}
