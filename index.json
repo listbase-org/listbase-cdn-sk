@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-24T02:25:44.823Z",
-  "total_datasets": 591,
-  "total_records": 294160,
+  "generated": "2026-12-24T02:25:53.789Z",
+  "total_datasets": 592,
+  "total_records": 294166,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1759,6 +1759,28 @@
         "xlsx": {
           "name": "sk-obchodne-retazce_SK.xlsx",
           "size": 11662
+        }
+      }
+    },
+    {
+      "id": "sk-slovenske-automobilky",
+      "name": "Slovenské automobilky",
+      "category": "economy",
+      "record_count": 6,
+      "columns": [
+        "automobilka"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Kategória:Slovenské_automobilky",
+      "updated": "2026-12",
+      "size": 1619,
+      "files": {
+        "csv": {
+          "name": "sk-slovenske-automobilky_SK.csv",
+          "size": 160
+        },
+        "xlsx": {
+          "name": "sk-slovenske-automobilky_SK.xlsx",
+          "size": 6767
         }
       }
     },
