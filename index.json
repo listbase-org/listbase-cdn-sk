@@ -1,12 +1,12 @@
 {
   "lang": "sk",
-  "generated": "2026-12-23T02:29:26.689Z",
-  "total_datasets": 589,
-  "total_records": 294142,
+  "generated": "2026-12-24T02:25:35.341Z",
+  "total_datasets": 590,
+  "total_records": 294148,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -343,6 +343,29 @@
         "xlsx": {
           "name": "sk-urody-ovocia-zeleniny-a-hrozna-podla-rokov_SK.xlsx",
           "size": 8177
+        }
+      }
+    },
+    {
+      "id": "sk-uzitkovost-hospodarskych-zvierat-2005",
+      "name": "Priemerná úžitkovosť niektorých hospodárskych zvierat na Slovensku v roku 2005",
+      "category": "agriculture",
+      "record_count": 6,
+      "columns": [
+        "ukazovatel",
+        "hodnota"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Poľnohospodárstvo",
+      "updated": "2026-12",
+      "size": 2362,
+      "files": {
+        "csv": {
+          "name": "sk-uzitkovost-hospodarskych-zvierat-2005_SK.csv",
+          "size": 434
+        },
+        "xlsx": {
+          "name": "sk-uzitkovost-hospodarskych-zvierat-2005_SK.xlsx",
+          "size": 6909
         }
       }
     },
