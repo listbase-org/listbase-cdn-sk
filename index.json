@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-25T02:14:58.018Z",
-  "total_datasets": 593,
-  "total_records": 294172,
+  "generated": "2026-12-25T02:15:07.405Z",
+  "total_datasets": 594,
+  "total_records": 294252,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6893,6 +6893,33 @@
         "xlsx": {
           "name": "sk-vaznice_SK.xlsx",
           "size": 7060
+        }
+      }
+    },
+    {
+      "id": "sk-bratislavska-lyra-ocenenia",
+      "name": "Bratislavská lýra – ocenené piesne podľa ročníkov",
+      "category": "music",
+      "record_count": 80,
+      "columns": [
+        "year",
+        "award",
+        "performer",
+        "music_author",
+        "lyrics_author",
+        "song"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Bratislavsk%C3%A1_l%C3%BDra",
+      "updated": "2026-12",
+      "size": 19174,
+      "files": {
+        "csv": {
+          "name": "sk-bratislavska-lyra-ocenenia_SK.csv",
+          "size": 7356
+        },
+        "xlsx": {
+          "name": "sk-bratislavska-lyra-ocenenia_SK.xlsx",
+          "size": 11137
         }
       }
     },

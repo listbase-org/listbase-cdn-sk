@@ -1,0 +1,696 @@
+{
+  "id": "sk-bratislavska-lyra-ocenenia",
+  "name": "Bratislavská lýra – ocenené piesne podľa ročníkov",
+  "title": "Bratislavská lýra – ocenené piesne podľa ročníkov",
+  "description": "Ocenené piesne festivalu Bratislavská lýra podľa ročníkov: umiestnenie, interpret, autori hudby a textu a názov piesne.",
+  "category": "music",
+  "source": "https://sk.wikipedia.org/wiki/Bratislavsk%C3%A1_l%C3%BDra",
+  "source_url": "https://sk.wikipedia.org/wiki/Bratislavsk%C3%A1_l%C3%BDra",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "award",
+      "label": "Award",
+      "type": "string"
+    },
+    {
+      "key": "performer",
+      "label": "Performer",
+      "type": "string"
+    },
+    {
+      "key": "music_author",
+      "label": "Music Author",
+      "type": "string"
+    },
+    {
+      "key": "lyrics_author",
+      "label": "Lyrics Author",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1966",
+      "award": "Zlatá",
+      "performer": "Karel Gott",
+      "music_author": "Vieroslav Matušík",
+      "lyrics_author": "Eliška Jelínková",
+      "song": "Mám rozprávkový dom"
+    },
+    {
+      "year": "1966",
+      "award": "Strieborná",
+      "performer": "Helena Vondráčková a Marta Kubišová",
+      "music_author": "Bohuslav Ondráček",
+      "lyrics_author": "Jan Schneider",
+      "song": "Oh, baby, baby"
+    },
+    {
+      "year": "1966",
+      "award": "Bronzová",
+      "performer": "Waldemar Matuška",
+      "music_author": "Alfons Jindra",
+      "lyrics_author": "Václav Fischer",
+      "song": "Už modej činžák zhas"
+    },
+    {
+      "year": "1967",
+      "award": "Zlatá",
+      "performer": "Eva Pilarová",
+      "music_author": "Bohuslav Ondráček",
+      "lyrics_author": "Jan Schneider",
+      "song": "Rekviem"
+    },
+    {
+      "year": "1967",
+      "award": "Strieborná",
+      "performer": "Waldemar Matuška",
+      "music_author": "Bohuslav Ondráček",
+      "lyrics_author": "Jan Schneider",
+      "song": "Don Diri Don"
+    },
+    {
+      "year": "1967",
+      "award": "Bronzová",
+      "performer": "Marta Kubišová a Waldemar Matuška",
+      "music_author": "Jindřich Brabec",
+      "lyrics_author": "Jiří Aplt",
+      "song": "Nech tu lásku spát"
+    },
+    {
+      "year": "1968",
+      "award": "Zlatá",
+      "performer": "Marta Kubišová",
+      "music_author": "Jindřich Brabec",
+      "lyrics_author": "Petr Rada",
+      "song": "Cesta"
+    },
+    {
+      "year": "1968",
+      "award": "Strieborná",
+      "performer": "Helena Vondráčková a Waldemar Matuška",
+      "music_author": "Zdeněk Marat",
+      "lyrics_author": "Zdeněk Borovec",
+      "song": "To se nikdo nedoví"
+    },
+    {
+      "year": "1968",
+      "award": "Bronzová",
+      "performer": "Olympic",
+      "music_author": "Petr Janda",
+      "lyrics_author": "Pavel Chrastina",
+      "song": "Krásná neznámá"
+    },
+    {
+      "year": "1969",
+      "award": "Zlatá",
+      "performer": "Karel Černoch",
+      "music_author": "Karel Černoch",
+      "lyrics_author": "Pavel Žák",
+      "song": "Píseň o mé zemi"
+    },
+    {
+      "year": "1969",
+      "award": "Strieborná",
+      "performer": "Naďa Urbánková",
+      "music_author": "Jindřich Brabec",
+      "lyrics_author": "Jiří Aplt",
+      "song": "Mosaznej džbán"
+    },
+    {
+      "year": "1969",
+      "award": "Bronzová",
+      "performer": "Karel Gott",
+      "music_author": "Jaromír Klempíř",
+      "lyrics_author": "Jiří Štaidl",
+      "song": "Hej, páni konšelé"
+    },
+    {
+      "year": "1970",
+      "award": "Zlatá",
+      "performer": "Marcela Laiferová",
+      "music_author": "Ivan Horváth",
+      "lyrics_author": "Ivan Úradníček",
+      "song": "Slová"
+    },
+    {
+      "year": "1970",
+      "award": "Strieborná",
+      "performer": "Martha a Tena Elefteriadu",
+      "music_author": "Bohumil Trnečka",
+      "lyrics_author": "Ján Štrasser",
+      "song": "To všetko bolo včera"
+    },
+    {
+      "year": "1970",
+      "award": "Bronzová",
+      "performer": "Jitka Zelenková",
+      "music_author": "Harry Macourek a Milan Dvořák",
+      "lyrics_author": "Jiří Růžička",
+      "song": "S létem zpívám"
+    },
+    {
+      "year": "1971",
+      "award": "Zlatá",
+      "performer": "Hana Ulrychová",
+      "music_author": "Bohuslav Ondráček",
+      "lyrics_author": "Zdeněk Borovec",
+      "song": "Spoutej mě"
+    },
+    {
+      "year": "1971",
+      "award": "Strieborná",
+      "performer": "Eva Máziková",
+      "music_author": "Ján Siváček",
+      "lyrics_author": "Tomáš Janovic",
+      "song": "Orfeus a Eurydika"
+    },
+    {
+      "year": "1971",
+      "award": "Bronzová",
+      "performer": "Viktor Sodoma",
+      "music_author": "Václav Zahradník",
+      "lyrics_author": "Eduard Krečmar",
+      "song": "Vánek"
+    },
+    {
+      "year": "1972",
+      "award": "Zlatá",
+      "performer": "Eva Máziková",
+      "music_author": "Miroslav Brož",
+      "lyrics_author": "Tibor Grünner",
+      "song": "Krédo"
+    },
+    {
+      "year": "1972",
+      "award": "Strieborná",
+      "performer": "Zdenka Lorencová",
+      "music_author": "Zdenka Lorencová",
+      "lyrics_author": "Zdenka Lorencová",
+      "song": "Koukol"
+    },
+    {
+      "year": "1972",
+      "award": "Bronzová",
+      "performer": "Ivo Heller",
+      "music_author": "Bohumil Trnečka",
+      "lyrics_author": "Ján Turan",
+      "song": "V mene človeka autorovi"
+    },
+    {
+      "year": "1973",
+      "award": "Zlatá",
+      "performer": "Pavel Bartoň",
+      "music_author": "Zdeněk Marat",
+      "lyrics_author": "Vladimír Poštulka",
+      "song": "Tou dálkou"
+    },
+    {
+      "year": "1973",
+      "award": "Strieborná",
+      "performer": "Karol Duchoň a Eva Kostolányiová",
+      "music_author": "Igor Bázlik",
+      "lyrics_author": "Tomáš Janovic",
+      "song": "Chvála humoru"
+    },
+    {
+      "year": "1973",
+      "award": "Bronzová",
+      "performer": "Aleš Ulm",
+      "music_author": "Milan Drobný",
+      "lyrics_author": "Vladimír Poštulka",
+      "song": "Šálek šípkového čaje"
+    },
+    {
+      "year": "1974",
+      "award": "Zlatá",
+      "performer": "Karol Duchoň",
+      "music_author": "Pavol Zelenay",
+      "lyrics_author": "Tibor Grünner",
+      "song": "Zem pamätá"
+    },
+    {
+      "year": "1974",
+      "award": "Zlatá",
+      "performer": "Helena Vondráčková",
+      "music_author": "Jindřich Brabec",
+      "lyrics_author": "Jiří Aplt",
+      "song": "Malovaný džbánku"
+    },
+    {
+      "year": "1974",
+      "award": "Strieborná",
+      "performer": "Martha a Tena Elefteriadu",
+      "music_author": "Aleš Sigmund",
+      "lyrics_author": "Aleš Sigmund",
+      "song": "Náměstí"
+    },
+    {
+      "year": "1974",
+      "award": "Bronzová",
+      "performer": "Eva Kostolányiová",
+      "music_author": "Ali Brezovský",
+      "lyrics_author": "Alexander Karšay",
+      "song": "Dobré ráno želám"
+    },
+    {
+      "year": "1975",
+      "award": "Zlatá",
+      "performer": "Waldemar Matuška",
+      "music_author": "Bohuslav Ondráček",
+      "lyrics_author": "Zdeněk Borovec",
+      "song": "Pláňka"
+    },
+    {
+      "year": "1975",
+      "award": "Strieborná",
+      "performer": "Jana Kocianová",
+      "music_author": "Ivan Horváth",
+      "lyrics_author": "Boris Droppa",
+      "song": "Májový vánok"
+    },
+    {
+      "year": "1975",
+      "award": "Strieborná",
+      "performer": "Helena Vondráčková",
+      "music_author": "Jiří Vondráček",
+      "lyrics_author": "Jiří Vondráček",
+      "song": "Láska zůstává dál"
+    },
+    {
+      "year": "1975",
+      "award": "Bronzová",
+      "performer": "Martha a Tena Elefteriadu",
+      "music_author": "Aleš Sigmund",
+      "lyrics_author": "Pavel Žák",
+      "song": "Táto, pojď si hrát"
+    },
+    {
+      "year": "1975",
+      "award": "Bronzová",
+      "performer": "Hana Ulrychová",
+      "music_author": "Zdeněk Marat",
+      "lyrics_author": "Zdeněk Borovec",
+      "song": "Nestůj, běž dál"
+    },
+    {
+      "year": "1976",
+      "award": "Zlatá",
+      "performer": "Jana Kocianová",
+      "music_author": "Pavol Zelenay",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Pár nôt"
+    },
+    {
+      "year": "1976",
+      "award": "Strieborná",
+      "performer": "Hana Ulrychová a Petr Ulrych",
+      "music_author": "Petr Ulrych",
+      "lyrics_author": "Ladislav Kopecký",
+      "song": "Javory"
+    },
+    {
+      "year": "1976",
+      "award": "Bronzová",
+      "performer": "Věra Špinarová",
+      "music_author": "Janko Lehotský",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Lúčenie"
+    },
+    {
+      "year": "1977",
+      "award": "Zlatá",
+      "performer": "Modus",
+      "music_author": "Ján Lehotský",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Úsmev"
+    },
+    {
+      "year": "1977",
+      "award": "Strieborná",
+      "performer": "Karel Zich",
+      "music_author": "Jiří Vondráček",
+      "lyrics_author": "Zdeněk Borovec",
+      "song": "Máš chuť majoránky"
+    },
+    {
+      "year": "1977",
+      "award": "Bronzová",
+      "performer": "Marika Klesniaková",
+      "music_author": "Igor Bázlik",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Pieseň z obloka"
+    },
+    {
+      "year": "1978",
+      "award": "Zlatá",
+      "performer": "Marika Gombitová",
+      "music_author": "Pavol Hammel",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Študentská láska"
+    },
+    {
+      "year": "1978",
+      "award": "Strieborná",
+      "performer": "Pavel Novák",
+      "music_author": "Jindřich Brabec",
+      "lyrics_author": "Jiří Aplt",
+      "song": "Jdou panenky trávou"
+    },
+    {
+      "year": "1978",
+      "award": "Bronzová",
+      "performer": "Dana Matějková",
+      "music_author": "Boris Sedláček",
+      "lyrics_author": "Eva Pospíšilová",
+      "song": "Jsou lásky, co léty nepominou"
+    },
+    {
+      "year": "1979",
+      "award": "Zlatá",
+      "performer": "Lešek Semelka",
+      "music_author": "Pavel Vrba",
+      "lyrics_author": "Lešek Semelka",
+      "song": "Šaty z šátků"
+    },
+    {
+      "year": "1979",
+      "award": "Strieborná",
+      "performer": "Marika Gombitová",
+      "music_author": "Ján Lehotský",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Vyznanie"
+    },
+    {
+      "year": "1979",
+      "award": "Bronzová",
+      "performer": "Valérie Čižmárová",
+      "music_author": "Jaromíř Klempíř",
+      "lyrics_author": "Jaroslav Machek",
+      "song": "Žádný ptáčník nemá křídla"
+    },
+    {
+      "year": "1980",
+      "award": "Zlatá",
+      "performer": "Marcela Králová",
+      "music_author": "Jan Hála",
+      "lyrics_author": "Lucie Borovcová",
+      "song": "Monogram D+M"
+    },
+    {
+      "year": "1980",
+      "award": "Strieborná",
+      "performer": "Elán",
+      "music_author": "Vašo Patejdl",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Kaskadér"
+    },
+    {
+      "year": "1980",
+      "award": "Bronzová",
+      "performer": "Marika Gombitová a Janko Lehotský",
+      "music_author": "Ján Lehotský",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Tajomstvo hier"
+    },
+    {
+      "year": "1981",
+      "award": "Zlatá",
+      "performer": "Václav Neckář",
+      "music_author": "Jan Neckář",
+      "lyrics_author": "Zdeněk Rytíř",
+      "song": "Tvým dlouhým vlasům"
+    },
+    {
+      "year": "1981",
+      "award": "Strieborná",
+      "performer": "Věra Špinarová",
+      "music_author": "Jiří Zmožek",
+      "lyrics_author": "Vladimír Čort",
+      "song": "Meteor lásky"
+    },
+    {
+      "year": "1981",
+      "award": "Bronzová",
+      "performer": "Marcela Laiferová",
+      "music_author": "Ladislav Briestenský",
+      "lyrics_author": "Ladislav Briestenský",
+      "song": "Na cestu"
+    },
+    {
+      "year": "1982",
+      "award": "Zlatá",
+      "performer": "Hana Ulrychová a Petr Ulrych",
+      "music_author": "Petr Ulrych",
+      "lyrics_author": "Ladislav Kopecký",
+      "song": "Kámen"
+    },
+    {
+      "year": "1982",
+      "award": "Strieborná",
+      "performer": "Miroslav Žbirka",
+      "music_author": "Miroslav Žbirka",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Atlantída"
+    },
+    {
+      "year": "1982",
+      "award": "Bronzová",
+      "performer": "Modus",
+      "music_author": "Ján Lehotský",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Zrkadlo rokov"
+    },
+    {
+      "year": "1982",
+      "award": "Bronzová",
+      "performer": "Pavol Hammel",
+      "music_author": "Pavol Hammel",
+      "lyrics_author": "Boris Filan",
+      "song": "Dnes už viem"
+    },
+    {
+      "year": "1983",
+      "award": "Zlatá",
+      "performer": "Miroslav Žbirka",
+      "music_author": "Miroslav Žbirka",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Nechodí"
+    },
+    {
+      "year": "1983",
+      "award": "Strieborná",
+      "performer": "TYS ’80",
+      "music_author": "Pavol Hammel",
+      "lyrics_author": "Boris Filan",
+      "song": "Najlepší zo všetkých svetov"
+    },
+    {
+      "year": "1983",
+      "award": "Bronzová",
+      "performer": "Lešek Semelka",
+      "music_author": "Lešek Semelka",
+      "lyrics_author": "Pavel Vrba",
+      "song": "Jména"
+    },
+    {
+      "year": "1984",
+      "award": "Zlatá",
+      "performer": "Júlia Hečková",
+      "music_author": "Peter Hečko",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Spútaná láskou"
+    },
+    {
+      "year": "1984",
+      "award": "Strieborná",
+      "performer": "Lenka Filipová",
+      "music_author": "Lenka Filipová",
+      "lyrics_author": "Zdeněk Rytíř",
+      "song": "Věnování"
+    },
+    {
+      "year": "1984",
+      "award": "Bronzová",
+      "performer": "Eva Hurychová a Jan Neckář",
+      "music_author": "Jan Neckář",
+      "lyrics_author": "Eduard Krečmar",
+      "song": "To chce mít svůj systém"
+    },
+    {
+      "year": "1985",
+      "award": "Zlatá",
+      "performer": "Olympic",
+      "music_author": "Petr Janda",
+      "lyrics_author": "Pavel Vrba",
+      "song": "Co je vůbec v nás"
+    },
+    {
+      "year": "1985",
+      "award": "Strieborná",
+      "performer": "Vašo Patejdl",
+      "music_author": "Vašo Patejdl",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Chlapčenský úsmev"
+    },
+    {
+      "year": "1985",
+      "award": "Bronzová",
+      "performer": "Mirka Brezovská a Mona Lisa",
+      "music_author": "Ali Brezovský",
+      "lyrics_author": "Daniel Mikletič",
+      "song": "Od piesne k piesni"
+    },
+    {
+      "year": "1986",
+      "award": "Zlatá",
+      "performer": "Petra Janů",
+      "music_author": "Karel Svoboda",
+      "lyrics_author": "Eduard Krečmar",
+      "song": "S láskou má svět nadějí"
+    },
+    {
+      "year": "1986",
+      "award": "Strieborná",
+      "performer": "Elán",
+      "music_author": "Jožo Ráž",
+      "lyrics_author": "Boris Filan",
+      "song": "Detektívka"
+    },
+    {
+      "year": "1986",
+      "award": "Bronzová",
+      "performer": "Robo Grigorov & Midi",
+      "music_author": "Robo Grigorov",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Valčík pre Európu"
+    },
+    {
+      "year": "1987",
+      "award": "Zlatá",
+      "performer": "Vašo Patejdl",
+      "music_author": "Vašo Patejdl",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Umenie žiť"
+    },
+    {
+      "year": "1987",
+      "award": "Strieborná",
+      "performer": "Robo Grigorov",
+      "music_author": "Robo Grigorov",
+      "lyrics_author": "Daniel Mikletič",
+      "song": "Espresso Orient"
+    },
+    {
+      "year": "1987",
+      "award": "Bronzová",
+      "performer": "Bartolomej Balogh",
+      "music_author": "Berco Balogh",
+      "lyrics_author": "Dano Mikletič",
+      "song": "Milionár"
+    },
+    {
+      "year": "1988",
+      "award": "Zlatá",
+      "performer": "Berco Balogh",
+      "music_author": "Pavol Kvassay",
+      "lyrics_author": "Monika Kozelová",
+      "song": "Farbami dýcha noc"
+    },
+    {
+      "year": "1988",
+      "award": "Strieborná",
+      "performer": "Hana Křížková",
+      "music_author": "Ondřej Soukup",
+      "lyrics_author": "Pavel Vrba",
+      "song": "Jablko lásky"
+    },
+    {
+      "year": "1988",
+      "award": "Bronzová",
+      "performer": "Nika (spev: Soňa Horňáková )",
+      "music_author": "Pavol Hammel",
+      "lyrics_author": "Jozef Augustín Štefánik",
+      "song": "Dnes je láska príťaž"
+    },
+    {
+      "year": "1989",
+      "award": "Zlatá",
+      "performer": "Banket",
+      "music_author": "Richard Müller",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Aj ty!"
+    },
+    {
+      "year": "1989",
+      "award": "Strieborná",
+      "performer": "Elán",
+      "music_author": "Ján Baláž",
+      "lyrics_author": "Boris Filan",
+      "song": "Van Goghovo ucho"
+    },
+    {
+      "year": "1989",
+      "award": "Bronzová",
+      "performer": "Žentour",
+      "music_author": "Žentour",
+      "lyrics_author": "Žentour",
+      "song": "Promilujem celou noc"
+    },
+    {
+      "year": "1990",
+      "award": "Zlatá",
+      "performer": "Bára Basiková a Precedens",
+      "music_author": "Martin Němec",
+      "lyrics_author": "Martin Němec",
+      "song": "Tajemství"
+    },
+    {
+      "year": "1990",
+      "award": "Strieborná",
+      "performer": "David Koller a Lucie",
+      "music_author": "David Koller",
+      "lyrics_author": "David Koller",
+      "song": "Mít tě sám"
+    },
+    {
+      "year": "1990",
+      "award": "Bronzová",
+      "performer": "Money Factor",
+      "music_author": "Money Factor",
+      "lyrics_author": "Ľuboš Zeman",
+      "song": "Proti prúdu"
+    },
+    {
+      "year": "1997",
+      "award": "víťaz",
+      "performer": "Katarína Hasprová",
+      "music_author": "Ján Lehotský",
+      "lyrics_author": "Kamil Peteraj",
+      "song": "Jedno zbohom"
+    }
+  ],
+  "meta": {
+    "title": "Bratislavská lýra – ocenené piesne podľa ročníkov - Free Download",
+    "description": "Ocenené piesne festivalu Bratislavská lýra podľa ročníkov: umiestnenie, interpret, autori hudby a textu a názov piesne. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bratislavská lýra – ocenené piesne podľa ročníkov | ListBase",
+    "seo_description": "Download Bratislavská lýra – ocenené piesne podľa ročníkov — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Bratislavsk%C3%A1_l%C3%BDra"
+    ]
+  }
+}
