@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-24T02:25:53.789Z",
-  "total_datasets": 592,
-  "total_records": 294166,
+  "generated": "2026-12-25T02:14:58.018Z",
+  "total_datasets": 593,
+  "total_records": 294172,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3611,6 +3611,29 @@
         "xlsx": {
           "name": "sk-chranene-oznacenia-povodu-produkty_SK.xlsx",
           "size": 9639
+        }
+      }
+    },
+    {
+      "id": "sk-granko-produkty",
+      "name": "Produkty Granko a rok uvedenia na trh",
+      "category": "food",
+      "record_count": 6,
+      "columns": [
+        "product",
+        "year_introduced"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Granko",
+      "updated": "2026-12",
+      "size": 1825,
+      "files": {
+        "csv": {
+          "name": "sk-granko-produkty_SK.csv",
+          "size": 181
+        },
+        "xlsx": {
+          "name": "sk-granko-produkty_SK.xlsx",
+          "size": 6830
         }
       }
     },

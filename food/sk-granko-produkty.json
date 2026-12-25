@@ -1,0 +1,60 @@
+{
+  "id": "sk-granko-produkty",
+  "name": "Produkty Granko a rok uvedenia na trh",
+  "title": "Produkty Granko a rok uvedenia na trh",
+  "description": "Prehľad produktov slovenského kakaového nápoja Granko s rokom uvedenia na trh podľa slovenskej Wikipédie.",
+  "category": "food",
+  "source": "https://sk.wikipedia.org/wiki/Granko",
+  "source_url": "https://sk.wikipedia.org/wiki/Granko",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "product",
+      "label": "Product",
+      "type": "string"
+    },
+    {
+      "key": "year_introduced",
+      "label": "Year Introduced",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "product": "Granko Original",
+      "year_introduced": "1979"
+    },
+    {
+      "product": "Granko Exclusive",
+      "year_introduced": "2015"
+    },
+    {
+      "product": "Granko Natural",
+      "year_introduced": "2021"
+    },
+    {
+      "product": "Granko Banán",
+      "year_introduced": "1981"
+    },
+    {
+      "product": "Granko -30 % cukru",
+      "year_introduced": "2025"
+    },
+    {
+      "product": "Granko Pro-teen",
+      "year_introduced": "2026"
+    }
+  ],
+  "meta": {
+    "title": "Produkty Granko a rok uvedenia na trh - Free Download",
+    "description": "Prehľad produktov slovenského kakaového nápoja Granko s rokom uvedenia na trh podľa slovenskej Wikipédie. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produkty Granko a rok uvedenia na trh | ListBase",
+    "seo_description": "Download Produkty Granko a rok uvedenia na trh — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Granko"
+    ]
+  }
+}
