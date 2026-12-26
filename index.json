@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-25T02:15:16.669Z",
-  "total_datasets": 595,
-  "total_records": 294820,
+  "generated": "2026-12-26T02:22:39.841Z",
+  "total_datasets": 596,
+  "total_records": 294843,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -16205,6 +16205,29 @@
         "xlsx": {
           "name": "sk-mesiace-kalendara_SK.xlsx",
           "size": 9181
+        }
+      }
+    },
+    {
+      "id": "sk-pamatne-dni",
+      "name": "Pamätné dni Slovenskej republiky",
+      "category": "time",
+      "record_count": 23,
+      "columns": [
+        "date",
+        "name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3654,
+      "files": {
+        "csv": {
+          "name": "sk-pamatne-dni_SK.csv",
+          "size": 1382
+        },
+        "xlsx": {
+          "name": "sk-pamatne-dni_SK.xlsx",
+          "size": 7632
         }
       }
     },
