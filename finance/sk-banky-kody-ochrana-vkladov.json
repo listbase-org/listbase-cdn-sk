@@ -1,0 +1,338 @@
+{
+  "id": "sk-banky-kody-ochrana-vkladov",
+  "name": "Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov",
+  "title": "Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov",
+  "description": "Zoznam bánk pôsobiacich na Slovensku s kódom banky, označením banky, SWIFT kódom a systémom ochrany vkladov podľa slovenskej Wikipédie.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "bank_name",
+      "label": "Bank Name",
+      "type": "string"
+    },
+    {
+      "key": "bank_code",
+      "label": "Bank Code",
+      "type": "number"
+    },
+    {
+      "key": "bank_designation",
+      "label": "Bank Designation",
+      "type": "string"
+    },
+    {
+      "key": "swift_code",
+      "label": "Swift Code",
+      "type": "string"
+    },
+    {
+      "key": "deposit_protection",
+      "label": "Deposit Protection",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bank_name": "ABN AMRO Bank",
+      "bank_code": "8350",
+      "bank_designation": "ABNASA",
+      "swift_code": "ABNASKBX",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "AXA Bank Europe",
+      "bank_code": "8380",
+      "bank_designation": "AXABSA",
+      "swift_code": "-",
+      "deposit_protection": "?"
+    },
+    {
+      "bank_name": "Banca Monte Dei Paschi Di Siena",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Banco Mais",
+      "bank_code": "8400",
+      "bank_designation": "MAISSA",
+      "swift_code": "-",
+      "deposit_protection": "Záručný fond vkladov Portugalsko"
+    },
+    {
+      "bank_name": "Banque Privee Edmond De Rothschild Europe",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "BKS Bank",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "BNP Paribas",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "BRE Bank",
+      "bank_code": "8360",
+      "bank_designation": "BREXSA",
+      "swift_code": "BREXSKBX",
+      "deposit_protection": "Bankowy Fundusz Gwarancyjny"
+    },
+    {
+      "bank_name": "Crédit Agricole Corporate and Investment Bank",
+      "bank_code": "8020",
+      "bank_designation": "CRLYSA",
+      "swift_code": "CRLYSKBX",
+      "deposit_protection": "Fonds de Garantie des Dépôts"
+    },
+    {
+      "bank_name": "Citibank Europe",
+      "bank_code": "8130",
+      "bank_designation": "CITISA",
+      "swift_code": "CITISKBA",
+      "deposit_protection": "Irish Financial Services Regulatory Authority"
+    },
+    {
+      "bank_name": "Commerzbank Aktiengesellschaft",
+      "bank_code": "8050",
+      "bank_designation": "COBASA",
+      "swift_code": "COBASKBX",
+      "deposit_protection": "Bundesverband deutscher Banken e. V.; Entschädigungseinrichtung deutscher Banken GmbH"
+    },
+    {
+      "bank_name": "Československá obchodná banka",
+      "bank_code": "7500",
+      "bank_designation": "CEKOSA",
+      "swift_code": "CEKOSKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "ČSOB stavebná sporiteľňa",
+      "bank_code": "8170",
+      "bank_designation": "CSOBSA",
+      "swift_code": "KBSPSKBX",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Prima banka Slovensko",
+      "bank_code": "5600",
+      "bank_designation": "PKBA",
+      "swift_code": "KOMASK2X",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "European Bank for Reconstruction and Development",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Eximbanka SR",
+      "bank_code": "8160",
+      "bank_designation": "EXSR",
+      "swift_code": "EXSKSKBX",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Fio, sporiteľné družstvo",
+      "bank_code": "8330",
+      "bank_designation": "FIOZSA",
+      "swift_code": "FIOZSKBAX",
+      "deposit_protection": "Fond pojištění vkladů"
+    },
+    {
+      "bank_name": "Akciová obchodná banka FORA-BANK",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "HSBC Bank",
+      "bank_code": "8300",
+      "bank_designation": "MIDLSA",
+      "swift_code": "HSBCSKBA",
+      "deposit_protection": "Financial Services Compensation Scheme, Financial Services Authority (FSA),"
+    },
+    {
+      "bank_name": "ING Bank",
+      "bank_code": "7300",
+      "bank_designation": "INGBSA",
+      "swift_code": "INGBSKBX",
+      "deposit_protection": "Collective Guarantee Scheme (De Nederlandsche Bank)"
+    },
+    {
+      "bank_name": "Investkredit Bank",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "J&T Banka, pobočka zahraničnej banky",
+      "bank_code": "8320",
+      "bank_designation": "JTBPSA",
+      "swift_code": "JTBPSKBA",
+      "deposit_protection": "Fond pojištění vkladů; Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "Komerční banka Bratislava",
+      "bank_code": "8100",
+      "bank_designation": "KOMBSA",
+      "swift_code": "KOMBSKBA",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Národná banka Slovenska",
+      "bank_code": "0720",
+      "bank_designation": "NBSL",
+      "swift_code": "NBSBSKBX",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Niederösterreichische Landesbank-Hypothekenbank",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Oberbank",
+      "bank_code": "8370",
+      "bank_designation": "SMWRSA",
+      "swift_code": "-",
+      "deposit_protection": "Einlagensicherung der Banken und Bankiers Gmbh"
+    },
+    {
+      "bank_name": "365.bank",
+      "bank_code": "6500",
+      "bank_designation": "PABK",
+      "swift_code": "POBNSKBA",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "Penta Bank",
+      "bank_code": "8120",
+      "bank_designation": "BASL",
+      "swift_code": "BSLOSK22",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Prvá stavebná sporiteľňa",
+      "bank_code": "5900",
+      "bank_designation": "PSSP",
+      "swift_code": "PRVASKBA",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Slovenská sporiteľňa",
+      "bank_code": "0900",
+      "bank_designation": "SLSP",
+      "swift_code": "GIBASKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "Royal Bank of Scotland",
+      "bank_code": "8350",
+      "bank_designation": "ABNASA",
+      "swift_code": "ABNASKBX",
+      "deposit_protection": "Collective Guarantee Scheme (De Nederlandsche Bank)"
+    },
+    {
+      "bank_name": "Saxo Bank",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Slovenská záručná a rozvojová banka",
+      "bank_code": "3000",
+      "bank_designation": "SLZB",
+      "swift_code": "SLZBSKBA",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Štátna pokladnica",
+      "bank_code": "8180",
+      "bank_designation": "SPSR",
+      "swift_code": "SPSRSKBA",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Tatra banka",
+      "bank_code": "1100",
+      "bank_designation": "TATR",
+      "swift_code": "TATRSKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "UNIBON - spořitelní a uvěrní družstvo",
+      "bank_code": "8340",
+      "bank_designation": "UNIOSA",
+      "swift_code": "-",
+      "deposit_protection": "Fond pojištění vkladů"
+    },
+    {
+      "bank_name": "UniCredit Bank Slovakia",
+      "bank_code": "1111",
+      "bank_designation": "UNCR",
+      "swift_code": "UNCRSKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "Prima Banka (bývalá Sberbank)",
+      "bank_code": "3100",
+      "bank_designation": "LUBA",
+      "swift_code": "LUBASKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "VÚB banka",
+      "bank_code": "0200",
+      "bank_designation": "SUBA",
+      "swift_code": "SUBASKBX",
+      "deposit_protection": "Fond ochrany vkladov"
+    },
+    {
+      "bank_name": "Waldviertler Sparkasse von 1842",
+      "bank_code": "-",
+      "bank_designation": "-",
+      "swift_code": "-",
+      "deposit_protection": ""
+    },
+    {
+      "bank_name": "Wüstenrot stavebná sporiteľňa",
+      "bank_code": "7930",
+      "bank_designation": "SPVW",
+      "swift_code": "-",
+      "deposit_protection": ""
+    }
+  ],
+  "meta": {
+    "title": "Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov - Free Download",
+    "description": "Zoznam bánk pôsobiacich na Slovensku s kódom banky, označením banky, SWIFT kódom a systémom ochrany vkladov podľa slovenskej Wikipédie. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov | ListBase",
+    "seo_description": "Download Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

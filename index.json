@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-26T02:22:39.841Z",
-  "total_datasets": 596,
-  "total_records": 294843,
+  "generated": "2026-12-26T02:22:49.565Z",
+  "total_datasets": 597,
+  "total_records": 294884,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -3393,6 +3393,32 @@
         "xlsx": {
           "name": "sk-banky-bic_SK.xlsx",
           "size": 15512
+        }
+      }
+    },
+    {
+      "id": "sk-banky-kody-ochrana-vkladov",
+      "name": "Banky na Slovensku – kódy bánk, SWIFT a ochrana vkladov",
+      "category": "finance",
+      "record_count": 41,
+      "columns": [
+        "bank_name",
+        "bank_code",
+        "bank_designation",
+        "swift_code",
+        "deposit_protection"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9813,
+      "files": {
+        "csv": {
+          "name": "sk-banky-kody-ochrana-vkladov_SK.csv",
+          "size": 2874
+        },
+        "xlsx": {
+          "name": "sk-banky-kody-ochrana-vkladov_SK.xlsx",
+          "size": 8960
         }
       }
     },
