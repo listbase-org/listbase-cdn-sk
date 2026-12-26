@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-26T02:22:49.565Z",
-  "total_datasets": 597,
-  "total_records": 294884,
+  "generated": "2026-12-26T02:22:58.677Z",
+  "total_datasets": 598,
+  "total_records": 294894,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -5938,6 +5938,30 @@
         "xlsx": {
           "name": "sk-nemocnice-bratislava-kosice-lozka_SK.xlsx",
           "size": 8453
+        }
+      }
+    },
+    {
+      "id": "sk-povinne-ockovanie-choroby-od-roku",
+      "name": "Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti",
+      "category": "health",
+      "record_count": 10,
+      "columns": [
+        "disease",
+        "pathogen",
+        "mandatory_since"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2802,
+      "files": {
+        "csv": {
+          "name": "sk-povinne-ockovanie-choroby-od-roku_SK.csv",
+          "size": 528
+        },
+        "xlsx": {
+          "name": "sk-povinne-ockovanie-choroby-od-roku_SK.xlsx",
+          "size": 7169
         }
       }
     },

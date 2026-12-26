@@ -1,0 +1,91 @@
+{
+  "id": "sk-povinne-ockovanie-choroby-od-roku",
+  "name": "Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti",
+  "title": "Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti",
+  "description": "Ochorenia, proti ktorým je na Slovensku povinné očkovanie, s pôvodcom ochorenia a rokom, od ktorého je očkovanie povinné.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "disease",
+      "label": "Disease",
+      "type": "string"
+    },
+    {
+      "key": "pathogen",
+      "label": "Pathogen",
+      "type": "string"
+    },
+    {
+      "key": "mandatory_since",
+      "label": "Mandatory Since",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "disease": "záškrt",
+      "pathogen": "Corynebacterium diphtheriae",
+      "mandatory_since": "1946"
+    },
+    {
+      "disease": "čierny kašeľ",
+      "pathogen": "Bordetella pertussis",
+      "mandatory_since": "1956"
+    },
+    {
+      "disease": "detská obrna",
+      "pathogen": "poliovírusy",
+      "mandatory_since": "1957"
+    },
+    {
+      "disease": "tetanus",
+      "pathogen": "Clostridium tetani",
+      "mandatory_since": "1958"
+    },
+    {
+      "disease": "osýpky",
+      "pathogen": "vírus osýpok",
+      "mandatory_since": "1969"
+    },
+    {
+      "disease": "ružienka (rubeola)",
+      "pathogen": "Rubivirus rubellae",
+      "mandatory_since": "1985"
+    },
+    {
+      "disease": "mumps",
+      "pathogen": "vírus mumpsu",
+      "mandatory_since": "1987"
+    },
+    {
+      "disease": "vírusová hepatitída B",
+      "pathogen": "vírus hepatitídy B",
+      "mandatory_since": "1998"
+    },
+    {
+      "disease": "hemofilové invazívne nákazy",
+      "pathogen": "Haemophilus influenzae typu b",
+      "mandatory_since": "2000"
+    },
+    {
+      "disease": "pneumokokové invazívne ochorenia",
+      "pathogen": "Streptococcus pneumoniae",
+      "mandatory_since": "2009"
+    }
+  ],
+  "meta": {
+    "title": "Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti - Free Download",
+    "description": "Ochorenia, proti ktorým je na Slovensku povinné očkovanie, s pôvodcom ochorenia a rokom, od ktorého je očkovanie povinné. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti | ListBase",
+    "seo_description": "Download Povinné očkovanie na Slovensku – ochorenia a rok zavedenia povinnosti — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
