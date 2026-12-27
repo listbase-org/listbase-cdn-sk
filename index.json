@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-27T02:19:09.976Z",
-  "total_datasets": 599,
-  "total_records": 294951,
+  "generated": "2026-12-27T02:19:22.267Z",
+  "total_datasets": 600,
+  "total_records": 295146,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -7410,6 +7410,36 @@
         "xlsx": {
           "name": "sk-politicke-strany_SK.xlsx",
           "size": 11161
+        }
+      }
+    },
+    {
+      "id": "sk-poslanci-nr-sr-2023-2027",
+      "name": "Poslanci Národnej rady SR vo volebnom období 2023 – 2027",
+      "category": "politics",
+      "record_count": 195,
+      "columns": [
+        "name",
+        "nominating_party",
+        "parliamentary_group",
+        "substitute",
+        "mandate_ended",
+        "preferential_votes",
+        "preferential_votes_share",
+        "list_position",
+        "position_after_preferential_votes"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_poslancov_NR_SR_(2023_–_2027)",
+      "updated": "2026-12",
+      "size": 67884,
+      "files": {
+        "csv": {
+          "name": "sk-poslanci-nr-sr-2023-2027_SK.csv",
+          "size": 14650
+        },
+        "xlsx": {
+          "name": "sk-poslanci-nr-sr-2023-2027_SK.xlsx",
+          "size": 17642
         }
       }
     },
