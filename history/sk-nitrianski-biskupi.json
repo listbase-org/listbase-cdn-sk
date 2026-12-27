@@ -1,0 +1,625 @@
+{
+  "id": "sk-nitrianski-biskupi",
+  "name": "Nitrianski biskupi – zoznam",
+  "title": "Nitrianski biskupi – zoznam",
+  "description": "Chronologický zoznam biskupov Nitrianskej diecézy od roku 880 po súčasnosť so začiatkom a koncom episkopátu a poznámkami.",
+  "category": "history",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_nitrianskych_biskupov",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_nitrianskych_biskupov",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "episcopate_start",
+      "label": "Episcopate Start",
+      "type": "number"
+    },
+    {
+      "key": "episcopate_end",
+      "label": "Episcopate End",
+      "type": "number"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1.",
+      "name": "Viching",
+      "episcopate_start": "880",
+      "episcopate_end": "891",
+      "note": "jeho metropolitom bol svätý Metod ( 870 až 885 )"
+    },
+    {
+      "number": "2.",
+      "name": "anonymný biskup",
+      "episcopate_start": "900",
+      "episcopate_end": "906 (?)",
+      "note": ""
+    },
+    {
+      "number": "3.",
+      "name": "svätý Bystrík",
+      "episcopate_start": "",
+      "episcopate_end": "† 1047 (?)",
+      "note": ""
+    },
+    {
+      "number": "4.",
+      "name": "Gerváz",
+      "episcopate_start": "1106",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "5.",
+      "name": "Mikuláš I.",
+      "episcopate_start": "1133",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "6.",
+      "name": "Pavol (Šavol)",
+      "episcopate_start": "1137",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "7.",
+      "name": "Ján I.",
+      "episcopate_start": "1156",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "8.",
+      "name": "Tomáš I.",
+      "episcopate_start": "1165",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "9.",
+      "name": "Eduard",
+      "episcopate_start": "1168",
+      "episcopate_end": "1198",
+      "note": ""
+    },
+    {
+      "number": "10.",
+      "name": "Ján II.",
+      "episcopate_start": "1204",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "11.",
+      "name": "Vincent I.",
+      "episcopate_start": "1220",
+      "episcopate_end": "1222",
+      "note": ""
+    },
+    {
+      "number": "12.",
+      "name": "Jakub I.",
+      "episcopate_start": "1223",
+      "episcopate_end": "1240",
+      "note": ""
+    },
+    {
+      "number": "13.",
+      "name": "Adam I.",
+      "episcopate_start": "1241",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "14.",
+      "name": "Bartolomej",
+      "episcopate_start": "1242",
+      "episcopate_end": "1243",
+      "note": ""
+    },
+    {
+      "number": "15.",
+      "name": "Adam II.",
+      "episcopate_start": "1244",
+      "episcopate_end": "1252",
+      "note": ""
+    },
+    {
+      "number": "16.",
+      "name": "Mikuláš II.",
+      "episcopate_start": "1253",
+      "episcopate_end": "1255",
+      "note": ""
+    },
+    {
+      "number": "17.",
+      "name": "Vincent II.",
+      "episcopate_start": "1255",
+      "episcopate_end": "1272",
+      "note": ""
+    },
+    {
+      "number": "18.",
+      "name": "Filip I.",
+      "episcopate_start": "1272",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "19.",
+      "name": "Peter I.",
+      "episcopate_start": "1279",
+      "episcopate_end": "1281",
+      "note": ""
+    },
+    {
+      "number": "20.",
+      "name": "Pascház",
+      "episcopate_start": "1281",
+      "episcopate_end": "1297",
+      "note": ""
+    },
+    {
+      "number": "21.",
+      "name": "Ján III.",
+      "episcopate_start": "1302",
+      "episcopate_end": "1328",
+      "note": ""
+    },
+    {
+      "number": "22.",
+      "name": "Meško Piastovec",
+      "episcopate_start": "1328",
+      "episcopate_end": "1334",
+      "note": ""
+    },
+    {
+      "number": "23.",
+      "name": "Vitus de Castroferreo (Vid Vasvári)",
+      "episcopate_start": "1334",
+      "episcopate_end": "1347",
+      "note": ""
+    },
+    {
+      "number": "24.",
+      "name": "Mikuláš III. Vásári",
+      "episcopate_start": "1347",
+      "episcopate_end": "1350",
+      "note": ""
+    },
+    {
+      "number": "25.",
+      "name": "Štefan I. de Insula (Szigeti)",
+      "episcopate_start": "1350",
+      "episcopate_end": "1367",
+      "note": ""
+    },
+    {
+      "number": "26.",
+      "name": "Ladislav I. de Demjen (Demjéni)",
+      "episcopate_start": "1368",
+      "episcopate_end": "1372",
+      "note": ""
+    },
+    {
+      "number": "27.",
+      "name": "Dominik de Novoloco (Újhelyi)",
+      "episcopate_start": "1373",
+      "episcopate_end": "1384",
+      "note": ""
+    },
+    {
+      "number": "28.",
+      "name": "Demeter I.",
+      "episcopate_start": "1387",
+      "episcopate_end": "1388",
+      "note": ""
+    },
+    {
+      "number": "29.",
+      "name": "Gregor I.",
+      "episcopate_start": "1388",
+      "episcopate_end": "1392",
+      "note": ""
+    },
+    {
+      "number": "30.",
+      "name": "Michal II.",
+      "episcopate_start": "1393",
+      "episcopate_end": "1399",
+      "note": ""
+    },
+    {
+      "number": "31.",
+      "name": "Peter II. Poliak (Polonus)",
+      "episcopate_start": "1399",
+      "episcopate_end": "1403",
+      "note": ""
+    },
+    {
+      "number": "32.",
+      "name": "Hinco",
+      "episcopate_start": "1404",
+      "episcopate_end": "1427",
+      "note": ""
+    },
+    {
+      "number": "33.",
+      "name": "Juraj I. z Brezovice (Berzeviczy)",
+      "episcopate_start": "1429",
+      "episcopate_end": "1437",
+      "note": ""
+    },
+    {
+      "number": "34.",
+      "name": "Dionýz Séči (Desiderius Széchy, Dionysius, Dénes Széczi)",
+      "episcopate_start": "1438",
+      "episcopate_end": "1439",
+      "note": ""
+    },
+    {
+      "number": "35.",
+      "name": "Ladislav II. Csetneki",
+      "episcopate_start": "1440",
+      "episcopate_end": "1447",
+      "note": ""
+    },
+    {
+      "number": "36.",
+      "name": "Mikuláš IV.",
+      "episcopate_start": "1448",
+      "episcopate_end": "1456",
+      "note": ""
+    },
+    {
+      "number": "37.",
+      "name": "Albert Hangáč Vétesi",
+      "episcopate_start": "1458",
+      "episcopate_end": "1459",
+      "note": ""
+    },
+    {
+      "number": "38.",
+      "name": "Eliáš",
+      "episcopate_start": "1460",
+      "episcopate_end": "1463",
+      "note": ""
+    },
+    {
+      "number": "39.",
+      "name": "Tomáš II. Debrenthey (Döbrenthei)",
+      "episcopate_start": "1463",
+      "episcopate_end": "1480",
+      "note": ""
+    },
+    {
+      "number": "40.",
+      "name": "Gregor II.",
+      "episcopate_start": "1484",
+      "episcopate_end": "1492",
+      "note": ""
+    },
+    {
+      "number": "41.",
+      "name": "Anton I. zo Šankoviec (Sánkfalvy, Sánkfalvai)",
+      "episcopate_start": "1492",
+      "episcopate_end": "1500",
+      "note": ""
+    },
+    {
+      "number": "42.",
+      "name": "Mikuláš V. Bácskai",
+      "episcopate_start": "1501",
+      "episcopate_end": "1503",
+      "note": ""
+    },
+    {
+      "number": "43.",
+      "name": "Žigmund Turzo (Zsigmond Thurzó)",
+      "episcopate_start": "4. august 1503",
+      "episcopate_end": "15. november 1504",
+      "note": "vymenovaný za biskupa v Sedmohradsku"
+    },
+    {
+      "number": "44.",
+      "name": "Štefan II. Podmanický",
+      "episcopate_start": "1505",
+      "episcopate_end": "1530",
+      "note": ""
+    },
+    {
+      "number": "45.",
+      "name": "František I. Turzo",
+      "episcopate_start": "1534",
+      "episcopate_end": "1557",
+      "note": ""
+    },
+    {
+      "number": "46.",
+      "name": "Pavol Abstemius-Bornemissa",
+      "episcopate_start": "1557",
+      "episcopate_end": "1579",
+      "note": ""
+    },
+    {
+      "number": "47.",
+      "name": "Zachariáš Mošovský (Zakariás Mossóczy)",
+      "episcopate_start": "1582",
+      "episcopate_end": "1587",
+      "note": ""
+    },
+    {
+      "number": "48.",
+      "name": "Štefan III. Fejérkövy (Fehérkövy)",
+      "episcopate_start": "1587",
+      "episcopate_end": "1596",
+      "note": ""
+    },
+    {
+      "number": "49.",
+      "name": "František Forgáč",
+      "episcopate_start": "1596",
+      "episcopate_end": "1607",
+      "note": ""
+    },
+    {
+      "number": "50.",
+      "name": "Štefan Szuhay (Štefan IV.)",
+      "episcopate_start": "1607",
+      "episcopate_end": "† 9. jún 1608",
+      "note": ""
+    },
+    {
+      "number": "51.",
+      "name": "Valentín Lépeš",
+      "episcopate_start": "1608",
+      "episcopate_end": "1619",
+      "note": ""
+    },
+    {
+      "number": "52.",
+      "name": "Ján Telegdy (Ján IV.)",
+      "episcopate_start": "marec 1619",
+      "episcopate_end": "1624",
+      "note": "vymenovaný za arcibiskupa v Kaloči"
+    },
+    {
+      "number": "53.",
+      "name": "Štefan V. Bošnák",
+      "episcopate_start": "1644",
+      "episcopate_end": "",
+      "note": ""
+    },
+    {
+      "number": "54.",
+      "name": "Ján Püsky (Ján V.)",
+      "episcopate_start": "1645",
+      "episcopate_end": "1648",
+      "note": ""
+    },
+    {
+      "number": "55.",
+      "name": "Juraj II. Slepčiansky Pohronec",
+      "episcopate_start": "1648",
+      "episcopate_end": "1666",
+      "note": ""
+    },
+    {
+      "number": "56.",
+      "name": "Leopold Kolonič (Leopold Karl von Kollonitsch)",
+      "episcopate_start": "1666",
+      "episcopate_end": "1669",
+      "note": ""
+    },
+    {
+      "number": "57.",
+      "name": "Tomáš III. Pálffy",
+      "episcopate_start": "1669",
+      "episcopate_end": "1679",
+      "note": ""
+    },
+    {
+      "number": "58.",
+      "name": "Ján Gubasóczy (Ján VI.)",
+      "episcopate_start": "1679",
+      "episcopate_end": "1685",
+      "note": "vymenovaný za arcibiskupa v Kaloči"
+    },
+    {
+      "number": "59.",
+      "name": "Peter III. Korompaj",
+      "episcopate_start": "1686",
+      "episcopate_end": "1690",
+      "note": ""
+    },
+    {
+      "number": "60.",
+      "name": "Jakub II. Haško",
+      "episcopate_start": "1690",
+      "episcopate_end": "1691",
+      "note": ""
+    },
+    {
+      "number": "61.",
+      "name": "Blažej I. Jáklin",
+      "episcopate_start": "1691",
+      "episcopate_end": "1695",
+      "note": ""
+    },
+    {
+      "number": "62.",
+      "name": "Ladislav Matiašovský",
+      "episcopate_start": "1696",
+      "episcopate_end": "1705",
+      "note": ""
+    },
+    {
+      "number": "63.",
+      "name": "Ladislav IV. Adam Mikuláš Erdödi",
+      "episcopate_start": "1706",
+      "episcopate_end": "1736",
+      "note": ""
+    },
+    {
+      "number": "64.",
+      "name": "Johann Ernst Harrach (Ján VII.)",
+      "episcopate_start": "1738",
+      "episcopate_end": "1739",
+      "note": ""
+    },
+    {
+      "number": "65.",
+      "name": "Imrich I. Gabriel Esterházi",
+      "episcopate_start": "1740",
+      "episcopate_end": "1763",
+      "note": ""
+    },
+    {
+      "number": "66.",
+      "name": "Ján Gustíni-Zubrohlavský (Ján VIII.)",
+      "episcopate_start": "1. január 1764",
+      "episcopate_end": "† 31. január 1777",
+      "note": ""
+    },
+    {
+      "number": "uprázdnený stolec",
+      "name": "uprázdnený stolec",
+      "episcopate_start": "1777",
+      "episcopate_end": "1780",
+      "note": ""
+    },
+    {
+      "number": "67.",
+      "name": "Anton Révai",
+      "episcopate_start": "1780",
+      "episcopate_end": "1783",
+      "note": ""
+    },
+    {
+      "number": "uprázdnený stolec",
+      "name": "uprázdnený stolec",
+      "episcopate_start": "1783",
+      "episcopate_end": "1787",
+      "note": ""
+    },
+    {
+      "number": "68.",
+      "name": "František Xaver Fuchs",
+      "episcopate_start": "1787",
+      "episcopate_end": "1804",
+      "note": ""
+    },
+    {
+      "number": "uprázdnený stolec",
+      "name": "uprázdnený stolec",
+      "episcopate_start": "1804",
+      "episcopate_end": "1808",
+      "note": ""
+    },
+    {
+      "number": "69.",
+      "name": "Jozef Kluch (Jozef I.)",
+      "episcopate_start": "1808",
+      "episcopate_end": "1826",
+      "note": ""
+    },
+    {
+      "number": "70.",
+      "name": "Jozef Vurum (Jozef II.)",
+      "episcopate_start": "1827",
+      "episcopate_end": "1838",
+      "note": ""
+    },
+    {
+      "number": "71.",
+      "name": "Imrich Palugyay",
+      "episcopate_start": "1838",
+      "episcopate_end": "† 27. júl 1858",
+      "note": ""
+    },
+    {
+      "number": "72.",
+      "name": "Augustín Krištof Mikuláš Štefan Roškováni",
+      "episcopate_start": "1859",
+      "episcopate_end": "1892",
+      "note": ""
+    },
+    {
+      "number": "73.",
+      "name": "Imrich Bende",
+      "episcopate_start": "19. január 1893",
+      "episcopate_end": "† 26. marec 1911",
+      "note": ""
+    },
+    {
+      "number": "74.",
+      "name": "Viliam Baťán",
+      "episcopate_start": "18. marec 1911",
+      "episcopate_end": "16. december 1920",
+      "note": "uvoľnený z funkcie"
+    },
+    {
+      "number": "75.",
+      "name": "Karol Kmeťko",
+      "episcopate_start": "13. november 1920",
+      "episcopate_end": "† 22. december 1948",
+      "note": "arcibiskup ad personam"
+    },
+    {
+      "number": "76.",
+      "name": "Eduard Nécsey",
+      "episcopate_start": "1949",
+      "episcopate_end": "† 19. jún 1968",
+      "note": "apoštolský administrátor"
+    },
+    {
+      "number": "77.",
+      "name": "Ján Pásztor (Ján IX.)",
+      "episcopate_start": "19. február 1973",
+      "episcopate_end": "† 8. november 1988",
+      "note": ""
+    },
+    {
+      "number": "78.",
+      "name": "Ján Chryzostom kardinál Korec (Ján X.)",
+      "episcopate_start": "6. február 1990",
+      "episcopate_end": "16. júl 2005",
+      "note": "† 24. október 2015"
+    },
+    {
+      "number": "79.",
+      "name": "Viliam Judák",
+      "episcopate_start": "9. jún 2005",
+      "episcopate_end": "",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Nitrianski biskupi – zoznam - Free Download",
+    "description": "Chronologický zoznam biskupov Nitrianskej diecézy od roku 880 po súčasnosť so začiatkom a koncom episkopátu a poznámkami. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nitrianski biskupi – zoznam | ListBase",
+    "seo_description": "Download Nitrianski biskupi – zoznam — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_nitrianskych_biskupov"
+    ]
+  }
+}
