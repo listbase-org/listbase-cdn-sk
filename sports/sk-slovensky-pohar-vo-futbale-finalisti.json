@@ -1,0 +1,450 @@
+{
+  "id": "sk-slovensky-pohar-vo-futbale-finalisti",
+  "name": "Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov",
+  "title": "Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov",
+  "description": "Prehľad finálových zápasov Slovenského pohára vo futbale od ročníka 1969/70: víťaz, finalista, výsledok a dejisko finále.",
+  "category": "sports",
+  "source": "https://sk.wikipedia.org/wiki/Slovenský_pohár_vo_futbale",
+  "source_url": "https://sk.wikipedia.org/wiki/Slovenský_pohár_vo_futbale",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    },
+    {
+      "key": "final_venue",
+      "label": "Final Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1969/70",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Dukla Banská Bystrica",
+      "result": "2:2, 1:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1970/71",
+      "winner": "Spartak Trnava",
+      "runner_up": "Slovan Bratislava",
+      "result": "2:0, 0:1",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1971/72",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Spartak Trnava",
+      "result": "1:2, 4:1 pp",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1972/73",
+      "winner": "VSS Košice",
+      "runner_up": "Tatran Prešov",
+      "result": "3:0, 3:3",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1973/74",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Spartak Trnava",
+      "result": "0:0, 2:2 pp (6:5 pk)",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1974/75",
+      "winner": "Spartak Trnava",
+      "runner_up": "AC Nitra",
+      "result": "2:0, 1:2",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1975/76",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Inter Bratislava",
+      "result": "0:0, 2:1",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1976/77",
+      "winner": "Lokomotíva Košice",
+      "runner_up": "ZVL Žilina",
+      "result": "0:2, 4:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1977/78",
+      "winner": "Jednota Trenčín",
+      "runner_up": "Slovan Bratislava",
+      "result": "1:0, 3:1",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1978/79",
+      "winner": "Lokomotíva Košice",
+      "runner_up": "Inter Bratislava",
+      "result": "2:2, 3:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1979/80",
+      "winner": "ZŤS Košice",
+      "runner_up": "ZVL Žilina",
+      "result": "2:4, 5:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1980/81",
+      "winner": "Dukla Banská Bystrica",
+      "runner_up": "ZŤS Košice",
+      "result": "1:1, 1:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1981/82",
+      "winner": "Slovan Bratislava",
+      "runner_up": "ZŤS Petržalka",
+      "result": "3:1, 0:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1982/83",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Plastika Nitra",
+      "result": "0:0, 1:1",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1983/84",
+      "winner": "Inter Bratislava",
+      "runner_up": "Dukla Banská Bystrica",
+      "result": "2:0, 1:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1984/85",
+      "winner": "Lokomotíva Košice",
+      "runner_up": "Tatran Prešov",
+      "result": "1:1, 1:0",
+      "final_venue": "Domáce štadióny klubov (systém doma - vonku)"
+    },
+    {
+      "season": "1985/86",
+      "winner": "Spartak Trnava",
+      "runner_up": "ZVL Žilina",
+      "result": "1:0",
+      "final_venue": "Prievidza"
+    },
+    {
+      "season": "1986/87",
+      "winner": "DAC Dunajská Streda",
+      "runner_up": "Plastika Nitra",
+      "result": "0:0 (6:5 pk)",
+      "final_venue": "Trnava"
+    },
+    {
+      "season": "1987/88",
+      "winner": "Inter Bratislava",
+      "runner_up": "Spartak Trnava",
+      "result": "1:0",
+      "final_venue": "Trenčín"
+    },
+    {
+      "season": "1988/89",
+      "winner": "Slovan Bratislava",
+      "runner_up": "ZVL Považská Bystrica",
+      "result": "2:1",
+      "final_venue": "Hlohovec"
+    },
+    {
+      "season": "1989/90",
+      "winner": "Inter Bratislava",
+      "runner_up": "ZVL Žilina",
+      "result": "6:0",
+      "final_venue": "Žiar nad Hronom"
+    },
+    {
+      "season": "1990/91",
+      "winner": "Spartak Trnava",
+      "runner_up": "FC Nitra",
+      "result": "1:0",
+      "final_venue": "Ružomberok"
+    },
+    {
+      "season": "1991/92",
+      "winner": "Tatran Prešov",
+      "runner_up": "Lokomotíva Košice",
+      "result": "2:0",
+      "final_venue": "Dolný Kubín"
+    },
+    {
+      "season": "1992/93",
+      "winner": "1. FC Košice",
+      "runner_up": "DAC Dunajská Streda",
+      "result": "0:0 (5:4 pk)",
+      "final_venue": "Rimavská Sobota"
+    },
+    {
+      "season": "1993/94",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Tatran Prešov",
+      "result": "2:1 pp",
+      "final_venue": "Brezno"
+    },
+    {
+      "season": "1994/95",
+      "winner": "Inter Bratislava",
+      "runner_up": "DAC Dunajská Streda",
+      "result": "1:1 pp (3:1 pk)",
+      "final_venue": "Dubnica nad Váhom"
+    },
+    {
+      "season": "1995/96",
+      "winner": "Chemlon Humenné",
+      "runner_up": "Spartak Trnava",
+      "result": "2:1",
+      "final_venue": "Vranov nad Topľou"
+    },
+    {
+      "season": "1996/97",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Tatran Prešov",
+      "result": "1:0",
+      "final_venue": "Trenčín"
+    },
+    {
+      "season": "1997/98",
+      "winner": "Spartak Trnava",
+      "runner_up": "1. FC Košice",
+      "result": "2:0",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "1998/99",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Dukla Banská Bystrica",
+      "result": "3:0",
+      "final_venue": "Žiar nad Hronom"
+    },
+    {
+      "season": "1999/00",
+      "winner": "Inter Bratislava",
+      "runner_up": "1. FC Košice",
+      "result": "1:1 pp (4:2 pk)",
+      "final_venue": "Prešov"
+    },
+    {
+      "season": "2000/01",
+      "winner": "Inter Bratislava",
+      "runner_up": "MFK Ružomberok",
+      "result": "1:0",
+      "final_venue": "Dubnica nad Váhom"
+    },
+    {
+      "season": "2001/02",
+      "winner": "VTJ Koba Senec",
+      "runner_up": "Matador Púchov",
+      "result": "1:1 pp (4:2 pk)",
+      "final_venue": "Považská Bystrica"
+    },
+    {
+      "season": "2002/03",
+      "winner": "Matador Púchov",
+      "runner_up": "Slovan Bratislava",
+      "result": "2:1 pp",
+      "final_venue": "Topoľčany"
+    },
+    {
+      "season": "2003/04",
+      "winner": "Artmedia Petržalka",
+      "runner_up": "FC Steel Trans Ličartovce",
+      "result": "2:0",
+      "final_venue": "Dunajská Streda"
+    },
+    {
+      "season": "2004/05",
+      "winner": "Dukla Banská Bystrica",
+      "runner_up": "Artmedia Petržalka",
+      "result": "2:1",
+      "final_venue": "Nitra"
+    },
+    {
+      "season": "2005/06",
+      "winner": "MFK Ružomberok",
+      "runner_up": "Spartak Trnava",
+      "result": "0:0 pp (4:3 pk)",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "2006/07",
+      "winner": "ViOn Zlaté Moravce",
+      "runner_up": "VTJ Koba Senec",
+      "result": "4:0",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "2007/08",
+      "winner": "Artmedia Petržalka",
+      "runner_up": "Spartak Trnava",
+      "result": "1:0",
+      "final_venue": "Žilina"
+    },
+    {
+      "season": "2008/09",
+      "winner": "MFK Košice",
+      "runner_up": "Artmedia Petržalka",
+      "result": "3:1",
+      "final_venue": "Senec"
+    },
+    {
+      "season": "2009/10",
+      "winner": "Slovan Bratislava",
+      "runner_up": "Spartak Trnava",
+      "result": "6:0",
+      "final_venue": "Michalovce"
+    },
+    {
+      "season": "2010/11",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MŠK Žilina",
+      "result": "3:3 pp (5:4 pk)",
+      "final_venue": "Banská Bystrica"
+    },
+    {
+      "season": "2011/12",
+      "winner": "MŠK Žilina",
+      "runner_up": "FK Senica",
+      "result": "3:2 pp",
+      "final_venue": "Bardejov"
+    },
+    {
+      "season": "2012/13",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MŠK Žilina",
+      "result": "2:0",
+      "final_venue": "Ružomberok"
+    },
+    {
+      "season": "2013/14",
+      "winner": "MFK Košice",
+      "runner_up": "Slovan Bratislava",
+      "result": "2:1",
+      "final_venue": "Myjava"
+    },
+    {
+      "season": "2014/15",
+      "winner": "AS Trenčín",
+      "runner_up": "FK Senica",
+      "result": "2:2 pp (3:2 pk)",
+      "final_venue": "Poprad"
+    },
+    {
+      "season": "2015/16",
+      "winner": "AS Trenčín",
+      "runner_up": "Slovan Bratislava",
+      "result": "3:1",
+      "final_venue": "Trnava"
+    },
+    {
+      "season": "2016/17",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MFK Skalica",
+      "result": "3:0",
+      "final_venue": "Poprad"
+    },
+    {
+      "season": "2017/18",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MFK Ružomberok",
+      "result": "3:1",
+      "final_venue": "Trnava"
+    },
+    {
+      "season": "2018/19",
+      "winner": "Spartak Trnava",
+      "runner_up": "MŠK Žilina",
+      "result": "3:3 pp (4:1 pk)",
+      "final_venue": "Nitra"
+    },
+    {
+      "season": "2019/20",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MFK Ružomberok",
+      "result": "1:0",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "2020/21",
+      "winner": "Slovan Bratislava",
+      "runner_up": "MŠK Žilina",
+      "result": "2:1 pp",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "2021/22",
+      "winner": "Spartak Trnava",
+      "runner_up": "Slovan Bratislava",
+      "result": "2:1 pp",
+      "final_venue": "Bratislava"
+    },
+    {
+      "season": "2022/23",
+      "winner": "Spartak Trnava",
+      "runner_up": "Slovan Bratislava",
+      "result": "3:1 pp",
+      "final_venue": "Trnava"
+    },
+    {
+      "season": "2023/24",
+      "winner": "MFK Ružomberok",
+      "runner_up": "Spartak Trnava",
+      "result": "1 : 0",
+      "final_venue": "Košice"
+    },
+    {
+      "season": "2024/25",
+      "winner": "Spartak Trnava",
+      "runner_up": "MFK Ružomberok",
+      "result": "1 : 0",
+      "final_venue": "Dunajská Streda"
+    },
+    {
+      "season": "2025/26",
+      "winner": "MŠK Žilina",
+      "runner_up": "FC Košice",
+      "result": "3 : 1",
+      "final_venue": "Žilina"
+    }
+  ],
+  "meta": {
+    "title": "Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov - Free Download",
+    "description": "Prehľad finálových zápasov Slovenského pohára vo futbale od ročníka 1969/70: víťaz, finalista, výsledok a dejisko finále. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov | ListBase",
+    "seo_description": "Download Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Slovenský_pohár_vo_futbale"
+    ]
+  }
+}

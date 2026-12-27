@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-26T02:22:58.677Z",
-  "total_datasets": 598,
-  "total_records": 294894,
+  "generated": "2026-12-27T02:19:09.976Z",
+  "total_datasets": 599,
+  "total_records": 294951,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -15666,6 +15666,32 @@
         "xlsx": {
           "name": "sk-slovenski-hokejisti-v-nhl_SK.xlsx",
           "size": 12581
+        }
+      }
+    },
+    {
+      "id": "sk-slovensky-pohar-vo-futbale-finalisti",
+      "name": "Slovenský pohár vo futbale – víťazi a finalisti podľa ročníkov",
+      "category": "sports",
+      "record_count": 57,
+      "columns": [
+        "season",
+        "winner",
+        "runner_up",
+        "result",
+        "final_venue"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Slovenský_pohár_vo_futbale",
+      "updated": "2026-12",
+      "size": 12460,
+      "files": {
+        "csv": {
+          "name": "sk-slovensky-pohar-vo-futbale-finalisti_SK.csv",
+          "size": 4637
+        },
+        "xlsx": {
+          "name": "sk-slovensky-pohar-vo-futbale-finalisti_SK.xlsx",
+          "size": 9125
         }
       }
     },
