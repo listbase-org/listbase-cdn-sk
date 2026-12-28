@@ -1,0 +1,244 @@
+{
+  "id": "sk-reholne-rady-a-zdruzenia",
+  "name": "Mužské rehoľné rády a združenia pôsobiace na Slovensku",
+  "title": "Mužské rehoľné rády a združenia pôsobiace na Slovensku",
+  "description": "Mužské rehoľné rády a združenia pôsobiace na Slovensku so slovenským a latinským názvom, ľudovým označením a skratkou.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "name_sk",
+      "label": "Name Sk",
+      "type": "string"
+    },
+    {
+      "key": "name_latin",
+      "label": "Name Latin",
+      "type": "string"
+    },
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name_sk": "Hospitálska rehoľa sv. Jána z Boha",
+      "name_latin": "Ordo Hospitalarius",
+      "common_name": "Milosrdní bratia",
+      "abbreviation": "OH"
+    },
+    {
+      "name_sk": "Inštitút školských bratov",
+      "name_latin": "Fratres scholarum christianarum",
+      "common_name": "Školskí bratia",
+      "abbreviation": "FSC"
+    },
+    {
+      "name_sk": "Kanonický rád premonštrátov",
+      "name_latin": "Praemonstratenses, Sacer et Candidus Ordo Canonicorum regularium Praemonstratensium",
+      "common_name": "Premonštráti",
+      "abbreviation": "OPraem"
+    },
+    {
+      "name_sk": "Kongregácia bratov Tešiteľov z Gethseman",
+      "name_latin": "Congregatio fratrum consolatorum de Gethsemani",
+      "common_name": "Tešitelia",
+      "abbreviation": "CCG"
+    },
+    {
+      "name_sk": "Kongregácia kňazov Najsvätejšieho Srdca Ježišovho",
+      "name_latin": "Sacerdotes Cordis Jesu",
+      "common_name": "Dehoniáni",
+      "abbreviation": "SCJ"
+    },
+    {
+      "name_sk": "Kongregácia Kristových legionárov",
+      "name_latin": "Congregatio Legionariorum Christi",
+      "common_name": "Kristovi legionári",
+      "abbreviation": "LC"
+    },
+    {
+      "name_sk": "Kongregácia misionárov Najsvätejšieho Srdca Ježišovho",
+      "name_latin": "Congregatio Missionariorum Sacratissimi Cordis Iesu",
+      "common_name": "",
+      "abbreviation": "MSC"
+    },
+    {
+      "name_sk": "Kongregácia Najsvätejšieho Vykupiteľa (východný a západný obrad)",
+      "name_latin": "Congregatio Sanctissimi Redemptoris",
+      "common_name": "Redemptoristi",
+      "abbreviation": "CSsR"
+    },
+    {
+      "name_sk": "Kongregácia oblátov sv. Jozefa",
+      "name_latin": "Congregatio Oblatorum S. Ioseph",
+      "common_name": "Obláti",
+      "abbreviation": "OSJ"
+    },
+    {
+      "name_sk": "Kongregácia rogacionistov Srdca Ježišovho",
+      "name_latin": "Congregatio Rogationistarum a Corde Iesu",
+      "common_name": "",
+      "abbreviation": "RCJ"
+    },
+    {
+      "name_sk": "Misijná spoločnosť sv. Vincenta de Paul",
+      "name_latin": "Congregatio Missionis",
+      "common_name": "Vincentíni alebo Lazaristi",
+      "abbreviation": "CM"
+    },
+    {
+      "name_sk": "Misionári Matky Božej Lasalettskej",
+      "name_latin": "Congregatio Missionariorum Dominae Nostrae a La Salette",
+      "common_name": "Saletíni",
+      "abbreviation": "MS"
+    },
+    {
+      "name_sk": "Misionári Najsvätejších Sŕdc Pána Ježiša a Panny Márie",
+      "name_latin": "Congregatio Missionariorum a Sacris Cordibus Iesu et Mariae",
+      "common_name": "",
+      "abbreviation": "MSSCC"
+    },
+    {
+      "name_sk": "Rád svätého Bazila Veľkého ( gréckokatolíci )",
+      "name_latin": "Ordo Sancti Basilii Magni",
+      "common_name": "Baziliáni",
+      "abbreviation": "OSBM"
+    },
+    {
+      "name_sk": "Rád bratov z domu Panny Márie Jeruzalemskej",
+      "name_latin": "Ordo Fratrum Domus Hospitalis Sanctae Mariae Teutonicorum in Jerusalem",
+      "common_name": "Nemecký rád",
+      "abbreviation": "OT"
+    },
+    {
+      "name_sk": "Rád bosých bratov preblahoslavenej Panny Márie z hory Karmel",
+      "name_latin": "Ordo Carmelitanorum discalceatorum",
+      "common_name": "Bosí karmelitáni",
+      "abbreviation": "OCD"
+    },
+    {
+      "name_sk": "Rád kazateľov",
+      "name_latin": "Ordo Praedicatorum",
+      "common_name": "Dominikáni",
+      "abbreviation": "OP"
+    },
+    {
+      "name_sk": "Rád menších bratov kapucínov",
+      "name_latin": "Ordo Fratrum Minorum Capucinorum",
+      "common_name": "Kapucíni",
+      "abbreviation": "OFMCap"
+    },
+    {
+      "name_sk": "Rád svätého Pavla Prvého Pustovníka",
+      "name_latin": "",
+      "common_name": "Pavlíni",
+      "abbreviation": "OSPPE"
+    },
+    {
+      "name_sk": "Rehoľa menších bratov konventuálov minoritov",
+      "name_latin": "Ordo Fratrum Minorum Conventualium",
+      "common_name": "Minoriti",
+      "abbreviation": "OFMConv"
+    },
+    {
+      "name_sk": "Rehoľa kamiliánov",
+      "name_latin": "Ordo Clericorum Regularium Ministrantium Infirmis",
+      "common_name": "Kamiliáni",
+      "abbreviation": "OSCam"
+    },
+    {
+      "name_sk": "Rehoľa menších bratov františkánov",
+      "name_latin": "Ordo fratrum minorum",
+      "common_name": "Františkáni",
+      "abbreviation": "OFM"
+    },
+    {
+      "name_sk": "Rehoľa piaristov",
+      "name_latin": "Ordo Clericorum regularium pauperum Matris Dei Scholarum Piarum",
+      "common_name": "Piaristi",
+      "abbreviation": "SchP"
+    },
+    {
+      "name_sk": "Rehoľa svätého Augustína",
+      "name_latin": "Ordo sancti Augustini",
+      "common_name": "Augustiniáni",
+      "abbreviation": "OSA"
+    },
+    {
+      "name_sk": "Rehoľa svätého Benedikta",
+      "name_latin": "Ordo Sancti Benedicti",
+      "common_name": "Benediktíni",
+      "abbreviation": "OSB"
+    },
+    {
+      "name_sk": "Rehoľná spoločnosť kňazov mariánov os Nepoškvrneného počatia Panny Márie",
+      "name_latin": "Congregatio Clericorum Marianorum",
+      "common_name": "Mariáni",
+      "abbreviation": "MIC"
+    },
+    {
+      "name_sk": "Saleziáni Don Bosca",
+      "name_latin": "Societas Sancti Francisci Salesii",
+      "common_name": "Saleziáni",
+      "abbreviation": "SDB"
+    },
+    {
+      "name_sk": "Spoločnosť Božieho Slova",
+      "name_latin": "Societas Verbi Divini",
+      "common_name": "Verbisti/misionári verbisti",
+      "abbreviation": "SVD"
+    },
+    {
+      "name_sk": "Spoločnosť Božského Spasiteľa",
+      "name_latin": "Societas Divini Salvatoris",
+      "common_name": "Salvatoriáni",
+      "abbreviation": "SDS"
+    },
+    {
+      "name_sk": "Spoločnosť Ježišova",
+      "name_latin": "Societas Jesu",
+      "common_name": "Jezuiti",
+      "abbreviation": "SJ"
+    },
+    {
+      "name_sk": "Spoločnosť katolíckeho apoštolátu",
+      "name_latin": "Societas Apostolatus Catholici",
+      "common_name": "Pallotíni",
+      "abbreviation": "SAC"
+    },
+    {
+      "name_sk": "Spoločnosť kňazov mariánov od nepoškvrneného počatia Panny Márie",
+      "name_latin": "Congregatio Clericorum Marianorum ab Immaculata Conceptione beatae Virginae Mariae",
+      "common_name": "",
+      "abbreviation": "MIC"
+    },
+    {
+      "name_sk": "Kongregácia zmŕtvychvstania nášho Pána Ježiša Krista",
+      "name_latin": "Congregatio a Resurrectione Domini Nostri Jesu Christi",
+      "common_name": "Resurekcionisti",
+      "abbreviation": "CR"
+    }
+  ],
+  "meta": {
+    "title": "Mužské rehoľné rády a združenia pôsobiace na Slovensku - Free Download",
+    "description": "Mužské rehoľné rády a združenia pôsobiace na Slovensku so slovenským a latinským názvom, ľudovým označením a skratkou. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mužské rehoľné rády a združenia pôsobiace na Slovensku | ListBase",
+    "seo_description": "Download Mužské rehoľné rády a združenia pôsobiace na Slovensku — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

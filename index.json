@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-27T02:19:30.499Z",
-  "total_datasets": 601,
-  "total_records": 295228,
+  "generated": "2026-12-28T02:14:25.958Z",
+  "total_datasets": 602,
+  "total_records": 295261,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15347,6 +15347,31 @@
         "xlsx": {
           "name": "sk-prirodzeny-pohyb-obyvatelstva_SK.xlsx",
           "size": 13001
+        }
+      }
+    },
+    {
+      "id": "sk-reholne-rady-a-zdruzenia",
+      "name": "Mužské rehoľné rády a združenia pôsobiace na Slovensku",
+      "category": "society",
+      "record_count": 33,
+      "columns": [
+        "name_sk",
+        "name_latin",
+        "common_name",
+        "abbreviation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8200,
+      "files": {
+        "csv": {
+          "name": "sk-reholne-rady-a-zdruzenia_SK.csv",
+          "size": 3489
+        },
+        "xlsx": {
+          "name": "sk-reholne-rady-a-zdruzenia_SK.xlsx",
+          "size": 8872
         }
       }
     },
