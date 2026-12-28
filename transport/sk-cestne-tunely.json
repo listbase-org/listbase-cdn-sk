@@ -1,0 +1,262 @@
+{
+  "id": "sk-cestne-tunely",
+  "name": "Cestné tunely na Slovensku",
+  "title": "Cestné tunely na Slovensku",
+  "description": "Zoznam cestných tunelov na Slovensku s dĺžkou, úsekom cesty a stavom (v prevádzke, vo výstavbe alebo plán).",
+  "category": "transport",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    },
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Baba",
+      "length": "4 020 m",
+      "section": "Zvolen – Šahy",
+      "status": "plán"
+    },
+    {
+      "name": "Biela skala",
+      "length": "515 m",
+      "section": "Nižná – Dlhá nad Oravou",
+      "status": "plán"
+    },
+    {
+      "name": "Biely Potok",
+      "length": "1 395 m",
+      "section": "Liptovská Osada – Ružomberok , juh",
+      "status": "plán"
+    },
+    {
+      "name": "Bikoš",
+      "length": "1 155 m",
+      "section": "Prešov , severný obchvat",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Bôrik",
+      "length": "995 m",
+      "section": "Mengusovce – Poprad , západ",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Branisko",
+      "length": "4 975 m",
+      "section": "Beharovce – Široké",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Čebrať",
+      "length": "3 619 m",
+      "section": "Hubová – Ivachnová",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Čertov vrch",
+      "length": "1 030 m",
+      "section": "Horná Štubňa , juh – Šášovské Podhradie",
+      "status": "plán"
+    },
+    {
+      "name": "Dargov",
+      "length": "1 050 m",
+      "section": "Bidovce – Dargov",
+      "status": "plán"
+    },
+    {
+      "name": "Dolný Kubín",
+      "length": "3 004 + 1 669 m",
+      "section": "Dolný Kubín , sever – Dolný Kubín , juh",
+      "status": "plán"
+    },
+    {
+      "name": "Hanišberg",
+      "length": "2 800 m",
+      "section": "Zvolen – Šahy",
+      "status": "plán"
+    },
+    {
+      "name": "Havran",
+      "length": "2 807 m",
+      "section": "Turany – Hubová",
+      "status": "plán"
+    },
+    {
+      "name": "Horelica",
+      "length": "605 m",
+      "section": "Oščadnica – Čadca , Bukov",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Hradište",
+      "length": "8 385 m",
+      "section": "Slovenská Ľupča – Korytnica",
+      "status": "plán"
+    },
+    {
+      "name": "Chotômka",
+      "length": "595 m",
+      "section": "Pravotice – Dolné Vestenice",
+      "status": "plán"
+    },
+    {
+      "name": "Karpaty",
+      "length": "10 990 m",
+      "section": "Bratislava , Rača – Bratislava , Záhorská Bystrica",
+      "status": "plán"
+    },
+    {
+      "name": "Korbeľka",
+      "length": "5 868 m",
+      "section": "Turany – Hubová",
+      "status": "plán"
+    },
+    {
+      "name": "Korytnica",
+      "length": "927 m",
+      "section": "Korytnica – Liptovská Osada",
+      "status": "plán"
+    },
+    {
+      "name": "Lučivná",
+      "length": "250 m",
+      "section": "Važec – Mengusovce",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Okruhliak",
+      "length": "1 917 m",
+      "section": "Prešov , severný obchvat",
+      "status": "vo výstavbe"
+    },
+    {
+      "name": "Osada",
+      "length": "142 + 814 m",
+      "section": "Korytnica – Liptovská Osada",
+      "status": "plán"
+    },
+    {
+      "name": "Ovčiarsko",
+      "length": "2 367 m",
+      "section": "Hričovské Podhradie – Lietavská Lúčka",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Plešivec",
+      "length": "2 572 m",
+      "section": "Tornaľa – Gombasek",
+      "status": "plán"
+    },
+    {
+      "name": "Poľana",
+      "length": "898 m / 892 m",
+      "section": "Svrčinovec – Skalité",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Považský Chlmec",
+      "length": "2 249 m",
+      "section": "Žilina , Strážov – Žilina , Brodno",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Prešov",
+      "length": "2 244 m / 2 224 m",
+      "section": "Prešov , západ – Prešov , juh",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Prielohy",
+      "length": "2 880 m",
+      "section": "Nováky – Žiar nad Hronom , sever",
+      "status": "plán"
+    },
+    {
+      "name": "Remata",
+      "length": "3 060 m",
+      "section": "Horná Štubňa , juh – Ráztočno",
+      "status": "plán"
+    },
+    {
+      "name": "Sitina",
+      "length": "1 440 m / 1 415 m",
+      "section": "Bratislava , Polianky – Bratislava , Mlynská dolina",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Soroška",
+      "length": "4 282 m",
+      "section": "Rožňava – Jablonov nad Turňou",
+      "status": "plán"
+    },
+    {
+      "name": "Stratenský tunel",
+      "length": "319 m",
+      "section": "Stratená – Vernár",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Svrčinovec",
+      "length": "420 m / 445 m",
+      "section": "Svrčinovec – Skalité",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Šajba",
+      "length": "650 m",
+      "section": "Nováky – Žiar nad Hronom , sever",
+      "status": "plán"
+    },
+    {
+      "name": "Šibenik",
+      "length": "588 m",
+      "section": "Jánovce – Jablonov , II. úsek",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Višňové",
+      "length": "7 520 m",
+      "section": "Lietavská Lúčka – Dubná Skala",
+      "status": "v prevádzke"
+    },
+    {
+      "name": "Žilina",
+      "length": "687 m",
+      "section": "Hričovské Podhradie – Lietavská Lúčka",
+      "status": "v prevádzke"
+    }
+  ],
+  "meta": {
+    "title": "Cestné tunely na Slovensku - Free Download",
+    "description": "Zoznam cestných tunelov na Slovensku s dĺžkou, úsekom cesty a stavom (v prevádzke, vo výstavbe alebo plán). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cestné tunely na Slovensku | ListBase",
+    "seo_description": "Download Cestné tunely na Slovensku — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku"
+    ]
+  }
+}

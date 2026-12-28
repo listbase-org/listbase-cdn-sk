@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-28T02:14:34.485Z",
-  "total_datasets": 603,
-  "total_records": 295435,
+  "generated": "2026-12-28T02:14:43.409Z",
+  "total_datasets": 604,
+  "total_records": 295471,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "units",
@@ -16955,6 +16955,31 @@
         "xlsx": {
           "name": "sk-bratislavsky-unlocode_SK.xlsx",
           "size": 10972
+        }
+      }
+    },
+    {
+      "id": "sk-cestne-tunely",
+      "name": "Cestné tunely na Slovensku",
+      "category": "transport",
+      "record_count": 36,
+      "columns": [
+        "name",
+        "length",
+        "section",
+        "status"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_cestných_tunelov_na_Slovensku",
+      "updated": "2026-12",
+      "size": 6819,
+      "files": {
+        "csv": {
+          "name": "sk-cestne-tunely_SK.csv",
+          "size": 2472
+        },
+        "xlsx": {
+          "name": "sk-cestne-tunely_SK.xlsx",
+          "size": 8418
         }
       }
     },
