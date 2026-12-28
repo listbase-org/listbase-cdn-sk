@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-28T02:14:25.958Z",
-  "total_datasets": 602,
-  "total_records": 295261,
+  "generated": "2026-12-28T02:14:34.485Z",
+  "total_datasets": 603,
+  "total_records": 295435,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "finance",
@@ -2735,6 +2735,30 @@
         "xlsx": {
           "name": "sk-zaniknute-televizne-stanice_SK.xlsx",
           "size": 7860
+        }
+      }
+    },
+    {
+      "id": "sk-chranene-arealy",
+      "name": "Chránené areály na Slovensku",
+      "category": "environment",
+      "record_count": 174,
+      "columns": [
+        "number",
+        "name",
+        "district"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_chránených_areálov_na_Slovensku",
+      "updated": "2026-12",
+      "size": 20752,
+      "files": {
+        "csv": {
+          "name": "sk-chranene-arealy_SK.csv",
+          "size": 8383
+        },
+        "xlsx": {
+          "name": "sk-chranene-arealy_SK.xlsx",
+          "size": 12463
         }
       }
     },

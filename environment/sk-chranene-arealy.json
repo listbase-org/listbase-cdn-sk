@@ -1,0 +1,911 @@
+{
+  "id": "sk-chranene-arealy",
+  "name": "Chránené areály na Slovensku",
+  "title": "Chránené areály na Slovensku",
+  "description": "Zoznam chránených areálov na Slovensku s poradovým číslom, názvom a okresom.",
+  "category": "environment",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_chránených_areálov_na_Slovensku",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_chránených_areálov_na_Slovensku",
+  "updated": "2026-12",
+  "record_count": 174,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1.",
+      "name": "Alúvium Blhu",
+      "district": "Rimavská Sobota"
+    },
+    {
+      "number": "2.",
+      "name": "Alúvium Paríža",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "3.",
+      "name": "Arborétum Borová hora",
+      "district": "Zvolen"
+    },
+    {
+      "number": "4.",
+      "name": "Arborétum Kysihýbeľ",
+      "district": "Banská Štiavnica"
+    },
+    {
+      "number": "5.",
+      "name": "Arborétum Mlyňany",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "6.",
+      "name": "Bajdel",
+      "district": "Bratislava II"
+    },
+    {
+      "number": "7.",
+      "name": "Banskoštiavnická botanická záhrada (Botanická záhrada)",
+      "district": "Banská Štiavnica"
+    },
+    {
+      "number": "8.",
+      "name": "Banskoštiavnická kalvária",
+      "district": "Banská Štiavnica"
+    },
+    {
+      "number": "9.",
+      "name": "Bodický rybník",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "10.",
+      "name": "Borovicový háj v Kováčovej",
+      "district": "Zvolen"
+    },
+    {
+      "number": "11.",
+      "name": "Borovicový háj v Liptovskej Sielnici",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "12.",
+      "name": "Borovicový lesík",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "13.",
+      "name": "Bôrik",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "14.",
+      "name": "Budinský les",
+      "district": "Lučenec"
+    },
+    {
+      "number": "15.",
+      "name": "Búdkovianske rybníky (Budkovianske rybníky)",
+      "district": "Skalica"
+    },
+    {
+      "number": "16.",
+      "name": "Červený rak",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "17.",
+      "name": "Dedova jama",
+      "district": "Hlohovec"
+    },
+    {
+      "number": "18.",
+      "name": "Dolný hon",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "19.",
+      "name": "Dropie",
+      "district": "Komárno"
+    },
+    {
+      "number": "20.",
+      "name": "Dubnícke bane (Dubnické bane)",
+      "district": "Prešov"
+    },
+    {
+      "number": "21.",
+      "name": "Fenek",
+      "district": "Rimavská Sobota"
+    },
+    {
+      "number": "22.",
+      "name": "Gaštanová záhrada (Gaštanová záhrada I)",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "23.",
+      "name": "Geceľ",
+      "district": "Dolný Kubín"
+    },
+    {
+      "number": "24.",
+      "name": "Háj Nicové (Háj Nicovô)",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "25.",
+      "name": "Háj pred Teplou dolinou (Háj pred dolinou Teplô)",
+      "district": "Ružomberok"
+    },
+    {
+      "number": "26.",
+      "name": "Háj v Liptovskej Osade",
+      "district": "Ružomberok"
+    },
+    {
+      "number": "27.",
+      "name": "Háj v Smrečanoch",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "28.",
+      "name": "Hikóriový porast (Malá obora)",
+      "district": "Rimavská Sobota"
+    },
+    {
+      "number": "29.",
+      "name": "Hlboká cesta",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "30.",
+      "name": "Holá hora",
+      "district": "Prešov"
+    },
+    {
+      "number": "31.",
+      "name": "Holiča (Príbelské jasene)",
+      "district": "Veľký Krtíš"
+    },
+    {
+      "number": "32.",
+      "name": "Horský park",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "33.",
+      "name": "Hradisko",
+      "district": "Trenčín"
+    },
+    {
+      "number": "34.",
+      "name": "Hradná zeleň",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "35.",
+      "name": "Hrádocké arborétum",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "36.",
+      "name": "Hviezdoslavova aleja",
+      "district": "Námestovo"
+    },
+    {
+      "number": "37.",
+      "name": "Jakubovský parčík",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "38.",
+      "name": "Jasenina",
+      "district": "Poltár"
+    },
+    {
+      "number": "39.",
+      "name": "Jazernícke jazierko (Jazierko pri Jazernici)",
+      "district": "Turčianske Teplice"
+    },
+    {
+      "number": "40.",
+      "name": "Jelenská gaštanica",
+      "district": "Nitra"
+    },
+    {
+      "number": "41.",
+      "name": "Jubilejný les",
+      "district": "Senica"
+    },
+    {
+      "number": "42.",
+      "name": "Jurajova štôlňa",
+      "district": "Banská Štiavnica"
+    },
+    {
+      "number": "43.",
+      "name": "Kátovské jazero",
+      "district": "Skalica"
+    },
+    {
+      "number": "44.",
+      "name": "Knola",
+      "district": "Spišská Nová Ves"
+    },
+    {
+      "number": "45.",
+      "name": "Kochova záhrada",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "46.",
+      "name": "Koliba",
+      "district": "Bratislava III"
+    },
+    {
+      "number": "47.",
+      "name": "Les Škurátka",
+      "district": "Žarnovica"
+    },
+    {
+      "number": "48.",
+      "name": "Levické rybníky",
+      "district": "Levice"
+    },
+    {
+      "number": "49.",
+      "name": "Lipnica-Savarka",
+      "district": "Senica"
+    },
+    {
+      "number": "50.",
+      "name": "Lipový sad",
+      "district": "Nové Mesto nad Váhom"
+    },
+    {
+      "number": "51.",
+      "name": "Lužný les pri Laborci (Lužný les na Laborci)",
+      "district": "Michalovce"
+    },
+    {
+      "number": "52.",
+      "name": "Malé Vážky",
+      "district": "Hlohovec"
+    },
+    {
+      "number": "53.",
+      "name": "Martinovská nádrž",
+      "district": "Rimavská Sobota"
+    },
+    {
+      "number": "54.",
+      "name": "Meandre Kamenistého potoka",
+      "district": "Brezno"
+    },
+    {
+      "number": "55.",
+      "name": "Medzianske skalky",
+      "district": "Vranov nad Topľou"
+    },
+    {
+      "number": "56.",
+      "name": "Mierový háj",
+      "district": "Ružomberok"
+    },
+    {
+      "number": "57.",
+      "name": "Mirovského záhrada",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "58.",
+      "name": "Mitrová",
+      "district": "Brezno"
+    },
+    {
+      "number": "59.",
+      "name": "Mošovské aleje (Mošovecké aleje)",
+      "district": "Turčianske Teplice"
+    },
+    {
+      "number": "60.",
+      "name": "Mŕtve rameno Lipa",
+      "district": "Skalica"
+    },
+    {
+      "number": "61.",
+      "name": "Nemocničná záhrada",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "62.",
+      "name": "Nemocničný park",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "63.",
+      "name": "Okšovské duby",
+      "district": "Bánovce nad Bebravou"
+    },
+    {
+      "number": "64.",
+      "name": "Ostrá skala a Tupá skala",
+      "district": "Dolný Kubín"
+    },
+    {
+      "number": "65.",
+      "name": "Padelek",
+      "district": "Malacky"
+    },
+    {
+      "number": "66.",
+      "name": "Parčík pri Avione",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "67.",
+      "name": "Park Janka Kráľa v Zlatých Moravciach (Park v Zlatých Moravciach I)",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "68.",
+      "name": "Park pri hrobke Migazziovcov v Zlatých Moravciach (Park v Zlatých Moravciach II)",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "69.",
+      "name": "Park pri ihrisku v Košútoch [Park v Košútoch I (pri ihrisku)]",
+      "district": "Galanta"
+    },
+    {
+      "number": "70.",
+      "name": "Park pri kaštieli v Bohatej [Park v Bohatej II (pri kaštieli)]",
+      "district": "Komárno"
+    },
+    {
+      "number": "71.",
+      "name": "Park pri liečebnom ústave v Lefantovciach (Park v Lefantovciach I)",
+      "district": "Nitra"
+    },
+    {
+      "number": "72.",
+      "name": "Park pri materskej škole v Bohatej [Park v Bohatej I (pri materskej škole)]",
+      "district": "Komárno"
+    },
+    {
+      "number": "73.",
+      "name": "Park pri obecnom úrade v Košútoch [Park v Košútoch II (pri obecnom úrade)]",
+      "district": "Galanta"
+    },
+    {
+      "number": "74.",
+      "name": "Park v Abraháme",
+      "district": "Galanta"
+    },
+    {
+      "number": "75.",
+      "name": "Park v Adamovských Kochanovciach",
+      "district": "Trenčín"
+    },
+    {
+      "number": "76.",
+      "name": "Park v Bábe",
+      "district": "Nitra"
+    },
+    {
+      "number": "77.",
+      "name": "Park v Báči",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "78.",
+      "name": "Park v Bardoňove",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "79.",
+      "name": "Park v Beladiciach (Park v Beladiciach I)",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "80.",
+      "name": "Park v Belej",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "81.",
+      "name": "Park v Bohuniciach",
+      "district": "Levice"
+    },
+    {
+      "number": "82.",
+      "name": "Park v Brodzanoch",
+      "district": "Partizánske"
+    },
+    {
+      "number": "83.",
+      "name": "Park v Čakanoch",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "84.",
+      "name": "Park v Častkovciach",
+      "district": "Nové Mesto nad Váhom"
+    },
+    {
+      "number": "85.",
+      "name": "Park v Číčove",
+      "district": "Komárno"
+    },
+    {
+      "number": "86.",
+      "name": "Park v Gabčíkove",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "87.",
+      "name": "Park v Galante",
+      "district": "Galanta"
+    },
+    {
+      "number": "88.",
+      "name": "Park v Hájnej Novej Vsi (Park v Hájnej Novej Vsi)",
+      "district": "Topoľčany"
+    },
+    {
+      "number": "89.",
+      "name": "Park v Hokovciach",
+      "district": "Levice"
+    },
+    {
+      "number": "90.",
+      "name": "Park v Horných Lefantovciach (Park v Lefantovciach II)",
+      "district": "Nitra"
+    },
+    {
+      "number": "91.",
+      "name": "Park v Horných Semerovciach",
+      "district": "Levice"
+    },
+    {
+      "number": "92.",
+      "name": "Park v Hubiciach",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "93.",
+      "name": "Park v Hurbanove [Park v Hurbanove (pri hvezdárni)]",
+      "district": "Komárno"
+    },
+    {
+      "number": "94.",
+      "name": "Park v Klasové",
+      "district": "Nitra"
+    },
+    {
+      "number": "95.",
+      "name": "Park v Kočovciach",
+      "district": "Nové Mesto nad Váhom"
+    },
+    {
+      "number": "96.",
+      "name": "Park v Komjaticiach",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "97.",
+      "name": "Park v Kravanoch nad Dunajom",
+      "district": "Komárno"
+    },
+    {
+      "number": "98.",
+      "name": "Park v Kráľovičových Kračanoch",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "99.",
+      "name": "Park v Kyneku (Park v Nitre-Kyneku)",
+      "district": "Nitra"
+    },
+    {
+      "number": "100.",
+      "name": "Park v Lapáši",
+      "district": "Nitra"
+    },
+    {
+      "number": "101.",
+      "name": "Park v Lehniciach",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "102.",
+      "name": "Park v Leviciach",
+      "district": "Levice"
+    },
+    {
+      "number": "103.",
+      "name": "Park v Lipovej",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "104.",
+      "name": "Park v Malante (Park v Nitre-Malante)",
+      "district": "Nitra"
+    },
+    {
+      "number": "105.",
+      "name": "Park v Mani",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "106.",
+      "name": "Park v Marcelovej",
+      "district": "Komárno"
+    },
+    {
+      "number": "107.",
+      "name": "Park v Michale nad Žitavou",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "108.",
+      "name": "Park v Močenku (Park v Sládečkovciach)",
+      "district": "Šaľa"
+    },
+    {
+      "number": "109.",
+      "name": "Park v Mojmírovciach",
+      "district": "Nitra"
+    },
+    {
+      "number": "110.",
+      "name": "Park v Motešiciach",
+      "district": "Trenčín"
+    },
+    {
+      "number": "111.",
+      "name": "Park v Novej Stráži",
+      "district": "Komárno"
+    },
+    {
+      "number": "112.",
+      "name": "Park v Novej Vsi nad Žitavou",
+      "district": "Nitra"
+    },
+    {
+      "number": "113.",
+      "name": "Park v Nových Zámkoch",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "114.",
+      "name": "Park v Opatovskom Sokolci",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "115.",
+      "name": "Park v Palárikove",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "116.",
+      "name": "Park v Pustom Chotári [Park v Beladiciach II (Pustý Chotár)]",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "117.",
+      "name": "Park v Rohovciach",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "118.",
+      "name": "Park v Rúbani",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "119.",
+      "name": "Park v Rumanovej",
+      "district": "Nitra"
+    },
+    {
+      "number": "120.",
+      "name": "Park v Santovke",
+      "district": "Levice"
+    },
+    {
+      "number": "121.",
+      "name": "Park v Seredi",
+      "district": "Galanta"
+    },
+    {
+      "number": "122.",
+      "name": "Park v Sládkovičove",
+      "district": "Galanta"
+    },
+    {
+      "number": "123.",
+      "name": "Park v Šalgočke",
+      "district": "Galanta"
+    },
+    {
+      "number": "124.",
+      "name": "Park v Šuriankach",
+      "district": "Nitra"
+    },
+    {
+      "number": "125.",
+      "name": "Park v Tajnej",
+      "district": "Nitra"
+    },
+    {
+      "number": "126.",
+      "name": "Park v Tesároch",
+      "district": "Topoľčany"
+    },
+    {
+      "number": "127.",
+      "name": "Park v Tomášikove",
+      "district": "Galanta"
+    },
+    {
+      "number": "128.",
+      "name": "Park v Tonkovciach",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "129.",
+      "name": "Park v Topoľčiankach",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "130.",
+      "name": "Park v Tovarníkoch",
+      "district": "Topoľčany"
+    },
+    {
+      "number": "131.",
+      "name": "Park v Záblatí",
+      "district": "Trenčín"
+    },
+    {
+      "number": "132.",
+      "name": "Park v Zemianskom Podhradí",
+      "district": "Nové Mesto nad Váhom"
+    },
+    {
+      "number": "133.",
+      "name": "Park v Želiezovciach",
+      "district": "Levice"
+    },
+    {
+      "number": "134.",
+      "name": "Park v Žemberovciach",
+      "district": "Levice"
+    },
+    {
+      "number": "135.",
+      "name": "Park v Žitavciach",
+      "district": "Nitra"
+    },
+    {
+      "number": "136.",
+      "name": "Park vo Svätom Petre (Park vo Svätom Petri)",
+      "district": "Komárno"
+    },
+    {
+      "number": "137.",
+      "name": "Park vo Svodove",
+      "district": "Levice"
+    },
+    {
+      "number": "138.",
+      "name": "Park vo Veči (Park v Šali-Veči)",
+      "district": "Šaľa"
+    },
+    {
+      "number": "139.",
+      "name": "Park vo Veľkom Záluží",
+      "district": "Nitra"
+    },
+    {
+      "number": "140.",
+      "name": "Park vo Vrakúni",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "141.",
+      "name": "Perínske rybníky (Perín-Chymské rybníky)",
+      "district": "Košice-okolie"
+    },
+    {
+      "number": "142.",
+      "name": "Pieninské lipy",
+      "district": "Kežmarok"
+    },
+    {
+      "number": "143.",
+      "name": "Pieskovňa Nižný Čaj",
+      "district": "Košice-okolie"
+    },
+    {
+      "number": "144.",
+      "name": "Plavečské štrkoviská",
+      "district": "Stará Ľubovňa"
+    },
+    {
+      "number": "145.",
+      "name": "Plytčiny",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "146.",
+      "name": "Poľovnícky les",
+      "district": "Bratislava II"
+    },
+    {
+      "number": "148.",
+      "name": "Radvanovské skalky",
+      "district": "Vranov nad Topľou"
+    },
+    {
+      "number": "147.",
+      "name": "Prírodný areál vodného mlyna",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "149.",
+      "name": "Ratkovie",
+      "district": "Liptovský Mikuláš"
+    },
+    {
+      "number": "150.",
+      "name": "Rencsésov majer",
+      "district": "Dunajská Streda"
+    },
+    {
+      "number": "151.",
+      "name": "Revištský rybník",
+      "district": "Žarnovica"
+    },
+    {
+      "number": "152.",
+      "name": "Rovnianska gaštanica (Rovňanské gaštany)",
+      "district": "Poltár"
+    },
+    {
+      "number": "153.",
+      "name": "Rudnyanského park v Trávnici (Park v Trávnici I)",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "154.",
+      "name": "Slatina pri Šarišskom Štiavniku",
+      "district": "Svidník"
+    },
+    {
+      "number": "155.",
+      "name": "Sinavá",
+      "district": "Piešťany"
+    },
+    {
+      "number": "156.",
+      "name": "Starý rybník",
+      "district": "Malacky"
+    },
+    {
+      "number": "157.",
+      "name": "Školský park v Trávnici (Park v Trávnici III)",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "158.",
+      "name": "Štefanovská borina",
+      "district": "Vranov nad Topľou"
+    },
+    {
+      "number": "159.",
+      "name": "Topoľčianska zubria zvernica (Zubria obora)",
+      "district": "Zlaté Moravce"
+    },
+    {
+      "number": "160.",
+      "name": "Torišov park v Trávnici (Park v Trávnici II)",
+      "district": "Nové Zámky"
+    },
+    {
+      "number": "161.",
+      "name": "Trnavské rybníky",
+      "district": "Trnava"
+    },
+    {
+      "number": "162.",
+      "name": "Uhliská (Kohlwald)",
+      "district": "Levoča"
+    },
+    {
+      "number": "163.",
+      "name": "Vejmutovkový porast",
+      "district": "Žiar nad Hronom"
+    },
+    {
+      "number": "164.",
+      "name": "Vešeléniho záhrada (Wesselenyiho záhrada)",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "165.",
+      "name": "Vlčkovský háj",
+      "district": "Trnava"
+    },
+    {
+      "number": "166.",
+      "name": "Vodárenská zeleň (Vodárenská zeleň I)",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "167.",
+      "name": "Vodná nádrž Petrova Ves",
+      "district": "Skalica"
+    },
+    {
+      "number": "168.",
+      "name": "Volavčia kolónia",
+      "district": "Lučenec"
+    },
+    {
+      "number": "169.",
+      "name": "Všivavec",
+      "district": "Trnava"
+    },
+    {
+      "number": "170.",
+      "name": "Vtáčí ostrov",
+      "district": "Námestovo"
+    },
+    {
+      "number": "171.",
+      "name": "Záhrada na Búdkovej (Gaštanová záhrada II)",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "172.",
+      "name": "Zeleň pri Vodárni (Vodárenská zeleň II)",
+      "district": "Bratislava I"
+    },
+    {
+      "number": "173.",
+      "name": "Zemplínska šírava (Zemplínska Šírava)",
+      "district": "Michalovce"
+    },
+    {
+      "number": "174.",
+      "name": "Žarnovica",
+      "district": "Turčianske Teplice"
+    }
+  ],
+  "meta": {
+    "title": "Chránené areály na Slovensku - Free Download",
+    "description": "Zoznam chránených areálov na Slovensku s poradovým číslom, názvom a okresom. Contains 174 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Chránené areály na Slovensku | ListBase",
+    "seo_description": "Download Chránené areály na Slovensku — 174 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 174 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_chránených_areálov_na_Slovensku"
+    ]
+  }
+}
