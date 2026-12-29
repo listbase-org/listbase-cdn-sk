@@ -1,0 +1,120 @@
+{
+  "id": "sk-plocha-ovocnych-sadov-2012-2016",
+  "name": "Produkčná plocha ovocných sadov na Slovensku (2012 – 2016)",
+  "title": "Produkčná plocha ovocných sadov na Slovensku (2012 – 2016)",
+  "description": "Produkčná plocha rodiacich ovocných sadov na Slovensku v hektároch podľa druhu ovocia v rokoch 2012 až 2016.",
+  "category": "agriculture",
+  "source": "https://sk.wikipedia.org/wiki/Ovocin%C3%A1rstvo",
+  "source_url": "https://sk.wikipedia.org/wiki/Ovocin%C3%A1rstvo",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "fruit",
+      "label": "Fruit",
+      "type": "string"
+    },
+    {
+      "key": "area_2012_ha",
+      "label": "Area 2012 Ha",
+      "type": "number"
+    },
+    {
+      "key": "area_2013_ha",
+      "label": "Area 2013 Ha",
+      "type": "number"
+    },
+    {
+      "key": "area_2014_ha",
+      "label": "Area 2014 Ha",
+      "type": "number"
+    },
+    {
+      "key": "area_2015_ha",
+      "label": "Area 2015 Ha",
+      "type": "number"
+    },
+    {
+      "key": "area_2016_ha",
+      "label": "Area 2016 Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fruit": "Jablone",
+      "area_2012_ha": "2908",
+      "area_2013_ha": "2795",
+      "area_2014_ha": "2557",
+      "area_2015_ha": "2376",
+      "area_2016_ha": "2311"
+    },
+    {
+      "fruit": "Hrušky",
+      "area_2012_ha": "158",
+      "area_2013_ha": "127",
+      "area_2014_ha": "128",
+      "area_2015_ha": "113",
+      "area_2016_ha": "105"
+    },
+    {
+      "fruit": "Broskyne",
+      "area_2012_ha": "509",
+      "area_2013_ha": "487",
+      "area_2014_ha": "426",
+      "area_2015_ha": "402",
+      "area_2016_ha": "367"
+    },
+    {
+      "fruit": "Marhule",
+      "area_2012_ha": "168",
+      "area_2013_ha": "199",
+      "area_2014_ha": "177",
+      "area_2015_ha": "165",
+      "area_2016_ha": "155"
+    },
+    {
+      "fruit": "Slivky a ringloty",
+      "area_2012_ha": "592",
+      "area_2013_ha": "608",
+      "area_2014_ha": "520",
+      "area_2015_ha": "556",
+      "area_2016_ha": "578"
+    },
+    {
+      "fruit": "Čerešne",
+      "area_2012_ha": "99",
+      "area_2013_ha": "162",
+      "area_2014_ha": "145",
+      "area_2015_ha": "152",
+      "area_2016_ha": "156"
+    },
+    {
+      "fruit": "Višne",
+      "area_2012_ha": "47",
+      "area_2013_ha": "31",
+      "area_2014_ha": "54",
+      "area_2015_ha": "38",
+      "area_2016_ha": "17"
+    },
+    {
+      "fruit": "Orechy",
+      "area_2012_ha": "89",
+      "area_2013_ha": "139",
+      "area_2014_ha": "140",
+      "area_2015_ha": "173",
+      "area_2016_ha": "194"
+    }
+  ],
+  "meta": {
+    "title": "Produkčná plocha ovocných sadov na Slovensku (2012 – 2016) - Free Download",
+    "description": "Produkčná plocha rodiacich ovocných sadov na Slovensku v hektároch podľa druhu ovocia v rokoch 2012 až 2016. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produkčná plocha ovocných sadov na Slovensku (2012 – 2016) | ListBase",
+    "seo_description": "Download Produkčná plocha ovocných sadov na Slovensku (2012 – 2016) — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Ovocin%C3%A1rstvo"
+    ]
+  }
+}

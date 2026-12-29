@@ -1,12 +1,12 @@
 {
   "lang": "sk",
-  "generated": "2026-12-28T02:14:43.409Z",
-  "total_datasets": 604,
-  "total_records": 295471,
+  "generated": "2026-12-29T02:19:43.694Z",
+  "total_datasets": 605,
+  "total_records": 295479,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -199,6 +199,33 @@
         "xlsx": {
           "name": "sk-narodne-plemena-zvierat_SK.xlsx",
           "size": 12952
+        }
+      }
+    },
+    {
+      "id": "sk-plocha-ovocnych-sadov-2012-2016",
+      "name": "Produkčná plocha ovocných sadov na Slovensku (2012 – 2016)",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "fruit",
+        "area_2012_ha",
+        "area_2013_ha",
+        "area_2014_ha",
+        "area_2015_ha",
+        "area_2016_ha"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Ovocin%C3%A1rstvo",
+      "updated": "2026-12",
+      "size": 3377,
+      "files": {
+        "csv": {
+          "name": "sk-plocha-ovocnych-sadov-2012-2016_SK.csv",
+          "size": 414
+        },
+        "xlsx": {
+          "name": "sk-plocha-ovocnych-sadov-2012-2016_SK.xlsx",
+          "size": 7142
         }
       }
     },
