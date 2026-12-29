@@ -1,0 +1,142 @@
+{
+  "id": "sk-policajne-hodnosti",
+  "name": "Policajné hodnosti na Slovensku",
+  "title": "Policajné hodnosti na Slovensku",
+  "description": "Prehľad hodností policajtov na Slovensku vrátane skratiek a označenia hodností.",
+  "category": "law",
+  "source": "https://sk.wikipedia.org/wiki/Policajn%C3%A1_hodnos%C5%A5",
+  "source_url": "https://sk.wikipedia.org/wiki/Policajn%C3%A1_hodnos%C5%A5",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "rank_group",
+      "label": "Rank Group",
+      "type": "string"
+    },
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "metal_insignia_1998",
+      "label": "Metal Insignia 1998",
+      "type": "string"
+    },
+    {
+      "key": "embroidered_insignia_2007",
+      "label": "Embroidered Insignia 2007",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank_group": "Poddôstojníci",
+      "rank": "strážmajster",
+      "abbreviation": "stržm.",
+      "metal_insignia_1998": "dve strieborné hviezdy",
+      "embroidered_insignia_2007": "dve strieborné hviezdy"
+    },
+    {
+      "rank_group": "Poddôstojníci",
+      "rank": "nadstrážmajster",
+      "abbreviation": "nstržm.",
+      "metal_insignia_1998": "tri strieborné hviezdy",
+      "embroidered_insignia_2007": "tri strieborné hviezdy"
+    },
+    {
+      "rank_group": "Práporčíci",
+      "rank": "podpráporčík",
+      "abbreviation": "pprap.",
+      "metal_insignia_1998": "jedna strieborná hviezda a strieborná ratolesť",
+      "embroidered_insignia_2007": "jedna strieborná hviezda a strieborné lemovanie"
+    },
+    {
+      "rank_group": "Práporčíci",
+      "rank": "práporčík",
+      "abbreviation": "prap.",
+      "metal_insignia_1998": "dve strieborné hviezdy a strieborná ratolesť",
+      "embroidered_insignia_2007": "dve strieborné hviezdy a strieborné lemovanie"
+    },
+    {
+      "rank_group": "Práporčíci",
+      "rank": "nadpráporčík",
+      "abbreviation": "nprap.",
+      "metal_insignia_1998": "tri strieborné hviezdy a strieborná ratolesť",
+      "embroidered_insignia_2007": "tri strieborné hviezdy a strieborné lemovanie"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "podporučík",
+      "abbreviation": "ppor.",
+      "metal_insignia_1998": "jedna zlatá hviezda",
+      "embroidered_insignia_2007": "jedna zlatá hviezda"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "poručík",
+      "abbreviation": "por.",
+      "metal_insignia_1998": "dve zlaté hviezdy",
+      "embroidered_insignia_2007": "dve zlaté hviezdy"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "nadporučík",
+      "abbreviation": "npor.",
+      "metal_insignia_1998": "tri zlaté hviezdy",
+      "embroidered_insignia_2007": "tri zlaté hviezdy"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "kapitán",
+      "abbreviation": "kpt.",
+      "metal_insignia_1998": "štyri zlaté hviezdy",
+      "embroidered_insignia_2007": "štyri zlaté hviezdy"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "major",
+      "abbreviation": "mjr.",
+      "metal_insignia_1998": "jedna zlatá hviezda a zlatá ratolesť",
+      "embroidered_insignia_2007": "jedná zlatá hviezda a zlaté lemovanie"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "podplukovník",
+      "abbreviation": "pplk.",
+      "metal_insignia_1998": "dve zlaté hviezdy a zlatá ratolesť",
+      "embroidered_insignia_2007": "dve zlaté hviezdy a zlaté lemovanie"
+    },
+    {
+      "rank_group": "Dôstojníci",
+      "rank": "plukovník",
+      "abbreviation": "plk.",
+      "metal_insignia_1998": "tri zlaté hviezdy a zlatá ratolesť",
+      "embroidered_insignia_2007": "tri zlaté hviezdy a zlaté lemovanie"
+    },
+    {
+      "rank_group": "Generál",
+      "rank": "generál",
+      "abbreviation": "gen.",
+      "metal_insignia_1998": "jedna zlatá hviezda, zlatá ratolesť a zlaté lemovanie",
+      "embroidered_insignia_2007": "jedna zlatá hviezda, zlaté lemovanie a zlatá ratolesť"
+    }
+  ],
+  "meta": {
+    "title": "Policajné hodnosti na Slovensku - Free Download",
+    "description": "Prehľad hodností policajtov na Slovensku vrátane skratiek a označenia hodností. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Policajné hodnosti na Slovensku | ListBase",
+    "seo_description": "Download Policajné hodnosti na Slovensku — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Policajn%C3%A1_hodnos%C5%A5"
+    ]
+  }
+}

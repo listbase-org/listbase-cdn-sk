@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-29T02:19:43.694Z",
-  "total_datasets": 605,
-  "total_records": 295479,
+  "generated": "2026-12-29T02:19:53.555Z",
+  "total_datasets": 606,
+  "total_records": 295492,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -6888,6 +6888,32 @@
         "xlsx": {
           "name": "sk-ministri-vnutra_SK.xlsx",
           "size": 7993
+        }
+      }
+    },
+    {
+      "id": "sk-policajne-hodnosti",
+      "name": "Policajné hodnosti na Slovensku",
+      "category": "law",
+      "record_count": 13,
+      "columns": [
+        "rank_group",
+        "rank",
+        "abbreviation",
+        "metal_insignia_1998",
+        "embroidered_insignia_2007"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Policajn%C3%A1_hodnos%C5%A5",
+      "updated": "2026-12",
+      "size": 4867,
+      "files": {
+        "csv": {
+          "name": "sk-policajne-hodnosti_SK.csv",
+          "size": 1533
+        },
+        "xlsx": {
+          "name": "sk-policajne-hodnosti_SK.xlsx",
+          "size": 7379
         }
       }
     },
