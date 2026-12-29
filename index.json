@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-29T02:19:53.555Z",
-  "total_datasets": 606,
-  "total_records": 295492,
+  "generated": "2026-12-29T02:20:02.574Z",
+  "total_datasets": 607,
+  "total_records": 295505,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -16694,6 +16694,33 @@
         "xlsx": {
           "name": "sk-hotely_SK.xlsx",
           "size": 39779
+        }
+      }
+    },
+    {
+      "id": "sk-lanovky-jasna",
+      "name": "Lanovky v stredisku Jasná",
+      "category": "tourism",
+      "record_count": 13,
+      "columns": [
+        "lift",
+        "type",
+        "length",
+        "elevation_difference",
+        "top_station",
+        "capacity"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Jasn%C3%A1",
+      "updated": "2026-12",
+      "size": 4724,
+      "files": {
+        "csv": {
+          "name": "sk-lanovky-jasna_SK.csv",
+          "size": 1426
+        },
+        "xlsx": {
+          "name": "sk-lanovky-jasna_SK.xlsx",
+          "size": 7595
         }
       }
     },
