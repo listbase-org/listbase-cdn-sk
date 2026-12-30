@@ -1,0 +1,471 @@
+{
+  "id": "sk-abeceda-a-vyslovnost",
+  "name": "Slovenská abeceda a výslovnosť hlások",
+  "title": "Slovenská abeceda a výslovnosť hlások",
+  "description": "Písmená slovenskej abecedy s ich názvami, hláskovaním, zápisom v medzinárodnej fonetickej abecede a príkladmi slov.",
+  "category": "language",
+  "source": "https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda",
+  "source_url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "letters",
+      "label": "Letters",
+      "type": "string"
+    },
+    {
+      "key": "official_letter_name",
+      "label": "Official Letter Name",
+      "type": "string"
+    },
+    {
+      "key": "alternative_letter_names",
+      "label": "Alternative Letter Names",
+      "type": "string"
+    },
+    {
+      "key": "ipa",
+      "label": "Ipa",
+      "type": "string"
+    },
+    {
+      "key": "example",
+      "label": "Example",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "letters": "A a",
+      "official_letter_name": "a",
+      "alternative_letter_names": "á",
+      "ipa": "a",
+      "example": "Auto"
+    },
+    {
+      "letters": "Á á",
+      "official_letter_name": "á",
+      "alternative_letter_names": "dlhé a; dlhé á",
+      "ipa": "aː",
+      "example": "Áno"
+    },
+    {
+      "letters": "Ä ä",
+      "official_letter_name": "široké e",
+      "alternative_letter_names": "a s dvoma bodkami; prehlasované a",
+      "ipa": "ɛ",
+      "example": "Väz"
+    },
+    {
+      "letters": "B b",
+      "official_letter_name": "bé",
+      "alternative_letter_names": "",
+      "ipa": "b",
+      "example": "Baran"
+    },
+    {
+      "letters": "C c",
+      "official_letter_name": "cé",
+      "alternative_letter_names": "",
+      "ipa": "ts",
+      "example": "Cena"
+    },
+    {
+      "letters": "Č č",
+      "official_letter_name": "čé",
+      "alternative_letter_names": "",
+      "ipa": "tʃ",
+      "example": "Čakať"
+    },
+    {
+      "letters": "D d",
+      "official_letter_name": "dé",
+      "alternative_letter_names": "",
+      "ipa": "d",
+      "example": "Dom"
+    },
+    {
+      "letters": "Ď ď",
+      "official_letter_name": "ďé",
+      "alternative_letter_names": "mäkké dé",
+      "ipa": "ɟ",
+      "example": "Ďakujem"
+    },
+    {
+      "letters": "Dz dz",
+      "official_letter_name": "dzé",
+      "alternative_letter_names": "",
+      "ipa": "dz",
+      "example": "Hádzať"
+    },
+    {
+      "letters": "Dž dž",
+      "official_letter_name": "džé",
+      "alternative_letter_names": "mäkké dzé",
+      "ipa": "dʒ",
+      "example": "Džem"
+    },
+    {
+      "letters": "E e",
+      "official_letter_name": "e",
+      "alternative_letter_names": "é",
+      "ipa": "ɛ",
+      "example": "Euro"
+    },
+    {
+      "letters": "É é",
+      "official_letter_name": "é",
+      "alternative_letter_names": "dlhé e; dlhé é",
+      "ipa": "ɛː",
+      "example": "Éra"
+    },
+    {
+      "letters": "F f",
+      "official_letter_name": "ef",
+      "alternative_letter_names": "",
+      "ipa": "f",
+      "example": "Farba"
+    },
+    {
+      "letters": "G g",
+      "official_letter_name": "gé",
+      "alternative_letter_names": "",
+      "ipa": "ɡ",
+      "example": "Guma"
+    },
+    {
+      "letters": "G g",
+      "official_letter_name": "gé",
+      "alternative_letter_names": "",
+      "ipa": "dʒ",
+      "example": "Gin"
+    },
+    {
+      "letters": "H h",
+      "official_letter_name": "há",
+      "alternative_letter_names": "",
+      "ipa": "ɦ",
+      "example": "Hora"
+    },
+    {
+      "letters": "Ch ch",
+      "official_letter_name": "chá",
+      "alternative_letter_names": "",
+      "ipa": "x",
+      "example": "Chata"
+    },
+    {
+      "letters": "Ch ch",
+      "official_letter_name": "chá",
+      "alternative_letter_names": "",
+      "ipa": "ɣ/ alebo /h",
+      "example": "Achjaj"
+    },
+    {
+      "letters": "I i",
+      "official_letter_name": "i",
+      "alternative_letter_names": "í; mäkké i; mäkké í; jota",
+      "ipa": "ɪ",
+      "example": "Ikra"
+    },
+    {
+      "letters": "I i",
+      "official_letter_name": "i",
+      "alternative_letter_names": "í; mäkké i; mäkké í; jota",
+      "ipa": "j",
+      "example": "Detail"
+    },
+    {
+      "letters": "Í í",
+      "official_letter_name": "í",
+      "alternative_letter_names": "mäkké í; dlhé i; dlhé í; dlhé mäkké i; dlhé mäkké í; dlhá jota",
+      "ipa": "iː",
+      "example": "Ísť"
+    },
+    {
+      "letters": "J j",
+      "official_letter_name": "jé",
+      "alternative_letter_names": "",
+      "ipa": "j",
+      "example": "Jama"
+    },
+    {
+      "letters": "K k",
+      "official_letter_name": "ká",
+      "alternative_letter_names": "",
+      "ipa": "k",
+      "example": "Kedy"
+    },
+    {
+      "letters": "L l",
+      "official_letter_name": "el",
+      "alternative_letter_names": "",
+      "ipa": "l",
+      "example": "Lampa"
+    },
+    {
+      "letters": "Ĺ ĺ",
+      "official_letter_name": "dlhé el",
+      "alternative_letter_names": "",
+      "ipa": "lː",
+      "example": "Vĺča"
+    },
+    {
+      "letters": "Ľ ľ",
+      "official_letter_name": "eľ",
+      "alternative_letter_names": "mäkké el",
+      "ipa": "ʎ",
+      "example": "Ľudia"
+    },
+    {
+      "letters": "M m",
+      "official_letter_name": "em",
+      "alternative_letter_names": "",
+      "ipa": "m",
+      "example": "Mama"
+    },
+    {
+      "letters": "N n",
+      "official_letter_name": "en",
+      "alternative_letter_names": "",
+      "ipa": "n",
+      "example": "Nos"
+    },
+    {
+      "letters": "N n",
+      "official_letter_name": "en",
+      "alternative_letter_names": "",
+      "ipa": "ɲ",
+      "example": "Anjel"
+    },
+    {
+      "letters": "N n",
+      "official_letter_name": "en",
+      "alternative_letter_names": "",
+      "ipa": "ŋ",
+      "example": "Banka"
+    },
+    {
+      "letters": "Ň ň",
+      "official_letter_name": "eň",
+      "alternative_letter_names": "mäkké en",
+      "ipa": "ɲ",
+      "example": "Ňuchať"
+    },
+    {
+      "letters": "O o",
+      "official_letter_name": "o",
+      "alternative_letter_names": "ó",
+      "ipa": "o",
+      "example": "Oko"
+    },
+    {
+      "letters": "Ó ó",
+      "official_letter_name": "ó",
+      "alternative_letter_names": "dlhé o; dlhé ó",
+      "ipa": "oː",
+      "example": "Óda"
+    },
+    {
+      "letters": "Ô ô",
+      "official_letter_name": "ô",
+      "alternative_letter_names": "",
+      "ipa": "wo",
+      "example": "Kôň"
+    },
+    {
+      "letters": "Ô ô",
+      "official_letter_name": "ô",
+      "alternative_letter_names": "",
+      "ipa": "uwo",
+      "example": "Ôsmy"
+    },
+    {
+      "letters": "P p",
+      "official_letter_name": "pé",
+      "alternative_letter_names": "",
+      "ipa": "p",
+      "example": "Para"
+    },
+    {
+      "letters": "Q q",
+      "official_letter_name": "kvé",
+      "alternative_letter_names": "",
+      "ipa": "kv",
+      "example": "Aquapark"
+    },
+    {
+      "letters": "Q q",
+      "official_letter_name": "kvé",
+      "alternative_letter_names": "",
+      "ipa": "k",
+      "example": "Tequila"
+    },
+    {
+      "letters": "R r",
+      "official_letter_name": "er",
+      "alternative_letter_names": "",
+      "ipa": "r",
+      "example": "Rak"
+    },
+    {
+      "letters": "Ŕ ŕ",
+      "official_letter_name": "dlhé er",
+      "alternative_letter_names": "",
+      "ipa": "rː",
+      "example": "Vŕba"
+    },
+    {
+      "letters": "S s",
+      "official_letter_name": "es",
+      "alternative_letter_names": "",
+      "ipa": "s",
+      "example": "Sen"
+    },
+    {
+      "letters": "Š š",
+      "official_letter_name": "eš",
+      "alternative_letter_names": "",
+      "ipa": "ʃ",
+      "example": "Šanca"
+    },
+    {
+      "letters": "T t",
+      "official_letter_name": "té",
+      "alternative_letter_names": "",
+      "ipa": "t",
+      "example": "Tabuľa"
+    },
+    {
+      "letters": "Ť ť",
+      "official_letter_name": "ťé",
+      "alternative_letter_names": "mäkké té",
+      "ipa": "c",
+      "example": "Ťava"
+    },
+    {
+      "letters": "U u",
+      "official_letter_name": "u",
+      "alternative_letter_names": "ú",
+      "ipa": "u",
+      "example": "Blud"
+    },
+    {
+      "letters": "U u",
+      "official_letter_name": "u",
+      "alternative_letter_names": "ú",
+      "ipa": "w",
+      "example": "Peknou"
+    },
+    {
+      "letters": "U u",
+      "official_letter_name": "u",
+      "alternative_letter_names": "ú",
+      "ipa": "nemé",
+      "example": "Tequila"
+    },
+    {
+      "letters": "Ú ú",
+      "official_letter_name": "ú",
+      "alternative_letter_names": "dlhé u; dlhé ú",
+      "ipa": "uː",
+      "example": "Súd"
+    },
+    {
+      "letters": "V v",
+      "official_letter_name": "vé",
+      "alternative_letter_names": "",
+      "ipa": "v",
+      "example": "Vlak"
+    },
+    {
+      "letters": "V v",
+      "official_letter_name": "vé",
+      "alternative_letter_names": "",
+      "ipa": "w",
+      "example": "Krv"
+    },
+    {
+      "letters": "V v",
+      "official_letter_name": "vé",
+      "alternative_letter_names": "",
+      "ipa": "f",
+      "example": "Vták"
+    },
+    {
+      "letters": "W w",
+      "official_letter_name": "dvojité vé",
+      "alternative_letter_names": "dvojité w",
+      "ipa": "v",
+      "example": "Watt"
+    },
+    {
+      "letters": "W w",
+      "official_letter_name": "dvojité vé",
+      "alternative_letter_names": "dvojité w",
+      "ipa": "w",
+      "example": "Cowboy"
+    },
+    {
+      "letters": "X x",
+      "official_letter_name": "iks",
+      "alternative_letter_names": "ix",
+      "ipa": "ks",
+      "example": "Xylofón"
+    },
+    {
+      "letters": "Y y",
+      "official_letter_name": "ypsilon",
+      "alternative_letter_names": "tvrdé y; tvrdé i",
+      "ipa": "ɪ",
+      "example": "Yzop"
+    },
+    {
+      "letters": "Y y",
+      "official_letter_name": "ypsilon",
+      "alternative_letter_names": "tvrdé y; tvrdé i",
+      "ipa": "j",
+      "example": "Yeti"
+    },
+    {
+      "letters": "Ý ý",
+      "official_letter_name": "dlhý ypsilon",
+      "alternative_letter_names": "dlhé y; dlhé ý; tvrdé í; tvrdé ý; dlhé tvrdé i; dlhé tvrdé í; dlhé tvrdé y",
+      "ipa": "iː",
+      "example": "Výr"
+    },
+    {
+      "letters": "Z z",
+      "official_letter_name": "zet",
+      "alternative_letter_names": "zé",
+      "ipa": "z",
+      "example": "Zima"
+    },
+    {
+      "letters": "Z z",
+      "official_letter_name": "zet",
+      "alternative_letter_names": "zé",
+      "ipa": "ts",
+      "example": "Pizza"
+    },
+    {
+      "letters": "Ž ž",
+      "official_letter_name": "žé",
+      "alternative_letter_names": "žet",
+      "ipa": "ʒ",
+      "example": "Život"
+    }
+  ],
+  "meta": {
+    "title": "Slovenská abeceda a výslovnosť hlások - Free Download",
+    "description": "Písmená slovenskej abecedy s ich názvami, hláskovaním, zápisom v medzinárodnej fonetickej abecede a príkladmi slov. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenská abeceda a výslovnosť hlások | ListBase",
+    "seo_description": "Download Slovenská abeceda a výslovnosť hlások — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda"
+    ]
+  }
+}

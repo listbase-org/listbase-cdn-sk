@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-29T02:20:02.574Z",
-  "total_datasets": 607,
-  "total_records": 295505,
+  "generated": "2026-12-30T02:15:49.654Z",
+  "total_datasets": 608,
+  "total_records": 295565,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6453,6 +6453,32 @@
         "xlsx": {
           "name": "sk-vypalene-obce-druha-svetova-vojna_SK.xlsx",
           "size": 9104
+        }
+      }
+    },
+    {
+      "id": "sk-abeceda-a-vyslovnost",
+      "name": "Slovenská abeceda a výslovnosť hlások",
+      "category": "language",
+      "record_count": 60,
+      "columns": [
+        "letters",
+        "official_letter_name",
+        "alternative_letter_names",
+        "ipa",
+        "example"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Slovensk%C3%A1_abeceda",
+      "updated": "2026-12",
+      "size": 11632,
+      "files": {
+        "csv": {
+          "name": "sk-abeceda-a-vyslovnost_SK.csv",
+          "size": 2293
+        },
+        "xlsx": {
+          "name": "sk-abeceda-a-vyslovnost_SK.xlsx",
+          "size": 9098
         }
       }
     },
