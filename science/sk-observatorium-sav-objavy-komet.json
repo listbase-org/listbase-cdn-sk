@@ -1,0 +1,154 @@
+{
+  "id": "sk-observatorium-sav-objavy-komet",
+  "name": "Kométy objavené astronómami Astronomického ústavu SAV",
+  "title": "Kométy objavené astronómami Astronomického ústavu SAV",
+  "description": "Významné objavy komét spojené s Astronomickým ústavom Slovenskej akadémie vied, s dátumom objavu a jasnosťou pri objave.",
+  "category": "science",
+  "source": "https://sk.wikipedia.org/wiki/Astronomick%C3%BD_%C3%BAstav_Slovenskej_akad%C3%A9mie_vied",
+  "source_url": "https://sk.wikipedia.org/wiki/Astronomick%C3%BD_%C3%BAstav_Slovenskej_akad%C3%A9mie_vied",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "designation",
+      "label": "Designation",
+      "type": "string"
+    },
+    {
+      "key": "discovery_date",
+      "label": "Discovery Date",
+      "type": "string"
+    },
+    {
+      "key": "magnitude_at_discovery",
+      "label": "Magnitude At Discovery",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Pajdušáková-Rotbar-Weber",
+      "designation": "C/1946 K1",
+      "discovery_date": "30. 05. 1946",
+      "magnitude_at_discovery": "7"
+    },
+    {
+      "name": "Bečvář",
+      "designation": "C/1947 F2",
+      "discovery_date": "27. 03. 1947",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1947 Y1",
+      "discovery_date": "20. 12. 1947",
+      "magnitude_at_discovery": "9,5"
+    },
+    {
+      "name": "Pajdušáková-Mrkos",
+      "designation": "C/1948 E1",
+      "discovery_date": "15. 02. 1948",
+      "magnitude_at_discovery": "10"
+    },
+    {
+      "name": "P/Honda-Mrkos-Pajdušáková",
+      "designation": "45P",
+      "discovery_date": "03. 12. 1948",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Pajdušáková",
+      "designation": "C/1951 C1",
+      "discovery_date": "04. 02. 1951",
+      "magnitude_at_discovery": "8,5"
+    },
+    {
+      "name": "P/Tuttle-Giacobini-Kresák",
+      "designation": "41P",
+      "discovery_date": "24. 04. 1951",
+      "magnitude_at_discovery": "10,5"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1952 H1",
+      "discovery_date": "27. 04. 1952",
+      "magnitude_at_discovery": "10"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1952 W1",
+      "discovery_date": "28. 11. 1952",
+      "magnitude_at_discovery": "10"
+    },
+    {
+      "name": "Mrkos-Honda",
+      "designation": "C/1953 G1",
+      "discovery_date": "12. 04. 1953",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Pajdušáková",
+      "designation": "C/1953 X1",
+      "discovery_date": "03. 12. 1953",
+      "magnitude_at_discovery": "11"
+    },
+    {
+      "name": "Vozárová",
+      "designation": "C/1954 O1",
+      "discovery_date": "28. 07. 1954",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Kresák-Peltier",
+      "designation": "C/1954 M2",
+      "discovery_date": "26. 06. 1954",
+      "magnitude_at_discovery": "10"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1955 L1",
+      "discovery_date": "12. 06. 1955",
+      "magnitude_at_discovery": "3,5"
+    },
+    {
+      "name": "P/Perrine-Mrkos",
+      "designation": "18D",
+      "discovery_date": "19. 10. 1955",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1956 E1",
+      "discovery_date": "12. 03. 1956",
+      "magnitude_at_discovery": "9"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1957 P1",
+      "discovery_date": "29. 07. 1957",
+      "magnitude_at_discovery": "3"
+    },
+    {
+      "name": "Mrkos",
+      "designation": "C/1959 X1",
+      "discovery_date": "03. 12. 1959",
+      "magnitude_at_discovery": "8"
+    }
+  ],
+  "meta": {
+    "title": "Kométy objavené astronómami Astronomického ústavu SAV - Free Download",
+    "description": "Významné objavy komét spojené s Astronomickým ústavom Slovenskej akadémie vied, s dátumom objavu a jasnosťou pri objave. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kométy objavené astronómami Astronomického ústavu SAV | ListBase",
+    "seo_description": "Download Kométy objavené astronómami Astronomického ústavu SAV — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Astronomick%C3%BD_%C3%BAstav_Slovenskej_akad%C3%A9mie_vied"
+    ]
+  }
+}

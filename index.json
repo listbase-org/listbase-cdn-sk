@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-30T02:15:49.654Z",
-  "total_datasets": 608,
-  "total_records": 295565,
+  "generated": "2026-12-30T02:15:59.038Z",
+  "total_datasets": 609,
+  "total_records": 295583,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -15069,6 +15069,31 @@
         "xlsx": {
           "name": "sk-mykologicke-taxony-slovenskych-autorov_SK.xlsx",
           "size": 21358
+        }
+      }
+    },
+    {
+      "id": "sk-observatorium-sav-objavy-komet",
+      "name": "Kométy objavené astronómami Astronomického ústavu SAV",
+      "category": "science",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "designation",
+        "discovery_date",
+        "magnitude_at_discovery"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Astronomick%C3%BD_%C3%BAstav_Slovenskej_akad%C3%A9mie_vied",
+      "updated": "2026-12",
+      "size": 4617,
+      "files": {
+        "csv": {
+          "name": "sk-observatorium-sav-objavy-komet_SK.csv",
+          "size": 897
+        },
+        "xlsx": {
+          "name": "sk-observatorium-sav-objavy-komet_SK.xlsx",
+          "size": 7460
         }
       }
     },
