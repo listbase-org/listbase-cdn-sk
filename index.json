@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-30T02:15:59.038Z",
-  "total_datasets": 609,
-  "total_records": 295583,
+  "generated": "2026-12-30T02:16:08.104Z",
+  "total_datasets": 610,
+  "total_records": 295633,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7208,6 +7208,30 @@
         "xlsx": {
           "name": "sk-festival-pohoda-headlineri-podla-rokov_SK.xlsx",
           "size": 8840
+        }
+      }
+    },
+    {
+      "id": "sk-najhranejsie-piesne-slovenskych-radii-2010",
+      "name": "Najhranejšie piesne slovenských rádií v roku 2010",
+      "category": "music",
+      "record_count": 50,
+      "columns": [
+        "week",
+        "song",
+        "artist"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_najhranej%C5%A1%C3%ADch_piesn%C3%AD_slovensk%C3%BDch_r%C3%A1di%C3%AD_v_roku_2010",
+      "updated": "2026-12",
+      "size": 7494,
+      "files": {
+        "csv": {
+          "name": "sk-najhranejsie-piesne-slovenskych-radii-2010_SK.csv",
+          "size": 2836
+        },
+        "xlsx": {
+          "name": "sk-najhranejsie-piesne-slovenskych-radii-2010_SK.xlsx",
+          "size": 8064
         }
       }
     },
