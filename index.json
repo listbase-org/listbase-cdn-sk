@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-31T02:16:52.122Z",
-  "total_datasets": 612,
-  "total_records": 295782,
+  "generated": "2026-12-31T02:17:04.054Z",
+  "total_datasets": 613,
+  "total_records": 295817,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3825,6 +3825,31 @@
         "xlsx": {
           "name": "sk-pivovary-a-minipivovary_SK.xlsx",
           "size": 14180
+        }
+      }
+    },
+    {
+      "id": "sk-prichute-napoja-kofola",
+      "name": "Príchute nealkoholického nápoja Kofola",
+      "category": "food",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "name",
+        "flavor",
+        "edition_type"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Kofola",
+      "updated": "2026-12",
+      "size": 7106,
+      "files": {
+        "csv": {
+          "name": "sk-prichute-napoja-kofola_SK.csv",
+          "size": 2751
+        },
+        "xlsx": {
+          "name": "sk-prichute-napoja-kofola_SK.xlsx",
+          "size": 7978
         }
       }
     },
