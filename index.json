@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-31T02:16:40.340Z",
-  "total_datasets": 611,
-  "total_records": 295760,
+  "generated": "2026-12-31T02:16:52.122Z",
+  "total_datasets": 612,
+  "total_records": 295782,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -7000,6 +7000,29 @@
         "xlsx": {
           "name": "sk-policiou-zaznamenane-trestne-ciny-podla-druhu_SK.xlsx",
           "size": 7731
+        }
+      }
+    },
+    {
+      "id": "sk-pravne-predpisy",
+      "name": "Právne predpisy na Slovensku",
+      "category": "law",
+      "record_count": 22,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Kategória:Právne_predpisy_na_Slovensku",
+      "updated": "2026-12",
+      "size": 9061,
+      "files": {
+        "csv": {
+          "name": "sk-pravne-predpisy_SK.csv",
+          "size": 6651
+        },
+        "xlsx": {
+          "name": "sk-pravne-predpisy_SK.xlsx",
+          "size": 9448
         }
       }
     },
