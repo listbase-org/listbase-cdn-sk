@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-30T02:16:08.104Z",
-  "total_datasets": 610,
-  "total_records": 295633,
+  "generated": "2026-12-31T02:16:40.340Z",
+  "total_datasets": 611,
+  "total_records": 295760,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1808,6 +1808,29 @@
         "xlsx": {
           "name": "sk-slovenske-automobilky_SK.xlsx",
           "size": 6767
+        }
+      }
+    },
+    {
+      "id": "sk-cestne-doktoraty-univerzity-komenskeho",
+      "name": "Držitelia čestných doktorátov Univerzity Komenského v Bratislave",
+      "category": "education",
+      "record_count": 127,
+      "columns": [
+        "year",
+        "name"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_držiteľov_čestných_doktorátov_Univerzity_Komenského_v_Bratislave",
+      "updated": "2026-12",
+      "size": 10528,
+      "files": {
+        "csv": {
+          "name": "sk-cestne-doktoraty-univerzity-komenskeho_SK.csv",
+          "size": 3513
+        },
+        "xlsx": {
+          "name": "sk-cestne-doktoraty-univerzity-komenskeho_SK.xlsx",
+          "size": 9911
         }
       }
     },
