@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2027-01-01T02:17:06.994Z",
-  "total_datasets": 615,
-  "total_records": 296165,
+  "generated": "2027-01-01T02:17:15.562Z",
+  "total_datasets": 616,
+  "total_records": 296173,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -15758,6 +15758,32 @@
         "xlsx": {
           "name": "sk-futbalove-stadiony_SK.xlsx",
           "size": 7981
+        }
+      }
+    },
+    {
+      "id": "sk-hadzana-medailisti-oh-ms",
+      "name": "Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta",
+      "category": "sports",
+      "record_count": 8,
+      "columns": [
+        "competition",
+        "year",
+        "venue",
+        "team",
+        "slovak_players"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_%C3%BAspechov_slovenskej_h%C3%A1dzanej",
+      "updated": "2027-01",
+      "size": 3962,
+      "files": {
+        "csv": {
+          "name": "sk-hadzana-medailisti-oh-ms_SK.csv",
+          "size": 1135
+        },
+        "xlsx": {
+          "name": "sk-hadzana-medailisti-oh-ms_SK.xlsx",
+          "size": 7334
         }
       }
     },

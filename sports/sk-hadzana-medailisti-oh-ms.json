@@ -1,0 +1,107 @@
+{
+  "id": "sk-hadzana-medailisti-oh-ms",
+  "name": "Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta",
+  "title": "Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta",
+  "description": "Prehľad úspechov slovenských a československých hádzanárov a hádzanárok na olympijských hrách a majstrovstvách sveta vrátane mien slovenských hráčov.",
+  "category": "sports",
+  "source": "https://sk.wikipedia.org/wiki/Zoznam_%C3%BAspechov_slovenskej_h%C3%A1dzanej",
+  "source_url": "https://sk.wikipedia.org/wiki/Zoznam_%C3%BAspechov_slovenskej_h%C3%A1dzanej",
+  "updated": "2027-01",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "competition",
+      "label": "Competition",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    },
+    {
+      "key": "team",
+      "label": "Team",
+      "type": "string"
+    },
+    {
+      "key": "slovak_players",
+      "label": "Slovak Players",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "competition": "Medailisti z olympijských hier",
+      "year": "1972",
+      "venue": "Mníchov",
+      "team": "Československo",
+      "slovak_players": "Peter Pospíšil, Vincent Lafko, Andrej Lukošík"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1958",
+      "venue": "NDR",
+      "team": "Československo",
+      "slovak_players": "Anton Frolo, Jozef Čaniga"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1961",
+      "venue": "NSR",
+      "team": "Československo",
+      "slovak_players": "Anton Frolo, Karol Lukošík"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1964",
+      "venue": "Československo",
+      "team": "Československo",
+      "slovak_players": "Anton Frolo, Vladimír Seruga"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1967",
+      "venue": "Švédsko",
+      "team": "Československo",
+      "slovak_players": "Anton Frolo, Vladimír Seruga, Martin Gregor, Rudolf Horváth"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1957",
+      "venue": "Juhoslávia",
+      "team": "Československo",
+      "slovak_players": "Anna Ríšová, Veronika Schmidtová"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1962",
+      "venue": "Rumunsko",
+      "team": "Československo",
+      "slovak_players": "Anna Košíková"
+    },
+    {
+      "competition": "Medailisti z majstrovstiev sveta",
+      "year": "1986",
+      "venue": "Holandsko",
+      "team": "Československo",
+      "slovak_players": "Anna Hradská, Marta Pösová, Božena Mažgútová, Mária Ďurišinová, Alena Damitšová, Jana Stašová, Daniela Trandžíková, Zuzana Budayová, Jana Kuťková, Elena Gašparíková-Brezányová, Erika Gombosová, Júlia Kolečániová"
+    }
+  ],
+  "meta": {
+    "title": "Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta - Free Download",
+    "description": "Prehľad úspechov slovenských a československých hádzanárov a hádzanárok na olympijských hrách a majstrovstvách sveta vrátane mien slovenských hráčov. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta | ListBase",
+    "seo_description": "Download Slovenskí medailisti v hádzanej na olympijských hrách a majstrovstvách sveta — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Zoznam_%C3%BAspechov_slovenskej_h%C3%A1dzanej"
+    ]
+  }
+}
