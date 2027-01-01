@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2026-12-31T02:17:04.054Z",
-  "total_datasets": 613,
-  "total_records": 295817,
+  "generated": "2027-01-01T02:16:57.678Z",
+  "total_datasets": 614,
+  "total_records": 296146,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -16763,6 +16763,30 @@
         "xlsx": {
           "name": "sk-statne-sviatky-vsetky-kategorie_SK.xlsx",
           "size": 41305
+        }
+      }
+    },
+    {
+      "id": "sk-sviatky-dni-v-tyzdni-2000-2021",
+      "name": "Dni v týždni, na ktoré pripadali slovenské sviatky (2000 – 2021)",
+      "category": "time",
+      "record_count": 329,
+      "columns": [
+        "year",
+        "holiday",
+        "weekday_abbreviation"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Zoznam_sviatkov_na_Slovensku",
+      "updated": "2027-01",
+      "size": 43626,
+      "files": {
+        "csv": {
+          "name": "sk-sviatky-dni-v-tyzdni-2000-2021_SK.csv",
+          "size": 17508
+        },
+        "xlsx": {
+          "name": "sk-sviatky-dni-v-tyzdni-2000-2021_SK.xlsx",
+          "size": 11613
         }
       }
     },
