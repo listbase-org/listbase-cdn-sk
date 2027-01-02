@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2027-01-02T02:16:04.393Z",
-  "total_datasets": 618,
-  "total_records": 296274,
+  "generated": "2027-01-02T02:16:12.991Z",
+  "total_datasets": 619,
+  "total_records": 296305,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7838,6 +7838,32 @@
         "xlsx": {
           "name": "sk-referenda-na-slovensku_SK.xlsx",
           "size": 8989
+        }
+      }
+    },
+    {
+      "id": "sk-vlada-2006-2010-clenovia",
+      "name": "Členovia prvej vlády Roberta Fica (2006 – 2010)",
+      "category": "politics",
+      "record_count": 31,
+      "columns": [
+        "office",
+        "name",
+        "party",
+        "start_date",
+        "end_date"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Vl%C3%A1da_Slovenskej_republiky_od_4._j%C3%BAla_2006_do_8._j%C3%BAla_2010",
+      "updated": "2027-01",
+      "size": 8194,
+      "files": {
+        "csv": {
+          "name": "sk-vlada-2006-2010-clenovia_SK.csv",
+          "size": 3220
+        },
+        "xlsx": {
+          "name": "sk-vlada-2006-2010-clenovia_SK.xlsx",
+          "size": 8290
         }
       }
     },
