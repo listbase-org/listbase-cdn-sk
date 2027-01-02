@@ -1,8 +1,8 @@
 {
   "lang": "sk",
-  "generated": "2027-01-02T02:15:54.512Z",
-  "total_datasets": 617,
-  "total_records": 296249,
+  "generated": "2027-01-02T02:16:04.393Z",
+  "total_datasets": 618,
+  "total_records": 296274,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3543,6 +3543,31 @@
         "xlsx": {
           "name": "sk-deficit-a-dlh-verejnej-spravy_SK.xlsx",
           "size": 7764
+        }
+      }
+    },
+    {
+      "id": "sk-financovanie-volieb-nr-sr-2020",
+      "name": "Financovanie kampaní politických strán pred voľbami do NR SR 2020",
+      "category": "finance",
+      "record_count": 25,
+      "columns": [
+        "party",
+        "income",
+        "expenditure",
+        "balance"
+      ],
+      "source": "https://sk.wikipedia.org/wiki/Vo%C4%BEby_do_N%C3%A1rodnej_rady_Slovenskej_republiky_v_roku_2020",
+      "updated": "2027-01",
+      "size": 5672,
+      "files": {
+        "csv": {
+          "name": "sk-financovanie-volieb-nr-sr-2020_SK.csv",
+          "size": 1663
+        },
+        "xlsx": {
+          "name": "sk-financovanie-volieb-nr-sr-2020_SK.xlsx",
+          "size": 8068
         }
       }
     },

@@ -1,0 +1,196 @@
+{
+  "id": "sk-financovanie-volieb-nr-sr-2020",
+  "name": "Financovanie kampaní politických strán pred voľbami do NR SR 2020",
+  "title": "Financovanie kampaní politických strán pred voľbami do NR SR 2020",
+  "description": "Celkové príjmy, výdavky a zostatky na účtoch politických strán a koalícií ku 23. februáru 2020 pred parlamentnými voľbami na Slovensku.",
+  "category": "finance",
+  "source": "https://sk.wikipedia.org/wiki/Vo%C4%BEby_do_N%C3%A1rodnej_rady_Slovenskej_republiky_v_roku_2020",
+  "source_url": "https://sk.wikipedia.org/wiki/Vo%C4%BEby_do_N%C3%A1rodnej_rady_Slovenskej_republiky_v_roku_2020",
+  "updated": "2027-01",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "income",
+      "label": "Income",
+      "type": "string"
+    },
+    {
+      "key": "expenditure",
+      "label": "Expenditure",
+      "type": "string"
+    },
+    {
+      "key": "balance",
+      "label": "Balance",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "party": "Koalícia PS a SPOLU",
+      "income": "2 281 950,69 €",
+      "expenditure": "2 185 771,74 €",
+      "balance": "96 198,95 €"
+    },
+    {
+      "party": "SMER – SD",
+      "income": "2 600 004,96 €",
+      "expenditure": "1 956 005,53 €",
+      "balance": "643 999,43 €"
+    },
+    {
+      "party": "OĽANO, NOVA, KÚ, ZMENA ZDOLA",
+      "income": "1 901 092,33 €",
+      "expenditure": "1 839 626,45 €",
+      "balance": "61 468,88 €"
+    },
+    {
+      "party": "SaS",
+      "income": "1 390 339,68 €",
+      "expenditure": "1 378 352,07 €",
+      "balance": "11 987,61 €"
+    },
+    {
+      "party": "ZA ĽUDÍ",
+      "income": "1 500 760,04 €",
+      "expenditure": "1 291 668,63 €",
+      "balance": "209 091,41 €"
+    },
+    {
+      "party": "MOST – HÍD",
+      "income": "1 380 656,11 €",
+      "expenditure": "1 189 520,20 €",
+      "balance": "191 135,91 €"
+    },
+    {
+      "party": "SNS",
+      "income": "1 136 986,72 €",
+      "expenditure": "1 127 618,42 €",
+      "balance": "9 368,30 €"
+    },
+    {
+      "party": "VLASŤ",
+      "income": "1 119 790,66 €",
+      "expenditure": "1 056 574,41 €",
+      "balance": "63 216,25"
+    },
+    {
+      "party": "KDH",
+      "income": "1 166 020,53 €",
+      "expenditure": "854 438,45 €",
+      "balance": "311 582,08 €"
+    },
+    {
+      "party": "DOBRÁ VOĽBA",
+      "income": "852 848,00 €",
+      "expenditure": "806 540,59 €",
+      "balance": "46 307,41 €"
+    },
+    {
+      "party": "MKÖ-MKS",
+      "income": "882 628,70 €",
+      "expenditure": "791 605,21 €",
+      "balance": "91 093,49 €"
+    },
+    {
+      "party": "SME RODINA",
+      "income": "695 326,46 €",
+      "expenditure": "683 755,45 €",
+      "balance": "11 571,01"
+    },
+    {
+      "party": "Kotlebovci – ĽSNS",
+      "income": "588 835,16 €",
+      "expenditure": "565 200,45 €",
+      "balance": "23 634,71 €"
+    },
+    {
+      "party": "Socialisti.sk",
+      "income": "148 487,61 €",
+      "expenditure": "147 594,40 €",
+      "balance": "1 784,65 €"
+    },
+    {
+      "party": "DS",
+      "income": "104 326,70 €",
+      "expenditure": "94 385,04 €",
+      "balance": "9 941,66 €"
+    },
+    {
+      "party": "Hlas pravice",
+      "income": "88 463,00 €",
+      "expenditure": "87 893,00 €",
+      "balance": "569,98 €"
+    },
+    {
+      "party": "MÁME TOHO DOSŤ !",
+      "income": "56 135,94 €",
+      "expenditure": "52 131,15 €",
+      "balance": "4 101,01 €"
+    },
+    {
+      "party": "STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+      "income": "48 830,00 €",
+      "expenditure": "47 210,09 €",
+      "balance": "1 619,91 €"
+    },
+    {
+      "party": "Slovenská liga",
+      "income": "25 475,00 €",
+      "expenditure": "25 075,92 €",
+      "balance": "399,08 €"
+    },
+    {
+      "party": "SOLIDARITA – Hnutie pracujúcej chudoby",
+      "income": "26 238,29 €",
+      "expenditure": "24 810,84 €",
+      "balance": "1 427,45 €"
+    },
+    {
+      "party": "HLAS ĽUDU",
+      "income": "4 200,00 €",
+      "expenditure": "2 921,25 €",
+      "balance": "1 278,75 €"
+    },
+    {
+      "party": "99 % – občiansky hlas",
+      "income": "3 400,00 €",
+      "expenditure": "2 701,34 €",
+      "balance": "698,66 €"
+    },
+    {
+      "party": "SHO",
+      "income": "1 410,00 €",
+      "expenditure": "1 123,44 €",
+      "balance": "286,56 €"
+    },
+    {
+      "party": "SĽSAH",
+      "income": "150,34 €",
+      "expenditure": "92,53 €",
+      "balance": "57,81 €"
+    },
+    {
+      "party": "PSN",
+      "income": "200,00 €",
+      "expenditure": "17,42 €",
+      "balance": "182,58 €"
+    }
+  ],
+  "meta": {
+    "title": "Financovanie kampaní politických strán pred voľbami do NR SR 2020 - Free Download",
+    "description": "Celkové príjmy, výdavky a zostatky na účtoch politických strán a koalícií ku 23. februáru 2020 pred parlamentnými voľbami na Slovensku. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Financovanie kampaní politických strán pred voľbami do NR SR 2020 | ListBase",
+    "seo_description": "Download Financovanie kampaní politických strán pred voľbami do NR SR 2020 — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/Vo%C4%BEby_do_N%C3%A1rodnej_rady_Slovenskej_republiky_v_roku_2020"
+    ]
+  }
+}
