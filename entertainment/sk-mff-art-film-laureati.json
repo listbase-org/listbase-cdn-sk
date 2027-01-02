@@ -1,0 +1,421 @@
+{
+  "id": "sk-mff-art-film-laureati",
+  "name": "Laureáti pamätných tabúľ festivalu MFF Art Film",
+  "title": "Laureáti pamätných tabúľ festivalu MFF Art Film",
+  "description": "Prehľad laureátov slovenského Medzinárodného filmového festivalu Art Film podľa rokov a národnosti, vrátane zrušených ročníkov.",
+  "category": "entertainment",
+  "source": "https://sk.wikipedia.org/wiki/MFF_Art_Film",
+  "source_url": "https://sk.wikipedia.org/wiki/MFF_Art_Film",
+  "updated": "2027-01",
+  "record_count": 76,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "laureate",
+      "label": "Laureate",
+      "type": "string"
+    },
+    {
+      "key": "nationality",
+      "label": "Nationality",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1995",
+      "laureate": "Franco Nero",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "1996",
+      "laureate": "Gina Lollobrigida",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "1996",
+      "laureate": "Alberto Sordi",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "1996",
+      "laureate": "Jozef Kroner",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "1997",
+      "laureate": "Geraldine Chaplinová",
+      "nationality": "USA"
+    },
+    {
+      "year": "1997",
+      "laureate": "Vlastimil Brodský",
+      "nationality": "Česko"
+    },
+    {
+      "year": "1998",
+      "laureate": "Mari Törőcsiková",
+      "nationality": "Maďarsko"
+    },
+    {
+      "year": "1998",
+      "laureate": "Erland Josephson",
+      "nationality": "Švédsko"
+    },
+    {
+      "year": "1998",
+      "laureate": "Annie Girardotová",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "1999",
+      "laureate": "Iva Janžurová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "1999",
+      "laureate": "Michele Placido",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "1999",
+      "laureate": "Daniel Olbrychski",
+      "nationality": "Poľsko"
+    },
+    {
+      "year": "1999",
+      "laureate": "Sophia Lorenová",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "2000",
+      "laureate": "Ladislav Chudík",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2000",
+      "laureate": "Jana Brejchová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2000",
+      "laureate": "Catherine Deneuve",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "2001",
+      "laureate": "Jiří Bartoška",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2001",
+      "laureate": "Emília Vášáryová",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2001",
+      "laureate": "Jean-Paul Belmondo",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "2002",
+      "laureate": "Božidara Turzonovová",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2002",
+      "laureate": "Bolek Polívka",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2002",
+      "laureate": "Ornella Muti",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "2003",
+      "laureate": "Klaus Maria Brandauer",
+      "nationality": "Rakúsko"
+    },
+    {
+      "year": "2003",
+      "laureate": "György Cserhalmi",
+      "nationality": "Maďarsko"
+    },
+    {
+      "year": "2003",
+      "laureate": "Jiřina Bohdalová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2003",
+      "laureate": "Jerzy Stuhr",
+      "nationality": "Poľsko"
+    },
+    {
+      "year": "2004",
+      "laureate": "Květa Fialová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2004",
+      "laureate": "Štefan Kvietik",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2005",
+      "laureate": "Dagmar Veškrnová–Havlová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2005",
+      "laureate": "Nastassja Kinski",
+      "nationality": "Nemecko"
+    },
+    {
+      "year": "2006",
+      "laureate": "Lubomír Lipský",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2006",
+      "laureate": "Jacqueline Bisset",
+      "nationality": "Spojené kráľovstvo"
+    },
+    {
+      "year": "2007",
+      "laureate": "Isabelle Huppertová",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "2007",
+      "laureate": "Mirjana Karanović",
+      "nationality": "Srbsko"
+    },
+    {
+      "year": "2007",
+      "laureate": "Marián Labuda",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2008",
+      "laureate": "Chiara Caselli",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "2008",
+      "laureate": "Omar Sharif",
+      "nationality": "Egypt"
+    },
+    {
+      "year": "2008",
+      "laureate": "Ivan Palúch",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2008",
+      "laureate": "Liv Ullmannová",
+      "nationality": "Nórsko"
+    },
+    {
+      "year": "2009",
+      "laureate": "Jeremy Irons",
+      "nationality": "Spojené kráľovstvo"
+    },
+    {
+      "year": "2009",
+      "laureate": "Jaromír Hanzlík",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2010",
+      "laureate": "Gérard Depardieu",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "2010",
+      "laureate": "Milan Kňažko",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2010",
+      "laureate": "Josef Abrhám",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2011",
+      "laureate": "János Bán",
+      "nationality": "Maďarsko"
+    },
+    {
+      "year": "2011",
+      "laureate": "Zdeněk Svěrák",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2011",
+      "laureate": "Zuzana Kronerová",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2012",
+      "laureate": "Emmanuelle Béart",
+      "nationality": "Francúzsko"
+    },
+    {
+      "year": "2012",
+      "laureate": "Miroslav Donutil",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2012",
+      "laureate": "Ben Kingsley",
+      "nationality": "Spojené kráľovstvo"
+    },
+    {
+      "year": "2013",
+      "laureate": "Martin Huba",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2013",
+      "laureate": "Július Satinský (In memoriam)",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2013",
+      "laureate": "Barbora Bobuľová",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2014",
+      "laureate": "Ivan Trojan",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2014",
+      "laureate": "Claudia Cardinaleová",
+      "nationality": "Taliansko"
+    },
+    {
+      "year": "2015",
+      "laureate": "Anna Geislerová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2015",
+      "laureate": "Juraj Kukura",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2016",
+      "laureate": "Lazar Ristovski",
+      "nationality": "Srbsko"
+    },
+    {
+      "year": "2016",
+      "laureate": "Karel Roden",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2017",
+      "laureate": "Ondřej Vetchý",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2017",
+      "laureate": "Magda Vášáryová",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2018",
+      "laureate": "Zuzana Mauréry",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2018",
+      "laureate": "Ivana Chýlková",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2019",
+      "laureate": "Roman Luknár",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2019",
+      "laureate": "Jiří Lábus",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2020",
+      "laureate": "– (ročník zrušený – pandémia COVID-19)",
+      "nationality": "–"
+    },
+    {
+      "year": "2021",
+      "laureate": "Petr Nárožný",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2022",
+      "laureate": "– (ročník zrušený – chýbajúce financie)",
+      "nationality": "–"
+    },
+    {
+      "year": "2023",
+      "laureate": "Milan Lasica (In memoriam)",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2023",
+      "laureate": "Zdena Studenková",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2023",
+      "laureate": "Eva Holubová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2024",
+      "laureate": "Antónia Lišková",
+      "nationality": "Slovensko; Taliansko"
+    },
+    {
+      "year": "2024",
+      "laureate": "Maroš Kramár",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2025",
+      "laureate": "Milan Ondrík",
+      "nationality": "Slovensko"
+    },
+    {
+      "year": "2025",
+      "laureate": "Daniela Kolářová",
+      "nationality": "Česko"
+    },
+    {
+      "year": "2026",
+      "laureate": "Anna Šišková",
+      "nationality": "Slovensko"
+    }
+  ],
+  "meta": {
+    "title": "Laureáti pamätných tabúľ festivalu MFF Art Film - Free Download",
+    "description": "Prehľad laureátov slovenského Medzinárodného filmového festivalu Art Film podľa rokov a národnosti, vrátane zrušených ročníkov. Contains 76 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Laureáti pamätných tabúľ festivalu MFF Art Film | ListBase",
+    "seo_description": "Download Laureáti pamätných tabúľ festivalu MFF Art Film — 76 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 76 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sk.wikipedia.org/wiki/MFF_Art_Film"
+    ]
+  }
+}
